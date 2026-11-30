@@ -38,31 +38,29 @@ database_urls = {
 # Titles returned when a site serves a bot-check/landing page instead of the record.
 # A citation with one of these (or an empty title) is treated as a failed lookup,
 # so it is not reused from --cache and will be retried on the next run.
+# Only applied to titles Manubot scraped from web pages: Manubot doesn't expose HTTP
+# status codes, and these pages often return 200 anyway. API sources (NCBI, EBI)
+# report failures directly, so for those only an empty title counts as a failure.
+# Only titles actually seen in STRchive-citations.json; add new ones as they appear.
 placeholder_title_substrings = [
-    "checking your browser",
-    "recaptcha",
-    "ontology lookup service",
-    "vérification de la connexion",
-    "just a moment",
-    "attention required",
-    "access denied",
+    "checking your browser",        # GeneReviews: "Checking your browser - reCAPTCHA"
+    "vérification de la connexion", # Orphanet: "Vérification de la connexion..."
     ]
 placeholder_titles_exact = [
-    "gnomad",
-    "omim",
-    "orphanet",
-    "malacards",
-    "genereviews",
-    "pubmed",
+    "ontology lookup service (ols)", # MONDO
+    "gnomad",                        # gnomAD
     ]
 
-def bad_title_reason(title):
+def bad_title_reason(title, scraped=True):
     """
-    Return a reason string if the title is missing or a known placeholder, else None
+    Return a reason string if the title is missing, or (for scraped pages, see
+    placeholder_title_substrings) a known bot-check/landing-page placeholder, else None
     """
     t = (title or "").strip()
     if not t:
         return "empty title"
+    if not scraped:
+        return None
     tl = t.lower()
     if tl in placeholder_titles_exact:
         return f"placeholder title '{t}'"
@@ -143,7 +141,7 @@ def cite_with_manubot(ids, cache_ids=None, refresh_cache=None, keep_cached=True)
     # NCBI types
     ncbi_ids = [i for t in ncbi_types for i in id_types.get(t, [])]
     if ncbi_ids:
-        citations += list(cite_with_ncbi(ncbi_ids, bad_title_reason=bad_title_reason).values())
+        citations += list(cite_with_ncbi(ncbi_ids, bad_title_reason=lambda t: bad_title_reason(t, scraped=False)).values())
 
     # MONDO terms
     mondo_ids = id_types.get("mondo", [])
@@ -345,13 +343,15 @@ def main(args):
                                 status = False
                         except KeyError:
                             status = False
-                    # Don't keep entries whose title is empty or a placeholder,
+                    id_type = cite["id"].split(":")[0]
+                    # entries not generated from NCBI/EBI/locally were scraped by Manubot
+                    scraped = not (cite.get("note") or "").startswith(own_note_prefixes)
+                    made_by_manubot = id_type in non_manubot_types and scraped
+                    # Don't keep entries whose title is empty or (if scraped) a placeholder,
                     # even if they were previously marked successful
-                    if status == True and bad_title_reason(cite.get("title")):
+                    if status == True and bad_title_reason(cite.get("title"), scraped=scraped):
                         status = False
                     cite["manubot_success"] = status
-                    id_type = cite["id"].split(":")[0]
-                    made_by_manubot = id_type in non_manubot_types and not (cite.get("note") or "").startswith(own_note_prefixes)
                     if status == True and (args.refresh or id_type in local_types or made_by_manubot):
                         # regenerate these; keep the old version as a fallback only
                         refresh_cache.setdefault(cite["id"], cite)
