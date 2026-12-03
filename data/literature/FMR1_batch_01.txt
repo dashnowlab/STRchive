@@ -1,4 +1,937 @@
 
+PMID- 43103467
+OWN - NLM
+STAT- Publisher
+LR  - 20261127
+IS  - 1943-7811 (Electronic)
+IS  - 1525-1578 (Linking)
+DP  - 2026 Nov 27
+TI  - Multisite Evaluation of an Amplification-based Nanopore Sequencing Solution to 
+      Analyze Challenging Clinically Relevant Variants in Genes Associated with 
+      Hereditary Diseases.
+LID - S1525-1578(26)00212-6 [pii]
+LID - 10.1016/j.jmoldx.2026.10.010 [doi]
+AB  - Carrier screening for hereditary conditions is challenged by genes with complex 
+      genomic architecture, where short-read sequencing can fail to detect clinically 
+      relevant variants. This study evaluated a modular, amplification-based nanopore 
+      sequencing workflow across five laboratories for comprehensive analysis of such 
+      loci. The workflow used targeted PCR enrichment, Oxford Nanopore sequencing, and 
+      automated variant analysis to interrogate genes associated with spinal muscular 
+      atrophy, thalassemia, cystic fibrosis, fragile X syndrome, congenital adrenal 
+      hyperplasia, Gaucher disease, and hemophilia A. Performance was assessed against 
+      orthogonal methods for single nucleotide variants, indels, copy-number variants, 
+      repeat expansions, and structural rearrangements. Across 882 unique samples 
+      (1,266 tests), overall agreement with comparator methods exceeded 96% for 
+      variant-level detection and 97% for genotype status classification, with 
+      comparable performance observed across both the developer laboratory and four 
+      independent external laboratories. Long-read sequencing enabled phasing of 
+      paralogous loci, integrated sizing and interruption analysis for FMR1 repeats, 
+      and simultaneous detection of single nucleotide variants and structural variants 
+      in globin loci and CYP21A2-TNXB region, reducing reliance on multiple workflows. 
+      This multisite evaluation suggests that targeted long-read sequencing can 
+      consolidate complex variant detection into a single workflow, supporting more 
+      complete variant assessment and streamlined laboratory workflows for carrier 
+      screening. The consistent performance observed across geographically distinct 
+      laboratories supports the feasibility of broader clinical implementation and 
+      standardization of testing for technically challenging carrier screening genes.
+CI  - Copyright (c) 2026. Published by Elsevier Inc.
+FAU - Filipovic-Sadic, Stela
+AU  - Filipovic-Sadic S
+AD  - Asuragen, a Bio-Techne Brand, Austin, Texas, USA.
+FAU - Parker, Connor A
+AU  - Parker CA
+AD  - Asuragen, a Bio-Techne Brand, Austin, Texas, USA.
+FAU - Mihailovic, Mia K
+AU  - Mihailovic MK
+AD  - Asuragen, a Bio-Techne Brand, Austin, Texas, USA.
+FAU - Milligan, John N
+AU  - Milligan JN
+AD  - Asuragen, a Bio-Techne Brand, Austin, Texas, USA.
+FAU - Pendse, Ninad D
+AU  - Pendse ND
+AD  - Asuragen, a Bio-Techne Brand, Austin, Texas, USA.
+FAU - Turner, Jonathan M
+AU  - Turner JM
+AD  - Asuragen, a Bio-Techne Brand, Austin, Texas, USA.
+FAU - Borel, Stephanie L
+AU  - Borel SL
+AD  - Asuragen, a Bio-Techne Brand, Austin, Texas, USA.
+FAU - Le, Vivian
+AU  - Le V
+AD  - Asuragen, a Bio-Techne Brand, Austin, Texas, USA.
+FAU - Markulin, Theodore
+AU  - Markulin T
+AD  - Asuragen, a Bio-Techne Brand, Austin, Texas, USA.
+FAU - Janovsky, Justin W
+AU  - Janovsky JW
+AD  - Asuragen, a Bio-Techne Brand, Austin, Texas, USA.
+FAU - Killinger, Bryan J
+AU  - Killinger BJ
+AD  - Asuragen, a Bio-Techne Brand, Austin, Texas, USA.
+FAU - Deshotel, Malia J
+AU  - Deshotel MJ
+AD  - Institute for Clinical and Experimental Pathology, ARUP Laboratories, Salt Lake 
+      City, UT, USA.
+FAU - Reading, N Scott
+AU  - Reading NS
+AD  - Institute for Clinical and Experimental Pathology, ARUP Laboratories, Salt Lake 
+      City, UT, USA; Department of Pathology, University of Utah, Salt Lake City, UT, 
+      USA; Department of Internal Medicine, Division of Hematology, University of Utah, 
+      Salt Lake City, UT, USA.
+FAU - Fredrickson, Eric K
+AU  - Fredrickson EK
+AD  - Institute for Clinical and Experimental Pathology, ARUP Laboratories, Salt Lake 
+      City, UT, USA; Department of Pathology, University of Utah, Salt Lake City, UT, 
+      USA.
+FAU - Ji, Yuan
+AU  - Ji Y
+AD  - Institute for Clinical and Experimental Pathology, ARUP Laboratories, Salt Lake 
+      City, UT, USA; Department of Pathology, University of Utah, Salt Lake City, UT, 
+      USA.
+FAU - Close, Devin
+AU  - Close D
+AD  - Institute for Clinical and Experimental Pathology, ARUP Laboratories, Salt Lake 
+      City, UT, USA; Department of Pathology, University of Utah, Salt Lake City, UT, 
+      USA.
+FAU - Wright, Jessica
+AU  - Wright J
+AD  - Genomic Diagnostics, Heidelberg VIC, Australia.
+FAU - Williams, Mark
+AU  - Williams M
+AD  - Genomic Diagnostics, Heidelberg VIC, Australia.
+FAU - Barrie, Elizabeth S
+AU  - Barrie ES
+AD  - Virginia Commonwealth University Health, Richmond, VA, USA.
+FAU - Martin, Kendall E
+AU  - Martin KE
+AD  - Virginia Commonwealth University Health, Richmond, VA, USA.
+FAU - Gray, Shannon M
+AU  - Gray SM
+AD  - University of North Carolina at Chapel Hill, Chapel Hill, NC, USA.
+FAU - Haynes, Brian C
+AU  - Haynes BC
+AD  - Asuragen, a Bio-Techne Brand, Austin, Texas, USA.
+FAU - Hall, Bradley
+AU  - Hall B
+AD  - Asuragen, a Bio-Techne Brand, Austin, Texas, USA. Electronic address: 
+      brad.hall@bio-techne.com.
+LA  - eng
+PT  - Journal Article
+DEP - 20261127
+PL  - United States
+TA  - J Mol Diagn
+JT  - The Journal of molecular diagnostics : JMD
+JID - 100893612
+SB  - IM
+EDAT- 2026/11/28 05:38
+MHDA- 2026/11/28 05:38
+CRDT- 2026/11/27 19:31
+PHST- 2026/06/26 00:00 [received]
+PHST- 2026/08/28 00:00 [revised]
+PHST- 2026/10/28 00:00 [accepted]
+PHST- 2026/11/28 05:38 [medline]
+PHST- 2026/11/28 05:38 [pubmed]
+PHST- 2026/11/27 19:31 [entrez]
+AID - S1525-1578(26)00212-6 [pii]
+AID - 10.1016/j.jmoldx.2026.10.010 [doi]
+PST - aheadofprint
+SO  - J Mol Diagn. 2026 Nov 27:S1525-1578(26)00212-6. doi: 
+      10.1016/j.jmoldx.2026.10.010.
+
+PMID- 43103201
+OWN - NLM
+STAT- Publisher
+LR  - 20261127
+IS  - 1879-0739 (Electronic)
+IS  - 0271-5317 (Linking)
+VI  - 156
+DP  - 2026 Oct 14
+TI  - Brain ascorbic acid is elevated in fragile X-associated tremor/ataxia syndrome 
+      and correlates with CGG-dependent changes in SVCT2 expression.
+PG  - 97-109
+LID - S0271-5317(26)00121-1 [pii]
+LID - 10.1016/j.nutres.2026.10.001 [doi]
+AB  - Fragile X-associated tremor/ataxia syndrome (FXTAS) is a late-onset 
+      neurodegenerative disorder caused by premutation-range CGG expansions in the FMR1 
+      gene. Elevated FMR1 mRNAs induce RNA toxicity, contributing to mitochondrial 
+      dysfunction, oxidative stress, and neuroinflammation, and we hypothesize altered 
+      antioxidant regulation. To investigate these processes, biochemical and molecular 
+      alterations were examined in postmortem brain frontal cortex (Brodmann area 8) 
+      and cerebellum (CER) from individuals with FXTAS and controls. In parallel, 
+      sodium-dependent vitamin C transporter 2 (SVCT2) expression was assessed at both 
+      mRNA and protein levels. CER ascorbic acid concentrations (P < .0001) and SVCT2 
+      protein expression (P = .0017) were significantly elevated in FXTAS compared to 
+      controls. Additionally, SVCT2 mRNA expression in FXTAS showed a positive 
+      association with CGG repeat length (P < .05), although SVCT2 mRNA expression was 
+      not significantly increased compared with controls. By contrast, no significant 
+      differences were observed in alpha- or gamma-tocopherol or uric acid concentrations 
+      between groups; however, both tocopherols were consistently lower in the CER than 
+      in Brodmann area 8 across groups. These findings indicate altered regulation of 
+      vitamin C homeostasis in FXTAS, potentially contributing to increased ascorbic 
+      acid accumulation, and may suggest a compensatory response to oxidative stress. 
+      In contrast, vitamin E concentrations appear relatively preserved, while 
+      cholesterol showed a nonsignificant trend toward lower concentrations, with 
+      region-specific differences independent of disease status. Taken together, these 
+      findings suggest that increased ascorbic acid accumulation and enhanced SVCT2 
+      expression are consistent with adaptive responses to chronic oxidative stress in 
+      FXTAS, particularly within the CER, a region highly vulnerable to disease-related 
+      neurodegeneration.
+CI  - Copyright (c) 2026 The Author(s). Published by Elsevier Inc. All rights reserved.
+FAU - Ul Ain, Qurat
+AU  - Ul Ain Q
+AD  - Department of Biochemistry and Molecular Medicine, University of California 
+      Davis, School of Medicine, Davis, CA, USA.
+FAU - Martinez-Cerdeno, Veronica
+AU  - Martinez-Cerdeno V
+AD  - Department of Pathology, University of California, Davis, CA, USA.
+FAU - Traber, Maret G
+AU  - Traber MG
+AD  - Linus Pauling Institute, Oregon State University, Corvallis, OR, USA.
+FAU - Leonard, Scott
+AU  - Leonard S
+AD  - Linus Pauling Institute, Oregon State University, Corvallis, OR, USA.
+FAU - Finno, Carrie J
+AU  - Finno CJ
+AD  - Department of Population Health and Reproduction, School of Veterinary Medicine, 
+      University of California, Davis, CA, USA.
+FAU - Lin, Xiao
+AU  - Lin X
+AD  - Department of Psychiatry, Icahn School of Medicine at Mount Sinai Hospital, New 
+      York, NY, USA.
+FAU - Lozano, Reymundo
+AU  - Lozano R
+AD  - Department of Genetics and Genomics Sciences, Icahn School of Medicine at Mount 
+      Sinai Hospital, New York, NY, USA.
+FAU - Tassone, Flora
+AU  - Tassone F
+AD  - Department of Biochemistry and Molecular Medicine, University of California 
+      Davis, School of Medicine, Davis, CA, USA; UC Davis MIND Institute, University of 
+      California Davis, Sacramento, CA, USA. Electronic address: 
+      ftassone@health.ucdavis.edu.
+LA  - eng
+PT  - Journal Article
+DEP - 20261014
+PL  - United States
+TA  - Nutr Res
+JT  - Nutrition research (New York, N.Y.)
+JID - 8303331
+SB  - IM
+OTO - NOTNLM
+OT  - Antioxidants
+OT  - Brain
+OT  - Brodmann area 8
+OT  - Carboxyethyl hydroxychromanols
+OT  - Cerebellum
+OT  - Cholesterol
+OT  - FXTAS
+OT  - Frontal cortex
+OT  - Uric acid
+OT  - Vitamin C
+OT  - Vitamin E
+COIS- Author declarations All authors declare no conflict of interests related to this 
+      study.
+EDAT- 2026/11/28 05:38
+MHDA- 2026/11/28 05:38
+CRDT- 2026/11/27 18:05
+PHST- 2026/08/05 00:00 [received]
+PHST- 2026/10/05 00:00 [revised]
+PHST- 2026/10/05 00:00 [accepted]
+PHST- 2026/11/28 05:38 [medline]
+PHST- 2026/11/28 05:38 [pubmed]
+PHST- 2026/11/27 18:05 [entrez]
+AID - S0271-5317(26)00121-1 [pii]
+AID - 10.1016/j.nutres.2026.10.001 [doi]
+PST - aheadofprint
+SO  - Nutr Res. 2026 Oct 14;156:97-109. doi: 10.1016/j.nutres.2026.10.001.
+
+PMID- 43009278
+OWN - NLM
+STAT- Publisher
+LR  - 20261110
+IS  - 1468-6244 (Electronic)
+IS  - 0022-2593 (Linking)
+DP  - 2026 Nov 10
+TI  - Maternal FMR1 premutation covariates correlate with intergenerational expansion 
+      and neuropsychiatric conditions.
+LID - jmg-2026-111866 [pii]
+LID - 10.1136/jmg-2026-111866 [doi]
+FAU - Winarni, Tri Indah
+AU  - Winarni TI
+AUID- ORCID: 0000-0001-5450-2813
+AD  - Center for Biomedical Research (CEBIOR), Universitas Diponegoro Fakultas 
+      Kedokteran, Semarang, Indonesia.
+FAU - Yrigollen, Carolyn M
+AU  - Yrigollen CM
+AD  - Department of Psychiatry and Behavioral Sciences, University of California Davis, 
+      Davis, California, USA.
+FAU - Durbin-Johnson, Blythe
+AU  - Durbin-Johnson B
+AD  - Division of Biostatistics, University of California Davis, Davis, California, 
+      USA.
+FAU - Schneider, Andrea
+AU  - Schneider A
+AD  - Department of Pediatrics, University of California Davis, Davis, California, USA.
+AD  - MIND Institute, University of California Davis Medical Center, Sacramento, 
+      California, USA.
+FAU - Hagerman, Randi
+AU  - Hagerman R
+AD  - Department of Pediatrics, University of California Davis, Davis, California, USA.
+AD  - MIND Institute, University of California Davis Medical Center, Sacramento, 
+      California, USA.
+FAU - Tassone, Flora
+AU  - Tassone F
+AD  - MIND Institute, University of California Davis Medical Center, Sacramento, 
+      California, USA ftassone@health.ucdavis.edu.
+AD  - Department of Biochemistry and Molecular Medicine, University of California 
+      Davis, Davis, California, USA.
+LA  - eng
+PT  - Journal Article
+DEP - 20261110
+PL  - England
+TA  - J Med Genet
+JT  - Journal of medical genetics
+JID - 2985087R
+SB  - IM
+OTO - NOTNLM
+OT  - DNA Repeat Expansion
+OT  - Gene Expression
+OT  - Genetic Predisposition to Disease
+OT  - Genomic Instability
+OT  - Mosaicism
+COIS- Competing interests: None declared.
+EDAT- 2026/11/10 23:28
+MHDA- 2026/11/10 23:28
+CRDT- 2026/11/10 21:12
+PHST- 2026/07/21 00:00 [received]
+PHST- 2026/10/25 00:00 [accepted]
+PHST- 2026/11/10 23:28 [medline]
+PHST- 2026/11/10 23:28 [pubmed]
+PHST- 2026/11/10 21:12 [entrez]
+AID - jmg-2026-111866 [pii]
+AID - 10.1136/jmg-2026-111866 [doi]
+PST - aheadofprint
+SO  - J Med Genet. 2026 Nov 10:jmg-2026-111866. doi: 10.1136/jmg-2026-111866.
+
+PMID- 42971750
+OWN - NLM
+STAT- Publisher
+LR  - 20261102
+IS  - 1399-0004 (Electronic)
+IS  - 0009-9163 (Linking)
+DP  - 2026 Nov 2
+TI  - Clinical and Genetic Characterization of a Patient With EED-Related Overgrowth 
+      Syndrome.
+LID - 10.1111/cge.70276 [doi]
+AB  - Cohen-Gibson syndrome (COGIS) is a rare genetic disorder caused by heterozygous 
+      pathogenic variants in EED. As the COGIS phenotypic spectrum remains incompletely 
+      characterized, additional cases help refine understanding of the condition. We 
+      evaluated a 37-year-old man with EED-related COGIS features, including overgrowth 
+      and intellectual disability. Genetic workup included karyotyping, FMR1 CGG-repeat 
+      expansion testing, whole-exome sequencing, and a familial segregation analysis, 
+      which identified the previously reported heterozygous pathogenic variant 
+      NM_003797.5:c.772C>T:p.His258Tyr. Clinical findings and medical history were 
+      recorded; birth parameters were obtained retrospectively from parental report due 
+      to lack of official documentation. Echocardiography revealed mild mitral valve 
+      regurgitation, alongside features uncommon in previously reported patients-normal 
+      adult weight, a long face, normal head circumference, normally spaced eyes, 
+      camptodactyly, no history of cryptorchidism, and a normal gait. Notably, the 
+      patient's father carried the same variant with reduced Sanger peak height, 
+      suggesting possible mosaicism. This case highlights potential phenotypic 
+      variability in COGIS, including the cardiac finding warranting further study, and 
+      underscores the implications of suspected paternal mosaicism for genetic 
+      counseling. Further quantitative assessment of mosaicism and cardiac evaluation 
+      in future studies could help better define the clinical spectrum of COGIS.
+CI  - (c) 2026 John Wiley & Sons A/S. Published by John Wiley & Sons Ltd.
+FAU - Shahilooy, Aidin
+AU  - Shahilooy A
+AUID- ORCID: 0000-0002-8958-0376
+AD  - Momgene Personalized Medicine Center, Tehran, Iran.
+FAU - Gibson, William T
+AU  - Gibson WT
+AUID- ORCID: 0000-0002-6552-402X
+AD  - Department of Medical Genetics, University of British Columbia, Vancouver, 
+      British Columbia, Canada.
+AD  - BC Children's Hospital Research Institute, Vancouver, British Columbia, Canada.
+FAU - Heydari, Shermineh
+AU  - Heydari S
+AUID- ORCID: 0000-0002-2552-7533
+AD  - Momgene Personalized Medicine Center, Tehran, Iran.
+FAU - Kiani, Maryam
+AU  - Kiani M
+AUID- ORCID: 0009-0009-6941-1020
+AD  - Momgene Personalized Medicine Center, Tehran, Iran.
+FAU - Roshanaie, Amir Mohammad
+AU  - Roshanaie AM
+AD  - Momgene Personalized Medicine Center, Tehran, Iran.
+FAU - Moazzeni, Hamid Reza
+AU  - Moazzeni HR
+AD  - Momgene Personalized Medicine Center, Tehran, Iran.
+FAU - Chaleshtori, Ahmad Reza Salehi
+AU  - Chaleshtori ARS
+AUID- ORCID: 0000-0002-8689-8450
+AD  - Momgene Personalized Medicine Center, Tehran, Iran.
+LA  - eng
+PT  - Journal Article
+DEP - 20261102
+PL  - Denmark
+TA  - Clin Genet
+JT  - Clinical genetics
+JID - 0253664
+SB  - IM
+OTO - NOTNLM
+OT  - EED
+OT  - Cohen-Gibson syndrome
+OT  - WES
+OT  - birth parameters
+OT  - overgrowth
+EDAT- 2026/11/02 23:28
+MHDA- 2026/11/02 23:28
+CRDT- 2026/11/02 21:23
+PHST- 2026/09/23 00:00 [revised]
+PHST- 2026/02/25 00:00 [received]
+PHST- 2026/10/27 00:00 [accepted]
+PHST- 2026/11/02 23:28 [medline]
+PHST- 2026/11/02 23:28 [pubmed]
+PHST- 2026/11/02 21:23 [entrez]
+AID - 10.1111/cge.70276 [doi]
+PST - aheadofprint
+SO  - Clin Genet. 2026 Nov 2. doi: 10.1111/cge.70276.
+
+PMID- 42947982
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+DCOM- 20261028
+LR  - 20261103
+IS  - 1662-5099 (Print)
+IS  - 1662-5099 (Electronic)
+IS  - 1662-5099 (Linking)
+VI  - 19
+DP  - 2026
+TI  - DNA methylation and proteomic profiling of postmortem brain tissue reveals 
+      epigenetic dysregulation and inflammatory signaling in fragile X-associated 
+      tremor/ataxia syndrome.
+PG  - 1932396
+LID - 10.3389/fnmol.2026.1932396 [doi]
+LID - 1932396
+AB  - BACKGROUND: Fragile X-associated tremor/ataxia syndrome (FXTAS) is a late-onset 
+      neurodegenerative disorder caused by a CGG repeat expansion in the premutation 
+      range of FMR1. The epigenetic landscape of the FXTAS brain remains largely 
+      uncharacterized. We performed genome-wide DNA methylation profiling of postmortem 
+      prefrontal cortex and targeted proteomic profiling to investigate molecular 
+      alterations associated with FXTAS and evaluate convergence on inflammatory 
+      signaling. METHODS: DNA methylation was profiled in postmortem prefrontal cortex 
+      from 27 male FXTAS cases and 29 male controls using Illumina MethylationEPIC 
+      arrays. Surrogate variable analysis was used to account for latent sources of 
+      variation. Differentially methylated positions (DMPs) were defined as well as 
+      differentially methylated regions (DMRs). Exploratory functional analyses and 
+      comparison with published FXTAS transcriptomic and neurodegenerative-disease 
+      methylation datasets. Targeted proteomic profiling using the Olink Inflammation 
+      panel was performed in 9 male FXTAS cases and 12 male controls. RESULTS: We 
+      identified 98 DMPs which mapped to 70 genes. Notable DMP-associated genes 
+      included CYP2E1, related to oxidative stress; TRAF3, BATF, RCOR1, and MSI2, with 
+      roles in immune and NF-kappaB-related signaling; and genes associated with 
+      myelination (LINGO1), synaptic function (SYT3), and zinc homeostasis (SLC39A4). 
+      TRAF3, a negative regulator of NF-kappaB and type I interferon signaling, contained 
+      one of the most significant DMPs. Exploratory Reactome analysis highlighted 
+      biological themes related to inflammatory resolution, axonal growth inhibition, 
+      zinc homeostasis, and CYP2E1 metabolism, although no pathway remained significant 
+      after multiple-testing correction. Transcription-factor motif enrichment and 
+      protein-protein interaction analyses identified no significant higher-order 
+      regulatory or interaction modules. Seven DMP-associated genes overlapped with 
+      differentially expressed genes from an independent FXTAS mouse transcriptomic 
+      study, whereas no gene-level overlap was detected with the Alzheimer's, 
+      Parkinson's, or Huntington's disease methylation signatures examined. Olink 
+      profiling identified 60 significantly altered inflammation-related proteins, 59 
+      of which showed lower abundance in FXTAS, including TLR3, IRAK1, IRAK4, 
+      IKBKG/NEMO, and C1QA. CONCLUSION: These findings identify previously unrecognized 
+      DNA methylation alterations in FXTAS prefrontal cortex involving genes related to 
+      oxidative stress, myelination, zinc homeostasis, and innate immune/NF-kappaB 
+      signaling. Convergence between methylation changes in immune-regulatory genes, 
+      including TRAF3, and a predominantly reduced inflammatory protein signature 
+      provides complementary evidence for altered inflammatory signaling in FXTAS.
+CI  - Copyright (c) 2026 Lozano, Lin, Hagerman, Martinez-Cerdeno and Pinto.
+FAU - Lozano, Reymundo
+AU  - Lozano R
+AD  - Department of Genetics and Genomic Sciences, Icahn School of Medicine at Mount 
+      Sinai, New York, NY, United States.
+AD  - Department of Pediatrics, Icahn School of Medicine at Mount Sinai, New York, NY, 
+      United States.
+AD  - Department of Artificial Intelligence and Human Health, Icahn School of Medicine 
+      at Mount Sinai, New York, NY, United States.
+FAU - Lin, Xiao
+AU  - Lin X
+AD  - Department of Genetics and Genomic Sciences, Icahn School of Medicine at Mount 
+      Sinai, New York, NY, United States.
+AD  - Department of Psychiatry, Icahn School of Medicine at Mount Sinai, New York, NY, 
+      United States.
+AD  - Mindich Child Health and Development Institute, Icahn School of Medicine at Mount 
+      Sinai, New York, NY, United States.
+AD  - Icahn Genomics Institute, Icahn School of Medicine at Mount Sinai, New York, NY, 
+      United States.
+AD  - Friedman Brain Institute, Icahn School of Medicine at Mount Sinai, New York, NY, 
+      United States.
+FAU - Hagerman, Randi
+AU  - Hagerman R
+AD  - MIND Institute and Department of Pediatrics, University of California Davis 
+      Health, Davis, Sacramento, CA, United States.
+FAU - Martinez-Cerdeno, Veronica
+AU  - Martinez-Cerdeno V
+AD  - Institute for Pediatric Regenerative Medicine, University of California Davis 
+      Health, Davis, Sacramento, CA, United States.
+FAU - Pinto, Dalila
+AU  - Pinto D
+AD  - Department of Genetics and Genomic Sciences, Icahn School of Medicine at Mount 
+      Sinai, New York, NY, United States.
+AD  - Department of Psychiatry, Icahn School of Medicine at Mount Sinai, New York, NY, 
+      United States.
+AD  - Mindich Child Health and Development Institute, Icahn School of Medicine at Mount 
+      Sinai, New York, NY, United States.
+AD  - Icahn Genomics Institute, Icahn School of Medicine at Mount Sinai, New York, NY, 
+      United States.
+AD  - Friedman Brain Institute, Icahn School of Medicine at Mount Sinai, New York, NY, 
+      United States.
+LA  - eng
+GR  - R01 MH140323/MH/NIMH NIH HHS/United States
+GR  - K01 NS126736/NS/NINDS NIH HHS/United States
+GR  - UL1 TR004419/TR/NCATS NIH HHS/United States
+GR  - R21 MH129817/MH/NIMH NIH HHS/United States
+GR  - R01 HD036071/HD/NICHD NIH HHS/United States
+PT  - Journal Article
+DEP - 20261013
+PL  - Switzerland
+TA  - Front Mol Neurosci
+JT  - Frontiers in molecular neuroscience
+JID - 101477914
+UOF - bioRxiv. 2026 Jul 10:2026.07.06.736649. doi: 10.64898/2026.07.06.736649. PMID: 
+      42465430
+PMC - PMC13710251
+OTO - NOTNLM
+OT  - CYP2E1
+OT  - DNA methylation
+OT  - FMR1
+OT  - FXTAS
+OT  - epigenetics
+OT  - inflammatory signaling
+OT  - neurodegeneration
+OT  - proteomics
+COIS- The author(s) declared that this work was conducted in the absence of any 
+      commercial or financial relationships that could be construed as a potential 
+      conflict of interest. The author(s) declared that they were an editorial board 
+      member of Frontiers, at the time of submission. This had no impact on the peer 
+      review process and the final decision.
+EDAT- 2026/10/28 11:36
+MHDA- 2026/10/28 11:37
+PMCR- 2026/10/13
+CRDT- 2026/10/28 05:04
+PHST- 2026/07/08 00:00 [received]
+PHST- 2026/09/04 00:00 [revised]
+PHST- 2026/09/08 00:00 [accepted]
+PHST- 2026/10/28 11:37 [medline]
+PHST- 2026/10/28 11:36 [pubmed]
+PHST- 2026/10/28 05:04 [entrez]
+PHST- 2026/10/13 00:00 [pmc-release]
+AID - 10.3389/fnmol.2026.1932396 [doi]
+PST - epublish
+SO  - Front Mol Neurosci. 2026 Oct 13;19:1932396. doi: 10.3389/fnmol.2026.1932396. 
+      eCollection 2026.
+
+PMID- 42932422
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20261105
+LR  - 20261105
+IS  - 1558-9110 (Electronic)
+IS  - 1058-0360 (Linking)
+VI  - 35
+IP  - 6
+DP  - 2026 Nov 5
+TI  - Swallowing Symptoms in Female FMR1 Premutation Carriers: Eating Assessment 
+      Tool-10 Findings and Associations With Genetic and FXTAS-Related Features.
+PG  - 3455-3468
+LID - 10.1044/2026_AJSLP-26-00166 [doi]
+AB  - PURPOSE: The fragile X messenger ribonucleoprotein 1 (FMR1) premutation (FXpm) is 
+      a prevalent genetic variant that confers risk for neurodegenerative motor 
+      impairments associated with fragile X-associated tremor/ataxia syndrome (FXTAS). 
+      Swallowing difficulties may be more common in FXpm carriers but remain 
+      understudied. This study investigates swallowing symptoms in FXpm women and their 
+      associations with FXTAS-related motor symptoms and FMR1-related genetic 
+      variation. METHOD: Participants (85 FXpm women, 73 controls) completed the Eating 
+      Assessment Tool-10 and the FXTAS Rating Scale-Revised. Genetic measures included 
+      cytosine-guanine-guanine repeat length, activation ratio, and repeat size 
+      mosaicism. Hurdle models assessed group differences in symptom endorsement and 
+      severity. Item-level differences were examined, along with associations between 
+      swallowing symptom endorsement, motor scores, and genetic measures using logistic 
+      regression and exploratory correlations. RESULTS: FXpm women were more likely to 
+      endorse swallowing symptoms than controls, particularly at lower education levels 
+      (OR = 0.68, 95% confidence interval [CI; 0.49, 0.93], p = .017). Effort 
+      swallowing solids and food sticking in the throat were the strongest item-level 
+      differentiators of the groups. Parkinsonian motor features (OR = 1.29, 95% CI 
+      [1.04, 1.59], p = .022) and premutation/full mutation (PM/FM) mosaicism (OR = 
+      7.72, 95% CI [1.12, 53.30], p = .038) were associated with higher likelihood of 
+      symptom endorsement. CONCLUSIONS: Findings suggest that some FXpm women, 
+      particularly those with lower educational attainment and PM/FM mosaicism, 
+      experience elevated swallowing symptom burden, which may reflect early 
+      manifestations of motor system involvement. Swallowing symptoms warrant greater 
+      clinical attention in this population, with further research integrating 
+      comprehensive swallowing assessments needed to clarify the nature, progression, 
+      and clinical significance of swallowing symptoms in FXpm women. SUPPLEMENTAL 
+      MATERIAL: https://doi.org/10.23641/asha.34750941.
+FAU - Reviel, Sarah
+AU  - Reviel S
+AUID- ORCID: 0009-0000-2424-3064
+AD  - Communication Sciences and Disorders, Arnold School of Public Health, University 
+      of South Carolina, Columbia, SC.
+FAU - Christensen, Thomas R
+AU  - Christensen TR
+AD  - Communication Sciences and Disorders, Arnold School of Public Health, University 
+      of South Carolina, Columbia, SC.
+FAU - Rodriguez-Porcel, Federico
+AU  - Rodriguez-Porcel F
+AD  - Department of Neurology, College of Medicine, Medical University of South 
+      Carolina, Charleston, SC.
+FAU - Cooper, Christine
+AU  - Cooper C
+AD  - Department of Neurology, College of Medicine, Medical University of South 
+      Carolina, Charleston, SC.
+FAU - Berry-Kravis, Elizabeth
+AU  - Berry-Kravis E
+AD  - Department of Pediatrics, Neurological Sciences and Anatomy and Cell Biology, 
+      Rush University Medical Center, Chicago, IL.
+FAU - Tosin, Michelle H S
+AU  - Tosin MHS
+AD  - Department of Neurological Sciences, Rush University Medical Center, Chicago, IL.
+FAU - Hall, Deborah A
+AU  - Hall DA
+AD  - Department of Neurological Sciences, Rush University Medical Center, Chicago, IL.
+FAU - Fairchild, Amanda
+AU  - Fairchild A
+AD  - Department of Psychology, McCausland College of Arts and Sciences, University of 
+      South Carolina, Columbia, SC.
+FAU - Bonilha, Heather Shaw
+AU  - Bonilha HS
+AUID- ORCID: 0000-0002-3581-4202
+AD  - Communication Sciences and Disorders, Arnold School of Public Health, University 
+      of South Carolina, Columbia, SC.
+FAU - Klusek, Jessica
+AU  - Klusek J
+AUID- ORCID: 0000-0002-2818-0344
+AD  - Communication Sciences and Disorders, Arnold School of Public Health, University 
+      of South Carolina, Columbia, SC.
+LA  - eng
+PT  - Journal Article
+DEP - 20261026
+PL  - United States
+TA  - Am J Speech Lang Pathol
+JT  - American journal of speech-language pathology
+JID - 9114726
+RN  - 139135-51-6 (Fragile X Messenger Ribonucleoprotein 1)
+RN  - 0 (FMR1 protein, human)
+RN  - Fragile X Tremor Ataxia Syndrome
+SB  - IM
+MH  - Humans
+MH  - Female
+MH  - *Fragile X Messenger Ribonucleoprotein 1/genetics
+MH  - *Deglutition Disorders/genetics/physiopathology/diagnosis/etiology
+MH  - *Ataxia/genetics/physiopathology/diagnosis/complications
+MH  - *Fragile X Syndrome/genetics/physiopathology/complications/diagnosis
+MH  - Middle Aged
+MH  - Aged
+MH  - *Tremor/genetics/physiopathology/diagnosis/complications
+MH  - Heterozygote
+MH  - Mutation
+MH  - Genetic Predisposition to Disease
+MH  - Phenotype
+MH  - Case-Control Studies
+EDAT- 2026/10/26 17:31
+MHDA- 2026/11/05 18:31
+CRDT- 2026/10/26 14:14
+PHST- 2026/11/05 18:31 [medline]
+PHST- 2026/10/26 17:31 [pubmed]
+PHST- 2026/10/26 14:14 [entrez]
+AID - 10.1044/2026_AJSLP-26-00166 [doi]
+PST - ppublish
+SO  - Am J Speech Lang Pathol. 2026 Nov 5;35(6):3455-3468. doi: 
+      10.1044/2026_AJSLP-26-00166. Epub 2026 Oct 26.
+
+PMID- 42928502
+OWN - NLM
+STAT- Publisher
+LR  - 20261026
+IS  - 1365-2788 (Electronic)
+IS  - 0964-2633 (Linking)
+DP  - 2026 Oct 25
+TI  - Genetic Screening for Expanded FMR1 Alleles in a Moroccan Cohort With Unexplained 
+      Intellectual Disability.
+LID - 10.1111/jir.70196 [doi]
+AB  - BACKGROUND: Intellectual disability (ID) constitutes a major neurodevelopmental 
+      disorder (NDD), arising from diverse genetic and environmental aetiologies. 
+      Fragile X syndrome (FXS), caused by CGG repeat expansion in the FMR1 gene, is one 
+      of the most common inherited causes of ID and autism. AIM: In Morocco, FMR1 
+      molecular screening data are currently not available. This study provides the 
+      first characterisation of FMR1 mutations in Moroccan patients with nonsyndromic 
+      ID (NS-ID). METHODS: One hundred children and adolescents (75 boys and 25 girls) 
+      were tested using AmplideX PCR/CE FMR1 Kit based on fluorescent triplet-primed 
+      PCR (TP-PCR) and capillary electrophoresis (CE) to determine CGG repeat sizes. 
+      RESULTS: A total of 92% of individuals (23 females and 69 males) carried an FMR1 
+      allele within the normal CGG repeat range (< 44 repeats), two of which were 
+      diagnosed with Klinefelter syndrome (KS). Two females (2%) presented intermediate 
+      alleles (45-54 repeats), both with 53 repeats. Six full-mutation males (6%) were 
+      identified with CGG repeats > 200. CONCLUSION: As the first molecular screening 
+      initiative targeting FXS in high-risk patients, our results demonstrate the 
+      utility of testing in this population highlighting the importance of future 
+      multicentre studies.
+CI  - (c) 2026 MENCAP and John Wiley & Sons Ltd.
+FAU - Souski, Hajar
+AU  - Souski H
+AUID- ORCID: 0009-0003-3394-7006
+AD  - Intelligent Automation and BioMed Genomics Lab, Biology Department, Faculty of 
+      Science and Techniques of Tangier, Abdelmalek Essaadi University, Tangier, 
+      Morocco.
+FAU - Benmakhlouf, Yousra
+AU  - Benmakhlouf Y
+AD  - Intelligent Automation and BioMed Genomics Lab, Biology Department, Faculty of 
+      Science and Techniques of Tangier, Abdelmalek Essaadi University, Tangier, 
+      Morocco.
+FAU - Lepine, Valerie
+AU  - Lepine V
+AD  - CHU Poitiers, Service de Genetique Medicale, Poitiers, France.
+FAU - Bekkari, Houda
+AU  - Bekkari H
+AD  - Intelligent Automation and BioMed Genomics Lab, Biology Department, Faculty of 
+      Science and Techniques of Tangier, Abdelmalek Essaadi University, Tangier, 
+      Morocco.
+FAU - Barakat, Amina
+AU  - Barakat A
+AD  - Intelligent Automation and BioMed Genomics Lab, Biology Department, Faculty of 
+      Science and Techniques of Tangier, Abdelmalek Essaadi University, Tangier, 
+      Morocco.
+FAU - Nourouti, Naima Ghailani
+AU  - Nourouti NG
+AD  - Intelligent Automation and BioMed Genomics Lab, Biology Department, Faculty of 
+      Science and Techniques of Tangier, Abdelmalek Essaadi University, Tangier, 
+      Morocco.
+FAU - Bilan, Frederic
+AU  - Bilan F
+AUID- ORCID: 0000-0001-8589-6018
+AD  - CHU Poitiers, Service de Genetique Medicale, Poitiers, France.
+AD  - Universite de Poitiers, Inserm U1084, Laboratoire de Neurosciences Experimentales 
+      et Cliniques, Poitiers, France.
+FAU - Mechita, Mohcine Bennani
+AU  - Mechita MB
+AD  - Intelligent Automation and BioMed Genomics Lab, Biology Department, Faculty of 
+      Science and Techniques of Tangier, Abdelmalek Essaadi University, Tangier, 
+      Morocco.
+LA  - eng
+GR  - Asuragen/
+PT  - Journal Article
+DEP - 20261025
+PL  - England
+TA  - J Intellect Disabil Res
+JT  - Journal of intellectual disability research : JIDR
+JID - 9206090
+SB  - IM
+OTO - NOTNLM
+OT  - FMR1 expansions
+OT  - Klinefelter syndrome
+OT  - Morocco
+OT  - fragile X syndrome
+OT  - genetic screening
+OT  - intellectual disability
+EDAT- 2026/10/26 05:30
+MHDA- 2026/10/26 05:30
+CRDT- 2026/10/26 01:25
+PHST- 2026/09/30 00:00 [revised]
+PHST- 2026/07/13 00:00 [received]
+PHST- 2026/10/12 00:00 [accepted]
+PHST- 2026/10/26 05:30 [medline]
+PHST- 2026/10/26 05:30 [pubmed]
+PHST- 2026/10/26 01:25 [entrez]
+AID - 10.1111/jir.70196 [doi]
+PST - aheadofprint
+SO  - J Intellect Disabil Res. 2026 Oct 25. doi: 10.1111/jir.70196.
+
+PMID- 42856480
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+DCOM- 20261024
+LR  - 20261025
+IS  - 2693-5015 (Electronic)
+IS  - 2693-5015 (Linking)
+DP  - 2026 Sep 29
+TI  - Association between FMR1 mRNA levels and clinical phenotypes in Fragile X 
+      syndrome.
+LID - rs.3.rs-11053577 [pii]
+LID - 10.21203/rs.3.rs-11053577/v1 [doi]
+AB  - BACKGROUND: Fragile X syndrome (FXS) is caused by a CGG repeat expansion in the 
+      FMR1 gene on chromosome X that leads to hypermethylation and reduces or 
+      completely silences the expression of FMR1 mRNA and its protein product, Fragile 
+      X Messenger Ribonucleoprotein (FMRP). Since the clinical manifestations of FXS 
+      can be variable, there is interest in identifying molecular markers that reflect 
+      phenotypic severity. The extent of CGG repeat expansion and resulting 
+      hypermethylation varies substantially between patients, suggesting that FMR1 gene 
+      silencing differs between individuals with FXS and could contribute to the 
+      phenotypic variability. Previous studies have identified FMR1 mRNA as a highly 
+      reproducible, sensitive and quantitative measure of gene activity. This study 
+      builds on these previous studies and assesses the relationship between FMR1 mRNA 
+      and clinical outcomes in FXS. METHODS: We recruited 300 study participants, 
+      including males and females across the following diagnostic groups: FXS, fragile 
+      X premutation carriers (PMCs), typically developing controls (TDC), and (non-FXS) 
+      developmental disability controls (DD). Peripheral blood samples were used for 
+      quantifying both FMR1 mRNA and FMRP (from a Luminex-based assay). IQ and adaptive 
+      behavior were evaluated with the Stanford-Binet 5 and Vineland-3 tests, 
+      respectively. Analyses examined group- and sex-level associations between FMR1 
+      mRNA and FMRP, IQ, adaptive behavior, and age across diagnostic groups. RESULTS: 
+      FMR1 mRNA was substantially reduced in participants with FXS, particularly males, 
+      consistent with expected gene silencing. Within the FXS group, higher FMR1 mRNA 
+      levels were associated with higher IQ and better adaptive behavior. These 
+      associations were not observed in the TDC or DD comparison groups, suggesting 
+      that the relationship is specific to FXS pathology rather than developmental 
+      impairment more broadly. FMR1 mRNA also correlated positively with FMRP in FXS, 
+      supporting its validity as a molecular marker. Age-related increases in FMR1 mRNA 
+      were also observed in females with FXS. CONCLUSIONS: Our findings that FMR1 mRNA 
+      correlates with both FMRP levels and clinical outcomes in participants with FXS 
+      support its utility as a clinically meaningful molecular marker of phenotypic 
+      severity. As an accessible surrogate of disease severity, FMR1 mRNA may help 
+      improve prognostic assessment and support more individualized treatment planning 
+      in FXS.
+FAU - Heald, Braeden S
+AU  - Heald BS
+AD  - Divisions of Child and Adolescent Psychiatry Cincinnati Children's Hospital 
+      Medical Center, University of Cincinnati College of Medicine, Cincinnati, OH, 
+      USA.
+FAU - McKinney, Walker S
+AU  - McKinney WS
+AD  - Children's Mercy Kansas and University of Kansas Medical Center, University of 
+      Cincinnati College of Medicine, Cincinnati, OH, USA.
+FAU - Schmitt, Lauren
+AU  - Schmitt L
+AD  - Children's Mercy Kansas and University of Kansas Medical Center, University of 
+      Cincinnati College of Medicine, Cincinnati, OH, USA.
+AD  - Department of Psychiatry and Behavioral Neuroscience, University of Cincinnati 
+      College of Medicine, University of Cincinnati College of Medicine, Cincinnati, 
+      OH, USA.
+FAU - Dominick, Kelli C
+AU  - Dominick KC
+AD  - Divisions of Child and Adolescent Psychiatry Cincinnati Children's Hospital 
+      Medical Center, University of Cincinnati College of Medicine, Cincinnati, OH, 
+      USA.
+AD  - Department of Psychiatry and Behavioral Neuroscience, University of Cincinnati 
+      College of Medicine, University of Cincinnati College of Medicine, Cincinnati, 
+      OH, USA.
+FAU - Lacher, Richard K
+AU  - Lacher RK
+AD  - University of Michigan, University of Cincinnati College of Medicine, Cincinnati, 
+      OH, USA.
+FAU - Piloto, Sebastian
+AU  - Piloto S
+AD  - Divisions of Child and Adolescent Psychiatry Cincinnati Children's Hospital 
+      Medical Center, University of Cincinnati College of Medicine, Cincinnati, OH, 
+      USA.
+FAU - Gross, Christina
+AU  - Gross C
+AD  - Division of Neurology Cincinnati Children's Hospital Medical Center and the 
+      Department of Pediatrics, University of Cincinnati College of Medicine, 
+      Cincinnati, OH, USA.
+FAU - Erickson, Craig A
+AU  - Erickson CA
+AD  - Divisions of Child and Adolescent Psychiatry Cincinnati Children's Hospital 
+      Medical Center, University of Cincinnati College of Medicine, Cincinnati, OH, 
+      USA.
+AD  - Department of Psychiatry and Behavioral Neuroscience, University of Cincinnati 
+      College of Medicine, University of Cincinnati College of Medicine, Cincinnati, 
+      OH, USA.
+LA  - eng
+GR  - P50 HD118717/HD/NICHD NIH HHS/United States
+GR  - U54 HD104461/HD/NICHD NIH HHS/United States
+PT  - Journal Article
+PT  - Preprint
+DEP - 20260929
+PL  - United States
+TA  - Res Sq
+JT  - Research square
+JID - 101768035
+PMC - PMC13648829
+OTO - NOTNLM
+OT  - Adaptive behavior
+OT  - Fragile X syndrome
+OT  - Gene expression
+OT  - Intellectual disability
+OT  - Molecular marker
+OT  - Phenotypic severity
+COIS- Competing Interests The authors do not declare any competing interests.
+EDAT- 2026/10/11 05:07
+MHDA- 2026/10/11 05:08
+PMCR- 2026/10/08
+CRDT- 2026/10/10 07:14
+PHST- 2026/10/11 05:07 [pubmed]
+PHST- 2026/10/11 05:08 [medline]
+PHST- 2026/10/10 07:14 [entrez]
+PHST- 2026/10/08 00:00 [pmc-release]
+AID - rs.3.rs-11053577 [pii]
+AID - 10.21203/rs.3.rs-11053577/v1 [doi]
+PST - epublish
+SO  - Res Sq [Preprint]. 2026 Sep 29:rs.3.rs-11053577. doi: 
+      10.21203/rs.3.rs-11053577/v1.
+
+PMID- 42856284
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+DCOM- 20261010
+LR  - 20261010
+IS  - 2692-8205 (Electronic)
+IS  - 2692-8205 (Linking)
+DP  - 2026 Sep 28
+TI  - Dysregulation of FMR1 Splicing in Human Fragile X Syndrome.
+LID - 2026.09.28.754997 [pii]
+LID - 10.64898/2026.09.28.754997 [doi]
+AB  - Fragile X Syndrome (FXS) is a neuro-developmental disorder caused by a CGG 
+      expansion in FMR1 , leading to transcriptional silencing and loss of the encoded 
+      protein FMRP. Surprisingly,  approximately 70% of FXS individuals express FMR1 , but the RNA is 
+      mis-spliced to isoform FMR1-217 , composed of exon 1 spliced to a pseudo-exon in 
+      intron 1 and cannot produce FMRP. Splice-switching ASOs rescue proper FMR1 
+      splicing and restore FMRP. FMR1-217 mis-splicing increases with CGG repeat length 
+      and is negatively correlated with patient IQ. FMR1-217 is associated with 
+      ribosome footprints, indicating it is translated into a polypeptide that may 
+      impair cognition. R-loops form at the FMR1 locus and extend into the pseudo-exon, 
+      but splice-switching ASOs reduce FMR1-217 and elevate FMRP independently of 
+      R-loop formation. DRB-based transcription analysis identified impaired Pol II 
+      elongation at the 5' region of FMR1 in FXS cells, indicated by accumulation of 
+      hypophosphorylated Pol II at the transcription start site. Consistent with this, 
+      camptothecin-induced Pol II stalling increased FMR1-217 pseudo-exon inclusion. 
+      The splicing factors PTBP1 and PTBP2 regulate FMR1-217 splicing in a 
+      differentiation stage-dependent manner. Together, these findings indicate that 
+      FMR1-217 mis-splicing in FXS is associated with CGG repeat expansion, R-loop 
+      formation, impaired co-transcriptional Pol II elongation and context-dependent 
+      regulation by PTBP1/PTBP2.
+FAU - Jung, Suna
+AU  - Jung S
+AUID- ORCID: 0000-0002-4014-0337
+FAU - Richter, Joel D
+AU  - Richter JD
+AUID- ORCID: 0000-0003-2753-2501
+LA  - eng
+PT  - Journal Article
+PT  - Preprint
+DEP - 20260928
+PL  - United States
+TA  - bioRxiv
+JT  - bioRxiv : the preprint server for biology
+JID - 101680187
+PMC - PMC13648589
+EDAT- 2026/10/11 05:07
+MHDA- 2026/10/11 05:08
+PMCR- 2026/10/08
+CRDT- 2026/10/10 06:05
+PHST- 2026/10/11 05:08 [medline]
+PHST- 2026/10/11 05:07 [pubmed]
+PHST- 2026/10/10 06:05 [entrez]
+PHST- 2026/10/08 00:00 [pmc-release]
+AID - 2026.09.28.754997 [pii]
+AID - 10.64898/2026.09.28.754997 [doi]
+PST - epublish
+SO  - bioRxiv [Preprint]. 2026 Sep 28:2026.09.28.754997. doi: 
+      10.64898/2026.09.28.754997.
+
 PMID- 42818463
 OWN - NLM
 STAT- PubMed-not-MEDLINE
@@ -84,7 +1017,7 @@ PMID- 42787895
 OWN - NLM
 STAT- PubMed-not-MEDLINE
 DCOM- 20260925
-LR  - 20260927
+LR  - 20261119
 IS  - 1662-5099 (Print)
 IS  - 1662-5099 (Electronic)
 IS  - 1662-5099 (Linking)
@@ -151,10 +1084,11 @@ AU  - Naderi Malek A
 AD  - Department of Speech, Language, and Hearing Sciences, University of Arizona, 
       Tucson, AZ, United States.
 LA  - eng
-GR  - R01 AG021155/AG/NIA NIH HHS/United States
-GR  - R01 AG027161/AG/NIA NIH HHS/United States
-GR  - R01 AG070940/AG/NIA NIH HHS/United States
 GR  - R01 AG082052/AG/NIA NIH HHS/United States
+GR  - R01 AG070940/AG/NIA NIH HHS/United States
+GR  - R01 AG021155/AG/NIA NIH HHS/United States
+GR  - R21 DC020257/DC/NIDCD NIH HHS/United States
+GR  - R01 AG027161/AG/NIA NIH HHS/United States
 PT  - Journal Article
 DEP - 20260910
 PL  - Switzerland
@@ -191,13 +1125,17 @@ SO  - Front Mol Neurosci. 2026 Sep 10;19:1943587. doi: 10.3389/fnmol.2026.194358
 
 PMID- 42777228
 OWN - NLM
-STAT- Publisher
-LR  - 20260923
+STAT- MEDLINE
+DCOM- 20261104
+LR  - 20261104
 IS  - 1948-7193 (Electronic)
 IS  - 1948-7193 (Linking)
-DP  - 2026 Sep 22
+VI  - 17
+IP  - 21
+DP  - 2026 Nov 4
 TI  - Itraconazole and Lacosamide Combination Therapy Rescues CGG Repeat Expansion 
       Induced Neurotoxicity in Fragile X-Associated Tremor/Ataxia Syndrome.
+PG  - 3562-3581
 LID - 10.1021/acschemneuro.6c00505 [doi]
 AB  - Carriers of the fragile X messenger ribonucleoprotein 1 (FMR1) gene have an 
       elevated risk of developing Fragile X-associated tremor/ataxia syndrome (FXTAS), 
@@ -255,12 +1193,29 @@ GR  - NA/Ministry of Human Resource and Development (MHRD)/
 GR  - NA/SERB, Department of Science & Technology, New Delhi/
 GR  - NA/University Grant Commission (UGC), Govt. of India, New Delhi/
 PT  - Journal Article
-DEP - 20260922
 PL  - United States
 TA  - ACS Chem Neurosci
 JT  - ACS chemical neuroscience
 JID - 101525337
+RN  - 139135-51-6 (Fragile X Messenger Ribonucleoprotein 1)
+RN  - 563KS2PQY5 (Lacosamide)
+RN  - 304NUG5GF4 (Itraconazole)
+RN  - 0 (FMR1 protein, human)
+RN  - Fragile X Tremor Ataxia Syndrome
 SB  - IM
+MH  - *Fragile X Syndrome/drug therapy/genetics
+MH  - Animals
+MH  - *Tremor/drug therapy/genetics
+MH  - Humans
+MH  - Fragile X Messenger Ribonucleoprotein 1/genetics/metabolism
+MH  - *Trinucleotide Repeat Expansion/drug effects/genetics
+MH  - *Lacosamide/pharmacology
+MH  - *Ataxia/drug therapy/genetics
+MH  - *Itraconazole/pharmacology/administration & dosage
+MH  - Drug Therapy, Combination
+MH  - Drosophila
+MH  - Disease Models, Animal
+MH  - HEK293 Cells
 OTO - NOTNLM
 OT  - CGG repeat expansion
 OT  - Combination therapy
@@ -269,101 +1224,108 @@ OT  - Fragile X-associated tremor/ataxia syndrome (FXTAS)
 OT  - Itraconazole
 OT  - Lacosamide
 EDAT- 2026/09/23 17:37
-MHDA- 2026/09/23 17:37
+MHDA- 2026/11/04 11:29
 CRDT- 2026/09/23 16:13
 PHST- 2026/07/06 00:00 [received]
 PHST- 2026/09/04 00:00 [accepted]
 PHST- 2026/09/03 00:00 [revised]
-PHST- 2026/09/23 17:37 [medline]
+PHST- 2026/11/04 11:29 [medline]
 PHST- 2026/09/23 17:37 [pubmed]
 PHST- 2026/09/23 16:13 [entrez]
 AID - 5435951 [pii]
 AID - 10.1021/acschemneuro.6c00505 [doi]
-PST - aheadofprint
-SO  - ACS Chem Neurosci. 2026 Sep 22. doi: 10.1021/acschemneuro.6c00505.
+PST - ppublish
+SO  - ACS Chem Neurosci. 2026 Nov 4;17(21):3562-3581. doi: 
+      10.1021/acschemneuro.6c00505.
 
 PMID- 42772432
 OWN - NLM
 STAT- Publisher
-LR  - 20260922
+LR  - 20261112
 IS  - 1556-5653 (Electronic)
 IS  - 0015-0282 (Linking)
-DP  - 2026 Sep 22
-TI  - FMR1-Associated Diminished Ovarian Reserve: Reduced Oocyte Yield Without Loss of 
-      Per-Embryo Ploidy.
+DP  - 2026 Sep 23
+TI  - FMR1-associated diminished ovarian reserve: reduced oocyte yield without loss of 
+      per-embryo ploidy.
 LID - S0015-0282(26)01791-7 [pii]
 LID - 10.1016/j.fertnstert.2026.09.010 [doi]
 AB  - OBJECTIVE: To determine whether diminished ovarian reserve in FMR1 premutation 
-      carriers reflects a purely quantitative deficit or is also associated with 
+      carriers reflects a purely quantitative deficit or also is associated with 
       impaired per-embryo chromosomal competence, including embryo aneuploidy risk. 
       DESIGN: Identification of FMR1 premutation patients from a clinic database. 
-      Subsequent retrospective cohort study with two analytic frameworks: (1) a carrier 
-      PGT subcohort analysis characterizing ovarian-reserve markers and per-embryo 
-      ploidy across PGT modalities; (2) a 1:1 matched-cohort analysis of FMR1 
-      premutation-carrier PGT-A cycles (n=33) versus non-carrier PGT-A controls (n=33) 
-      matched on age, BMI and oocyte yield. SETTING: Single private academically 
-      affiliated IVF center, January 2014-December 2023. SUBJECTS: 173 fresh IVF/ICSI 
-      cycles from FMR1 premutation carriers formed the carrier cohort; 142 underwent 
-      PGT (PGT-A and/or PGT-M) and formed the PGT subcohort. For the matched-cohort 
-      analysis, 33 carrier PGT-A cycles were matched 1:1 to 33 controls drawn from 
-      5,376 non-carrier PGT-A cycles. EXPOSURE: FMR1 premutation carrier status. MAIN 
-      OUTCOME MEASURES: Quantitative metrics: AMH, oocyte yield, mature oocytes, normal 
-      fertilizations, and usable blastocysts. The primary embryo-competence outcome was 
-      euploidy per embryo biopsied (Poisson incidence-rate ratio with log-offset for 
-      embryos biopsied) in PGT-A-only cycles; secondary outcomes were the proportion of 
-      cycles with >/=1 euploid embryo and the all-aneuploid proportion. RESULTS: 
-      Quantitative ovarian-reserve markers (AMH, oocyte yield, mature oocytes, 
-      fertilisations, usable blastocysts) were lower in carriers, with a graded 
-      descriptive relationship to CGG repeat length (most evident for AMH and 
-      oocyte/mature-oocyte yield) in the subset with available CGG data. Of 173 carrier 
-      cycles, 142 underwent PGT, with at least one blastocyst biopsied in 124. In the 
-      carrier PGT subcohort, the odds of obtaining >/=1 euploid embryo were lower with 
-      advancing maternal age and in co-tested PGT-A+M versus PGT-A cycles, with no 
+      Subsequent retrospective cohort study with two analytic frameworks, a carrier 
+      preimplantation genetic testing (PGT) subcohort analysis characterizing 
+      ovarian-reserve markers and per-embryo ploidy across PGT modalities, and a 1:1 
+      matched-cohort analysis of FMR1 premutation-carrier preimplantation genetic 
+      testing for aneuploidy (PGT-A) cycles (n = 33) vs. noncarrier PGT-A controls (n = 
+      33) matched on age, body mass index (BMI), and oocyte yield. SUBJECTS: A total of 
+      173 fresh in vitro fertilization and intracytoplasmic sperm injection cycles from 
+      FMR1 premutation carriers formed the carrier cohort; 142 underwent PGT (PGT-A 
+      and/or preimplantation genetic testing for monogenic disorders) and formed the 
+      PGT subcohort. For the matched-cohort analysis, 33 carrier PGT-A cycles were 
+      matched 1:1 to 33 controls drawn from 5,376 noncarrier PGT-A cycles. EXPOSURE: 
+      FMR1 premutation-carrier status. MAIN OUTCOME MEASURES: Quantitative metrics: 
+      antimullerian hormone (AMH), oocyte yield, mature oocytes, normal fertilizations, 
+      and usable blastocysts. The primary embryo-competence outcome was euploidy per 
+      embryo biopsied (Poisson incidence rate ratio [IRR] with log-offset for embryos 
+      biopsied) in PGT-A-only cycles; secondary outcomes were the proportion of cycles 
+      with >/=1 euploid embryo and the all-aneuploid proportion. RESULTS: Quantitative 
+      ovarian-reserve markers (AMH, oocyte yield, mature oocytes, and fertilizations) 
+      showed a graded descriptive decline with CGG repeat length (most evident for AMH 
+      and oocyte and mature-oocyte yield) in the subset with available CGG data. Of 173 
+      carrier cycles, 142 underwent PGT, with at least 1 blastocyst biopsied in 124. In 
+      the carrier PGT subcohort, the odds of obtaining >/=1 euploid embryo were lower 
+      with advancing maternal age and in cotested PGT-A+M vs. PGT-A cycles, with no 
       independent association for AMH or BMI; the usable-blastocyst rate per oocyte was 
-      not associated with PGT modality, age or BMI (AMH trend p=0.07). In the matched 
-      cohort, 84.8% of carriers versus 75.8% of controls achieved >/=1 euploid embryo; 
-      the three-category biopsy-outcome distribution did not differ between groups 
-      (p=0.67). Poisson regression confirmed no significant difference in per-embryo 
-      euploidy rate between groups (rate ratio 1.01, 95% CI 0.82-1.25, p=0.91). An IPTW 
-      sensitivity analysis was concordant with the matching results (IRR 0.996, 95% CI 
-      0.83-1.19). CONCLUSION: FMR1 premutation carriers exhibit quantitative reductions 
-      in ovarian reserve and early embryology outcomes, but do not demonstrate impaired 
-      embryo ploidy once blastocysts reach biopsy stage. Although premutation carriers 
-      may yield fewer eggs, their per-embryo euploidy risk remains comparable to age-, 
-      BMI- and yield-matched non-carriers. These findings are restricted to clinically 
-      ascertained, PGT-A-eligible premutation carriers and to per-embryo ploidy among 
-      biopsied blastocysts, and should not be generalised to unscreened carriers, 
-      diminished ovarian reserve of other aetiologies, or non-chromosomal aspects of 
-      embryo competence.
-CI  - Copyright (c) 2026. Published by Elsevier Inc.
+      not associated with PGT modality, age, or BMI (AMH trend). In the matched cohort, 
+      84.8% of carriers vs. 75.8% of controls achieved >/=1 euploid embryo; the 
+      three-category biopsy-outcome distribution did not differ between groups. Poisson 
+      regression confirmed no statistically significant difference in per-embryo 
+      euploidy rate between groups (IRR, 1.01; 95% confidence interval: 0.82-1.25). An 
+      inverse probability of treatment weighting sensitivity analysis was concordant 
+      with the matching results (IRR, 0.996; 95% confidence interval: 0.83-1.19). 
+      CONCLUSION: FMR1 premutation carriers exhibit quantitative reductions in ovarian 
+      reserve and early-embryology outcomes, but do not demonstrate impaired embryo 
+      ploidy once blastocysts reach biopsy stage. Although premutation carriers may 
+      yield fewer eggs, their per-embryo euploidy risk remains comparable to that of 
+      age-, BMI-, and yield-matched noncarriers. These findings are restricted to 
+      clinically ascertained, PGT-A-eligible premutation carriers and to per-embryo 
+      ploidy among biopsied blastocysts and should not be generalized to unscreened 
+      carriers, diminished ovarian reserve of other etiologies, or nonchromosomal 
+      aspects of embryo competence.
+CI  - Copyright (c) 2026 American Society for Reproductive Medicine. Published by 
+      Elsevier Inc. All rights reserved.
 FAU - Fouks, Yuval
 AU  - Fouks Y
-AD  - Melbourne IVF, 36 Wellington Street, Collingwood, VIC 3066, Australia; Department 
-      of Obstetrics and Gynaecology, University of Melbourne, Australia; Reproductive 
-      Services Unit, The Royal Women's Hospital, Melbourne, Australia. Electronic 
-      address: Fouksy@thewomens.org.au.
+AD  - Melbourne IVF, Collingwood, Victoria, Australia; Department of Obstetrics and 
+      Gynaecology, University of Melbourne, Melbourne, Victoria, Australia; 
+      Reproductive Services Unit, The Royal Women's Hospital, Melbourne, Victoria, 
+      Australia. Electronic address: Fouksy@thewomens.org.au.
 FAU - Morse, Brittany
 AU  - Morse B
-AD  - Boston IVF - IVIRMA Global Research Alliance, Waltham, MA, USA.
+AD  - Boston IVF - IVIRMA Global Research Alliance, Waltham, Massachusetts.
 FAU - Stern, Catharyn
 AU  - Stern C
-AD  - Melbourne IVF, 36 Wellington Street, Collingwood, VIC 3066, Australia; Department 
-      of Obstetrics and Gynaecology, University of Melbourne, Australia; Reproductive 
-      Services Unit, The Royal Women's Hospital, Melbourne, Australia.
+AD  - Melbourne IVF, Collingwood, Victoria, Australia; Department of Obstetrics and 
+      Gynaecology, University of Melbourne, Melbourne, Victoria, Australia; 
+      Reproductive Services Unit, The Royal Women's Hospital, Melbourne, Victoria, 
+      Australia.
 FAU - Kirshenbaum, Michal
 AU  - Kirshenbaum M
-AD  - Melbourne IVF, 36 Wellington Street, Collingwood, VIC 3066, Australia; Department 
-      of Obstetrics and Gynaecology, University of Melbourne, Australia; Reproductive 
-      Services Unit, The Royal Women's Hospital, Melbourne, Australia.
+AD  - Melbourne IVF, Collingwood, Victoria, Australia; Department of Obstetrics and 
+      Gynaecology, University of Melbourne, Melbourne, Victoria, Australia; 
+      Reproductive Services Unit, The Royal Women's Hospital, Melbourne, Victoria, 
+      Australia.
 FAU - Lalioti, Maria
 AU  - Lalioti M
-AD  - Department of OBGYN, Yale University School of Medicine, New Haven, CT, USA.
+AD  - Department of Obstetrics and Gynecology, Yale University School of Medicine, New 
+      Haven, Connecticut.
 FAU - Sakkas, Denny
 AU  - Sakkas D
-AD  - Boston IVF - IVIRMA Global Research Alliance, Waltham, MA, USA.
+AD  - Boston IVF - IVIRMA Global Research Alliance, Waltham, Massachusetts.
 LA  - eng
 PT  - Journal Article
-DEP - 20260922
+DEP - 20260923
 PL  - United States
 TA  - Fertil Steril
 JT  - Fertility and sterility
@@ -374,19 +1336,20 @@ OT  - FMR1 premutation
 OT  - Fragile X
 OT  - diminished ovarian reserve
 OT  - embryo ploidy
+COIS- Declaration of Interests All authors have nothing to disclose.
 EDAT- 2026/09/22 23:33
 MHDA- 2026/09/22 23:33
 CRDT- 2026/09/22 19:17
 PHST- 2026/03/28 00:00 [received]
 PHST- 2026/09/11 00:00 [revised]
 PHST- 2026/09/15 00:00 [accepted]
-PHST- 2026/09/22 23:33 [medline]
 PHST- 2026/09/22 23:33 [pubmed]
+PHST- 2026/09/22 23:33 [medline]
 PHST- 2026/09/22 19:17 [entrez]
 AID - S0015-0282(26)01791-7 [pii]
 AID - 10.1016/j.fertnstert.2026.09.010 [doi]
 PST - aheadofprint
-SO  - Fertil Steril. 2026 Sep 22:S0015-0282(26)01791-7. doi: 
+SO  - Fertil Steril. 2026 Sep 23:S0015-0282(26)01791-7. doi: 
       10.1016/j.fertnstert.2026.09.010.
 
 PMID- 42653228
@@ -753,12 +1716,13 @@ SO  - Front Mol Neurosci. 2026 Jul 24;19:1826779. doi: 10.3389/fnmol.2026.182677
 
 PMID- 42551705
 OWN - NLM
-STAT- Publisher
-LR  - 20260805
+STAT- MEDLINE
+DCOM- 20261009
+LR  - 20261009
 IS  - 1873-3492 (Electronic)
 IS  - 0009-8981 (Linking)
 VI  - 593
-DP  - 2026 Aug 4
+DP  - 2027 Feb 15
 TI  - The utilization of multiplex PCR with fragment analysis for carrier screening of 
       spinal muscular atrophy.
 PG  - 121257
@@ -819,7 +1783,22 @@ PL  - Netherlands
 TA  - Clin Chim Acta
 JT  - Clinica chimica acta; international journal of clinical chemistry
 JID - 1302422
+RN  - 0 (Survival of Motor Neuron 1 Protein)
+RN  - 0 (SMN1 protein, human)
+RN  - 139135-51-6 (Fragile X Messenger Ribonucleoprotein 1)
 SB  - IM
+MH  - Humans
+MH  - *Muscular Atrophy, Spinal/genetics/diagnosis
+MH  - *Multiplex Polymerase Chain Reaction/methods
+MH  - Female
+MH  - Adult
+MH  - Adolescent
+MH  - *Genetic Carrier Screening/methods
+MH  - Middle Aged
+MH  - Survival of Motor Neuron 1 Protein/genetics
+MH  - Young Adult
+MH  - Fragile X Messenger Ribonucleoprotein 1/genetics
+MH  - Heterozygote
 OTO - NOTNLM
 OT  - Carrier screening
 OT  - Coexistence
@@ -831,18 +1810,19 @@ COIS- Declaration of competing interest The authors declare that they have no kn
       competing financial interests or personal relationships that could have 
       influenced the work reported in this paper.
 EDAT- 2026/08/06 11:36
-MHDA- 2026/08/06 11:36
+MHDA- 2026/10/09 23:31
 CRDT- 2026/08/04 19:20
 PHST- 2026/06/26 00:00 [received]
 PHST- 2026/08/03 00:00 [revised]
 PHST- 2026/08/03 00:00 [accepted]
-PHST- 2026/08/06 11:36 [medline]
+PHST- 2026/10/09 23:31 [medline]
 PHST- 2026/08/06 11:36 [pubmed]
 PHST- 2026/08/04 19:20 [entrez]
 AID - S0009-8981(26)00439-0 [pii]
 AID - 10.1016/j.cca.2026.121257 [doi]
-PST - aheadofprint
-SO  - Clin Chim Acta. 2026 Aug 4;593:121257. doi: 10.1016/j.cca.2026.121257.
+PST - ppublish
+SO  - Clin Chim Acta. 2027 Feb 15;593:121257. doi: 10.1016/j.cca.2026.121257. Epub 2026 
+      Aug 4.
 
 PMID- 42547449
 OWN - NLM
@@ -1009,14 +1989,18 @@ SO  - Niger J Physiol Sci. 2026 Jun 30;41(1):123-132.
 
 PMID- 42482100
 OWN - NLM
-STAT- Publisher
-LR  - 20260917
+STAT- MEDLINE
+DCOM- 20261016
+LR  - 20261019
 IS  - 1756-994X (Electronic)
 IS  - 1756-994X (Linking)
+VI  - 18
+IP  - 1
 DP  - 2026 Jul 22
 TI  - Multiomic approaches identify a rare CCG repeat expansion in BCLAF3 in 
       neurodevelopmental disorders.
 LID - 10.1186/s13073-026-01729-4 [doi]
+LID - 153
 AB  - BACKGROUND: Tandem repeat expansions have been implicated in various neurological 
       conditions. Here, we present a novel hypermethylated CCG repeat expansion on Xp22 
       in the 5'UTR of BCLAF3 in males with neurodevelopmental disorders. METHODS: We 
@@ -1240,6 +2224,8 @@ AD  - Department of Genomic and Translational Neuroscience, Center for Pediatric
       Neurological Disease Research, St. Jude Children's Research Hospital, Memphis, 
       TN, 38105, USA. Heather.Mefford@stjude.org.
 LA  - eng
+GR  - DP5 OD033357/OD/NIH HHS/United States
+GR  - F99 HG014072/HG/NHGRI NIH HHS/United States
 GR  - R01 MH101221/MH/NIMH NIH HHS/United States
 PT  - Journal Article
 DEP - 20260722
@@ -1247,7 +2233,16 @@ PL  - England
 TA  - Genome Med
 JT  - Genome medicine
 JID - 101475844
+RN  - 0 (5' Untranslated Regions)
 SB  - IM
+MH  - Humans
+MH  - Male
+MH  - *Neurodevelopmental Disorders/genetics
+MH  - DNA Methylation
+MH  - *Trinucleotide Repeat Expansion
+MH  - Multiomics
+MH  - 5' Untranslated Regions
+PMC - PMC13673688
 OTO - NOTNLM
 OT  - BCLAF3
 OT  - DNA methylation
@@ -1272,23 +2267,26 @@ COIS- Declarations. Ethics approval and consent to participate: This study was a
       Pharmaceuticals. The remaining authors declare that they have no competing 
       interests.
 EDAT- 2026/07/22 12:37
-MHDA- 2026/07/22 12:37
+MHDA- 2026/10/16 05:32
+PMCR- 2026/07/22
 CRDT- 2026/07/21 23:50
 PHST- 2026/01/20 00:00 [received]
 PHST- 2026/07/15 00:00 [accepted]
-PHST- 2026/07/22 12:37 [medline]
+PHST- 2026/10/16 05:32 [medline]
 PHST- 2026/07/22 12:37 [pubmed]
 PHST- 2026/07/21 23:50 [entrez]
+PHST- 2026/07/22 00:00 [pmc-release]
 AID - 10.1186/s13073-026-01729-4 [pii]
+AID - 1729 [pii]
 AID - 10.1186/s13073-026-01729-4 [doi]
-PST - aheadofprint
-SO  - Genome Med. 2026 Jul 22. doi: 10.1186/s13073-026-01729-4.
+PST - epublish
+SO  - Genome Med. 2026 Jul 22;18(1):153. doi: 10.1186/s13073-026-01729-4.
 
 PMID- 42465430
 OWN - NLM
 STAT- PubMed-not-MEDLINE
-DCOM- 20260912
-LR  - 20260922
+DCOM- 20261103
+LR  - 20261103
 IS  - 2692-8205 (Electronic)
 IS  - 2692-8205 (Linking)
 DP  - 2026 Jul 10
@@ -1377,6 +2375,8 @@ PL  - United States
 TA  - bioRxiv
 JT  - bioRxiv : the preprint server for biology
 JID - 101680187
+UIN - Front Mol Neurosci. 2026 Oct 13;19:1932396. doi: 10.3389/fnmol.2026.1932396. 
+      PMID: 42947982
 PMC - PMC13370351
 OTO - NOTNLM
 OT  - CYP2E1
@@ -1409,7 +2409,7 @@ PMID- 42389555
 OWN - NLM
 STAT- PubMed-not-MEDLINE
 DCOM- 20260702
-LR  - 20260813
+LR  - 20261122
 IS  - 2162-2531 (Print)
 IS  - 2162-2531 (Electronic)
 IS  - 2162-2531 (Linking)
@@ -1498,6 +2498,7 @@ AD  - Division of Biomedical Sciences, University of California School of Medici
 AD  - Graduate Neuroscience Program, University of California Riverside, Riverside, CA 
       92521, USA.
 LA  - eng
+GR  - R01 NS129555/NS/NINDS NIH HHS/United States
 PT  - Journal Article
 DEP - 20260612
 PL  - United States
@@ -2205,7 +3206,7 @@ PMID- 42041789
 OWN - NLM
 STAT- PubMed-not-MEDLINE
 DCOM- 20260427
-LR  - 20260813
+LR  - 20261122
 IS  - 2076-3425 (Print)
 IS  - 2076-3425 (Electronic)
 IS  - 2076-3425 (Linking)
@@ -2258,6 +3259,7 @@ AD  - Sidney Kimmel College of Medicine, Thomas Jefferson University, 1035 Walnu
       Street, Philadelphia, PA 19107, USA.
 AD  - Great Ormond Street Hospital NHS Trust, Great Ormond Street, London WC1N 3JH, UK.
 LA  - eng
+GR  - R21 NS117112/NS/NINDS NIH HHS/United States
 GR  - R21NS117112 (RS)/Swank Foundation/
 GR  - no number/start-up funds from the Nemours Foundation/
 PT  - Journal Article
@@ -2707,13 +3709,17 @@ SO  - Front Immunol. 2026 Mar 18;17:1782547. doi: 10.3389/fimmu.2026.1782547.
 
 PMID- 41917775
 OWN - NLM
-STAT- Publisher
-LR  - 20260813
+STAT- MEDLINE
+DCOM- 20261005
+LR  - 20261005
 IS  - 2328-9503 (Electronic)
 IS  - 2328-9503 (Linking)
-DP  - 2026 Mar 31
+VI  - 13
+IP  - 10
+DP  - 2026 Oct
 TI  - Relationship Between Neurologic Symptoms and Signs and FMR1 Genotype in 
       Premutation Carriers.
+PG  - 2068-2077
 LID - 10.1002/acn3.70375 [doi]
 AB  - BACKGROUND AND OBJECTIVES: Fragile X-associated Tremor/Ataxia Syndrome (FXTAS) is 
       the most severe late-onset condition caused by a premutation in the FMR1 gene, 
@@ -2803,7 +3809,24 @@ PL  - United States
 TA  - Ann Clin Transl Neurol
 JT  - Annals of clinical and translational neurology
 JID - 101623278
+RN  - 139135-51-6 (Fragile X Messenger Ribonucleoprotein 1)
+RN  - 0 (FMR1 protein, human)
+RN  - Fragile X Tremor Ataxia Syndrome
 SB  - IM
+MH  - Humans
+MH  - *Fragile X Messenger Ribonucleoprotein 1/genetics
+MH  - Male
+MH  - Female
+MH  - *Fragile X Syndrome/genetics/physiopathology/diagnosis/complications
+MH  - *Tremor/genetics/physiopathology/diagnosis
+MH  - *Ataxia/genetics/physiopathology/diagnosis
+MH  - Aged
+MH  - Middle Aged
+MH  - Heterozygote
+MH  - Genotype
+MH  - Trinucleotide Repeat Expansion
+MH  - Adult
+MH  - Aged, 80 and over
 PMC - PMC13394192
 OTO - NOTNLM
 OT  - CGG expansion
@@ -2813,26 +3836,27 @@ OT  - mRNA predictors
 OT  - neurological involvement
 COIS- The authors declare no conflicts of interest.
 EDAT- 2026/04/01 07:04
-MHDA- 2026/04/01 07:04
+MHDA- 2026/10/05 11:31
 PMCR- 2026/03/31
 CRDT- 2026/04/01 00:43
 PHST- 2026/02/05 00:00 [revised]
 PHST- 2025/09/29 00:00 [received]
 PHST- 2026/03/06 00:00 [accepted]
-PHST- 2026/04/01 07:04 [medline]
+PHST- 2026/10/05 11:31 [medline]
 PHST- 2026/04/01 07:04 [pubmed]
 PHST- 2026/04/01 00:43 [entrez]
 PHST- 2026/03/31 00:00 [pmc-release]
 AID - ACN370375 [pii]
 AID - 10.1002/acn3.70375 [doi]
-PST - aheadofprint
-SO  - Ann Clin Transl Neurol. 2026 Mar 31:10.1002/acn3.70375. doi: 10.1002/acn3.70375.
+PST - ppublish
+SO  - Ann Clin Transl Neurol. 2026 Oct;13(10):2068-2077. doi: 10.1002/acn3.70375. Epub 
+      2026 Mar 31.
 
 PMID- 41806827
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20260710
-LR  - 20260813
+LR  - 20261122
 IS  - 2666-979X (Electronic)
 IS  - 2666-979X (Linking)
 VI  - 6
@@ -2919,6 +3943,10 @@ AD  - Department of Psychiatry, University of California, San Diego, La Jolla, C
       Pediatrics, University of California, San Diego, La Jolla, CA 92093, USA. 
       Electronic address: jsebat@ucsd.edu.
 LA  - eng
+GR  - R01 HG010149/HG/NHGRI NIH HHS/United States
+GR  - R01 MH113715/MH/NIMH NIH HHS/United States
+GR  - R56 MH133899/MH/NIMH NIH HHS/United States
+GR  - U01 DA051234/DA/NIDA NIH HHS/United States
 PT  - Journal Article
 DEP - 20260309
 PL  - United States
@@ -2977,7 +4005,7 @@ PMID- 41792844
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20260710
-LR  - 20260813
+LR  - 20261028
 IS  - 2051-5960 (Electronic)
 IS  - 2051-5960 (Linking)
 VI  - 14
@@ -3040,11 +4068,11 @@ AD  - Department of Neurology, Washington University School of Medicine, Saint L
       MO, USA. weihlc@wustl.edu.
 LA  - eng
 GR  - R01 NS086810/NS/NINDS NIH HHS/United States
-GR  - P50 HD104463/HD/NICHD NIH HHS/United States
 GR  - K24 AR073317/AR/NIAMS NIH HHS/United States
 GR  - P50 HD118707/HD/NICHD NIH HHS/United States
-GR  - R01 AG031867/AG/NIA NIH HHS/United States
 GR  - R21 NS129096/NS/NINDS NIH HHS/United States
+GR  - R01 AG031867/AG/NIA NIH HHS/United States
+GR  - P50 HD104463/HD/NICHD NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, N.I.H., Extramural
 DEP - 20260306
@@ -3450,7 +4478,7 @@ PMID- 41717020
 OWN - NLM
 STAT- PubMed-not-MEDLINE
 DCOM- 20260220
-LR  - 20260813
+LR  - 20261112
 IS  - 2589-0042 (Electronic)
 IS  - 2589-0042 (Linking)
 VI  - 29
@@ -3523,6 +4551,8 @@ AD  - Department of Biological Science and Technology, National Yang Ming Chiao 
 AD  - Center for Intelligent Drug Systems and Smart Bio-Devices (IDS2B), National Yang 
       Ming Chiao Tung University, Hsinchu 300093, Taiwan.
 LA  - eng
+GR  - P40 OD010440/OD/NIH HHS/United States
+GR  - R01 NS087544/NS/NINDS NIH HHS/United States
 PT  - Journal Article
 DEP - 20260127
 PL  - United States
@@ -4043,13 +5073,12 @@ OT  - midlife cognition
 OT  - semantic interference
 EDAT- 2026/01/20 07:43
 MHDA- 2026/03/10 07:00
-PMCR- 2026/03/05
+PMCR- 2026/03/11
 CRDT- 2026/01/20 03:33
 PHST- 2026/03/10 07:00 [medline]
 PHST- 2026/01/20 07:43 [pubmed]
 PHST- 2026/01/20 03:33 [entrez]
-PHST- 2026/03/05 00:00 [pmc-release]
-AID - 10.1177_13872877251414950 [pii]
+PHST- 2026/03/11 00:00 [pmc-release]
 AID - 10.1177/13872877251414950 [doi]
 PST - ppublish
 SO  - J Alzheimers Dis. 2026 Mar;110(1):335-350. doi: 10.1177/13872877251414950. Epub 
@@ -4517,7 +5546,7 @@ PMID- 41409170
 OWN - NLM
 STAT- PubMed-not-MEDLINE
 DCOM- 20251218
-LR  - 20251218
+LR  - 20261106
 IS  - 2575-9108 (Electronic)
 IS  - 2575-9108 (Linking)
 VI  - 8
@@ -4840,7 +5869,7 @@ PMID- 41372183
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20260115
-LR  - 20260119
+LR  - 20261110
 IS  - 2041-1723 (Electronic)
 IS  - 2041-1723 (Linking)
 VI  - 17
@@ -4917,6 +5946,8 @@ GR  - 2021/42/E/NZ1/00336/Narodowe Centrum Nauki (National Science Centre)/
 GR  - 2022/45/B/NZ2/02183/Narodowe Centrum Nauki (National Science Centre)/
 GR  - 2020/38/A/NZ3/00498/Narodowe Centrum Nauki (National Science Centre)/
 PT  - Journal Article
+PT  - Research Support, N.I.H., Extramural
+PT  - Research Support, Non-U.S. Gov't
 DEP - 20251210
 PL  - England
 TA  - Nat Commun
@@ -5560,7 +6591,7 @@ PMID- 41145158
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20251027
-LR  - 20260813
+LR  - 20261122
 IS  - 1944-7558 (Electronic)
 IS  - 1944-7515 (Print)
 IS  - 1944-7558 (Linking)
@@ -5620,8 +6651,10 @@ AD  - Leann Smith DaWalt, Jinkuk Hong, and Catherine Rogers Gaspar, Waisman Cent
       Massachusetts-Amherst; Elizabeth M. Berry-Kravis, Rush University Medical Center; 
       and Marsha R. Mailick, Waisman Center, University of Wisconsin-Madison.
 LA  - eng
+GR  - P30 HD003110/HD/NICHD NIH HHS/United States
 GR  - P50 HD105353/HD/NICHD NIH HHS/United States
 GR  - R01 HD082110/HD/NICHD NIH HHS/United States
+GR  - T32 HD007489/HD/NICHD NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, N.I.H., Extramural
 PL  - United States
@@ -5677,7 +6710,7 @@ PMID- 41120736
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20251201
-LR  - 20260710
+LR  - 20261201
 IS  - 1476-5438 (Electronic)
 IS  - 1018-4813 (Print)
 IS  - 1018-4813 (Linking)
@@ -6019,7 +7052,7 @@ PMID- 41028987
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20260207
-LR  - 20260209
+LR  - 20261027
 IS  - 1531-8257 (Electronic)
 IS  - 0885-3185 (Print)
 IS  - 0885-3185 (Linking)
@@ -6243,6 +7276,7 @@ AD  - Bavarian Genomes Network for Rare Disorders, Munich, Germany.
 AD  - Institute for Advanced Study, Technical University of Munich, Garching, Germany.
 LA  - eng
 PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
 DEP - 20250930
 PL  - United States
 TA  - Mov Disord
@@ -6721,7 +7755,7 @@ PMID- 40877251
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20250828
-LR  - 20250902
+LR  - 20261122
 IS  - 2158-3188 (Electronic)
 IS  - 2158-3188 (Linking)
 VI  - 15
@@ -7000,7 +8034,7 @@ PMID- 40879637
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20260413
-LR  - 20260413
+LR  - 20261016
 IS  - 1531-8257 (Electronic)
 IS  - 0885-3185 (Linking)
 VI  - 40
@@ -7147,6 +8181,7 @@ GR  - 113-A-CC-5401-64841/National Taiwan University Hospital/
 GR  - NHRI-EX114-11407NI/National Health Research Institutes/
 GR  - 113-2811-B-002 -031/National Science and Technology Council/
 PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
 DEP - 20250715
 PL  - United States
 TA  - Mov Disord
@@ -10089,7 +11124,7 @@ PMID- 40149430
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20250515
-LR  - 20260127
+LR  - 20261003
 IS  - 2073-4425 (Electronic)
 IS  - 2073-4425 (Linking)
 VI  - 16
@@ -10159,7 +11194,15 @@ AUID- ORCID: 0000-0003-3615-6958
 AD  - Department of Pharmacology, Weill Medical College, Cornell University, New York, 
       NY 10065, USA.
 LA  - eng
+GR  - R01 AG054720/AG/NIA NIH HHS/United States
+GR  - R01 NS128087/NS/NINDS NIH HHS/United States
 GR  - P30 CA008748/CA/NCI NIH HHS/United States
+GR  - S10 OD030335/OD/NIH HHS/United States
+GR  - T32 HD060600/HD/NICHD NIH HHS/United States
+GR  - R35 NS116846/NS/NINDS NIH HHS/United States
+GR  - R35 NS111631/NS/NINDS NIH HHS/United States
+GR  - R21 NS116545/NS/NINDS NIH HHS/United States
+GR  - R01 NS064516/NS/NINDS NIH HHS/United States
 GR  - 1R35NS111631-05X1/NH/NIH HHS/United States
 PT  - Journal Article
 DEP - 20250225
@@ -10385,7 +11428,7 @@ PMID- 40141297
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20250515
-LR  - 20260925
+LR  - 20261122
 IS  - 1422-0067 (Electronic)
 IS  - 1422-0067 (Linking)
 VI  - 26
@@ -10431,6 +11474,7 @@ AD  - Section on Gene Structure and Disease, Laboratory of Cell and Molecular Bi
       Institutes of Health, Bethesda, MD 20892, USA.
 LA  - eng
 GR  - Z01 DK057808/ImNIH/Intramural NIH HHS/United States
+GR  - ZIA DK057808/ImNIH/Intramural NIH HHS/United States
 GR  - DK057808/Intramural Program of the National Institute of Diabetes and Digestive 
       and Kidney Diseases/
 PT  - Journal Article
@@ -11046,7 +12090,7 @@ PMID- 39588919
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20241126
-LR  - 20260415
+LR  - 20261122
 IS  - 2324-9269 (Electronic)
 IS  - 2324-9269 (Linking)
 VI  - 12
@@ -11132,16 +12176,18 @@ AD  - Department of Biochemistry and Molecular Medicine, University of Californi
 AD  - School of Medicine and MIND Institute, University of California Davis Medical 
       Center, Davis, California, USA.
 LA  - eng
-GR  - CF06/0269/National Health and Medical Research Council/
+GR  - R01 HD036071/HD/NICHD NIH HHS/United States
 GR  - F20231230/Rebecca L Cooper Medical Research Foundation/
-GR  - APP1172990/National Health and Medical Research Council/
-GR  - IDDRC P50 HD103526/Eunice Kennedy Shriver National Institute of Child Health and 
-      Human Development/
 GR  - HD 036071/Eunice Kennedy Shriver National Institute of Child Health and Human 
       Development/
-GR  - R01 HD036071/HD/NICHD NIH HHS/United States
+GR  - CF06/0269/National Health and Medical Research Council/
+GR  - IDDRC P50 HD103526/Eunice Kennedy Shriver National Institute of Child Health and 
+      Human Development/
+GR  - APP1172990/National Health and Medical Research Council/
+GR  - P50 HD103526/HD/NICHD NIH HHS/United States
 GR  - National Institute of Child Health and Human Development/
 PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
 PL  - United States
 TA  - Mol Genet Genomic Med
 JT  - Molecular genetics & genomic medicine
@@ -12277,7 +13323,7 @@ SO  - Brain Commun. 2024 Jun 29;6(4):fcae217. doi: 10.1093/braincomms/fcae217.
 PMID- 38946987
 OWN - NLM
 STAT- PubMed-not-MEDLINE
-LR  - 20241108
+LR  - 20261122
 IS  - 2693-5015 (Electronic)
 IS  - 2693-5015 (Linking)
 DP  - 2024 Jun 14
@@ -12335,7 +13381,6 @@ FAU - Ethridge, Lauren E
 AU  - Ethridge LE
 AD  - University of Oklahoma.
 LA  - eng
-GR  - R01 HD076189/HD/NICHD NIH HHS/United States
 PT  - Journal Article
 PT  - Preprint
 DEP - 20240614
@@ -12944,7 +13989,7 @@ PMID- 38412259
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20240609
-LR  - 20260606
+LR  - 20261107
 IS  - 1362-4962 (Electronic)
 IS  - 0305-1048 (Print)
 IS  - 0305-1048 (Linking)
@@ -13032,17 +14077,23 @@ AUID- ORCID: 0000-0003-4781-6376
 AD  - Department of Neurology, University of Michigan, Ann Arbor, MI 48109, USA.
 AD  - Ann Arbor Veterans Administration Healthcare, Ann Arbor, MI 48109, USA.
 LA  - eng
+GR  - RF1 AG062171/AG/NIA NIH HHS/United States
 GR  - R01 NS086810/NS/NINDS NIH HHS/United States
 GR  - Alzheimer's Association Research Fellowship/
+GR  - P50 HD104463/HD/NICHD NIH HHS/United States
 GR  - RF1 AG062077/AG/NIA NIH HHS/United States
 GR  - T32 GM007863/GM/NIGMS NIH HHS/United States
 GR  - BX004842/VA BLRD/
 GR  - I01 BX004842/BX/BLRD VA/United States
 GR  - P01 NS084974/NS/NINDS NIH HHS/United States
+GR  - T32 GM149391/GM/NIGMS NIH HHS/United States
 GR  - R01 NS099280/NS/NINDS NIH HHS/United States
+GR  - R01 NS113943/NS/NINDS NIH HHS/United States
 GR  - Cellular and Molecular Biology Graduate Program, University of Michigan/
 GR  - R35 NS097273/NS/NINDS NIH HHS/United States
+GR  - R56 NS128110/NS/NINDS NIH HHS/United States
 GR  - P50HD104463/GF/NIH HHS/United States
+GR  - R01 NS097542/NS/NINDS NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, N.I.H., Extramural
 PT  - Research Support, Non-U.S. Gov't
@@ -13378,7 +14429,7 @@ PMID- 38134876
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20231225
-LR  - 20260127
+LR  - 20261121
 IS  - 1097-4172 (Electronic)
 IS  - 0092-8674 (Print)
 IS  - 0092-8674 (Linking)
@@ -13494,14 +14545,13 @@ AD  - Department of Bioengineering, University of Pennsylvania, Philadelphia, PA
       Department of Genetics, University of Pennsylvania, Philadelphia, PA, USA. 
       Electronic address: jcremins@seas.upenn.edu.
 LA  - eng
-GR  - DP1 MH129957/MH/NIMH NIH HHS/United States
 GR  - U01 DA052715/DA/NIDA NIH HHS/United States
-GR  - F30 HD098015/HD/NICHD NIH HHS/United States
-GR  - U01 DK127405/DK/NIDDK NIH HHS/United States
-GR  - R35 GM128903/GM/NIGMS NIH HHS/United States
-GR  - R01 MH120269/MH/NIMH NIH HHS/United States
 GR  - R37 MH120269/MH/NIMH NIH HHS/United States
+GR  - U01 DK127405/DK/NIDDK NIH HHS/United States
+GR  - R01 MH120269/MH/NIMH NIH HHS/United States
 GR  - F31 NS129317/NS/NINDS NIH HHS/United States
+GR  - R35 GM128903/GM/NIGMS NIH HHS/United States
+GR  - DP1 MH129957/MH/NIMH NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, N.I.H., Extramural
 PT  - Research Support, Non-U.S. Gov't
@@ -14147,7 +15197,7 @@ PMID- 37628570
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20230828
-LR  - 20230829
+LR  - 20261121
 IS  - 2073-4425 (Electronic)
 IS  - 2073-4425 (Linking)
 VI  - 14
@@ -14211,6 +15261,7 @@ AD  - Center for Neurobehavioral Genetics, Jane and Terry Semel Institute for
 AD  - Department of Psychiatry, Erasmus University Medical Center, 3015 GD Rotterdam, 
       The Netherlands.
 LA  - eng
+GR  - R01 MH115676/MH/NIMH NIH HHS/United States
 GR  - RF1 AG058484/AG/NIA NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, N.I.H., Extramural
@@ -15479,7 +16530,7 @@ PMID- 37146135
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20230508
-LR  - 20260127
+LR  - 20261121
 IS  - 2375-2548 (Electronic)
 IS  - 2375-2548 (Linking)
 VI  - 9
@@ -15631,6 +16682,17 @@ AD  - Macquarie University Centre for Motor Neuron Disease Research, Faculty of
       Medicine, Health and Human Sciences, Macquarie University, Sydney, NSW 2109, 
       Australia.
 LA  - eng
+GR  - UM1 HG008898/HG/NHGRI NIH HHS/United States
+GR  - R01 HL083141/HL/NHLBI NIH HHS/United States
+GR  - R01 HL092577/HL/NHLBI NIH HHS/United States
+GR  - R01 HL120393/HL/NHLBI NIH HHS/United States
+GR  - UM1 HG008895/HG/NHGRI NIH HHS/United States
+GR  - U54 HG003273/HG/NHGRI NIH HHS/United States
+GR  - R01 HL117626/HL/NHLBI NIH HHS/United States
+GR  - U01 HG004735/HG/NHGRI NIH HHS/United States
+GR  - U01 HL120393/HL/NHLBI NIH HHS/United States
+GR  - HHSN268201500015C/HL/NHLBI NIH HHS/United States
+GR  - R01 HL066216/HL/NHLBI NIH HHS/United States
 PT  - Journal Article
 DEP - 20230505
 PL  - United States
@@ -17005,7 +18067,7 @@ PMID- 35701103
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20221124
-LR  - 20260508
+LR  - 20261028
 IS  - 1468-6244 (Electronic)
 IS  - 0022-2593 (Print)
 IS  - 0022-2593 (Linking)
@@ -17110,6 +18172,7 @@ AU  - Sobrian SK
 AD  - Department of Pharmacology, Howard University College of Medicine, Washington, 
       District of Columbia, USA.
 LA  - eng
+GR  - P50 HD104463/HD/NICHD NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, Non-U.S. Gov't
 DEP - 20220614
@@ -17156,7 +18219,7 @@ PMID- 35681093
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20230308
-LR  - 20260127
+LR  - 20261030
 IS  - 1530-0447 (Electronic)
 IS  - 0031-3998 (Linking)
 VI  - 93
@@ -17385,7 +18448,7 @@ PMID- 35182509
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20220321
-LR  - 20260518
+LR  - 20261031
 IS  - 1474-4465 (Electronic)
 IS  - 1474-4422 (Print)
 IS  - 1474-4422 (Linking)
@@ -17522,7 +18585,6 @@ CN  - Genomics England Research Consortium
 LA  - eng
 GR  - MR/L501542/1/MRC_/Medical Research Council/United Kingdom
 GR  - G1001253/MRC_/Medical Research Council/United Kingdom
-GR  - MC_PC_14089/MRC_/Medical Research Council/United Kingdom
 GR  - MR/M009203/1/MRC_/Medical Research Council/United Kingdom
 GR  - MR/S035699/1/MRC_/Medical Research Council/United Kingdom
 GR  - MC_EX_MR/M009203/1/MRC_/Medical Research Council/United Kingdom
@@ -17535,6 +18597,8 @@ GR  - G0701075/MRC_/Medical Research Council/United Kingdom
 GR  - MR/K000608/1/MRC_/Medical Research Council/United Kingdom
 GR  - DH_/Department of Health/United Kingdom
 GR  - G-1307/PUK_/Parkinson's UK/United Kingdom
+GR  - 221951/WT_/Wellcome Trust/United Kingdom
+GR  - MC_PC_14089/MRC_/Medical Research Council/United Kingdom
 GR  - MC_UU_00015/9/MRC_/Medical Research Council/United Kingdom
 GR  - MR/S006753/1/MRC_/Medical Research Council/United Kingdom
 PT  - Journal Article
@@ -18964,7 +20028,7 @@ SO  - Front Neurosci. 2021 Dec 3;15:766802. doi: 10.3389/fnins.2021.766802. eCol
 PMID- 34880790
 OWN - NLM
 STAT- PubMed-not-MEDLINE
-LR  - 20211211
+LR  - 20261121
 IS  - 1664-0640 (Print)
 IS  - 1664-0640 (Electronic)
 IS  - 1664-0640 (Linking)
@@ -19058,6 +20122,7 @@ AU  - Storey E
 AD  - Department of Medicine (Neuroscience), Monash University, Alfred Hospital Campus, 
       Melbourne, VIC, Australia.
 LA  - eng
+GR  - R01 HD036071/HD/NICHD NIH HHS/United States
 PT  - Journal Article
 DEP - 20211122
 PL  - Switzerland
@@ -19096,7 +20161,7 @@ PMID- 34845661
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20221028
-LR  - 20260127
+LR  - 20261030
 IS  - 1473-4230 (Electronic)
 IS  - 1473-4222 (Linking)
 VI  - 21
@@ -19320,7 +20385,7 @@ PMID- 34738199
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20220125
-LR  - 20260127
+LR  - 20261010
 IS  - 1867-0687 (Electronic)
 VI  - 17
 IP  - 6
@@ -20804,7 +21869,7 @@ SO  - J Med Genet. 2022 Jul;59(7):706-709. doi: 10.1136/jmedgenet-2021-107758. E
 PMID- 34296199
 OWN - NLM
 STAT- PubMed-not-MEDLINE
-LR  - 20230127
+LR  - 20261121
 IS  - 2666-027X (Electronic)
 IS  - 2666-027X (Linking)
 VI  - 1
@@ -20874,16 +21939,15 @@ AD  - Department of Molecular Biosciences, University of California, Davis, Scho
 AD  - MIND Institute, University of California, Davis, School of Medicine, Sacramento, 
       CA 95817, USA.
 LA  - eng
-GR  - P01 ES011269/ES/NIEHS NIH HHS/United States
-GR  - P30 ES005605/ES/NIEHS NIH HHS/United States
-GR  - U54 HD079125/HD/NICHD NIH HHS/United States
-GR  - T32 ES007059/ES/NIEHS NIH HHS/United States
-GR  - P50 HD103526/HD/NICHD NIH HHS/United States
-GR  - R00 ES029537/ES/NIEHS NIH HHS/United States
-GR  - UL1 TR001860/TR/NCATS NIH HHS/United States
 GR  - P30 ES023513/ES/NIEHS NIH HHS/United States
-GR  - P42 ES013661/ES/NIEHS NIH HHS/United States
+GR  - T32 ES007059/ES/NIEHS NIH HHS/United States
+GR  - R00 ES029537/ES/NIEHS NIH HHS/United States
+GR  - P30 ES005605/ES/NIEHS NIH HHS/United States
 GR  - R01 ES014901/ES/NIEHS NIH HHS/United States
+GR  - P50 HD103526/HD/NICHD NIH HHS/United States
+GR  - UL1 TR001860/TR/NCATS NIH HHS/United States
+GR  - U54 HD079125/HD/NICHD NIH HHS/United States
+GR  - P01 ES011269/ES/NIEHS NIH HHS/United States
 PT  - Journal Article
 DEP - 20200910
 PL  - Netherlands
@@ -21278,7 +22342,7 @@ PMID- 34117786
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20211021
-LR  - 20260127
+LR  - 20261028
 IS  - 1531-8257 (Electronic)
 IS  - 0885-3185 (Print)
 IS  - 0885-3185 (Linking)
@@ -21349,6 +22413,7 @@ AD  - Department of Neurological Sciences, Rush University, Chicago, Illinois, U
 LA  - eng
 GR  - R01 NS086810/NS/NINDS NIH HHS/United States
 GR  - R01 MH121438/MH/NIMH NIH HHS/United States
+GR  - P50 HD104463/HD/NICHD NIH HHS/United States
 GR  - R01 HD084563/HD/NICHD NIH HHS/United States
 GR  - P30 HD003110/HD/NICHD NIH HHS/United States
 GR  - R01 HD082110/HD/NICHD NIH HHS/United States
@@ -21747,7 +22812,7 @@ PMID- 34046842
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20220406
-LR  - 20260127
+LR  - 20261010
 IS  - 1473-4230 (Electronic)
 IS  - 1473-4222 (Linking)
 VI  - 21
@@ -21922,7 +22987,7 @@ PMID- 33856019
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20220303
-LR  - 20260127
+LR  - 20261028
 IS  - 1460-2083 (Electronic)
 IS  - 0964-6906 (Print)
 IS  - 0964-6906 (Linking)
@@ -21982,9 +23047,10 @@ AU  - Nelson DL
 AD  - Department of Molecular and Human Genetics, Baylor College of Medicine, Houston, 
       TX 77030, USA.
 LA  - eng
+GR  - P50 HD104463/HD/NICHD NIH HHS/United States
 GR  - P30 CA125123/CA/NCI NIH HHS/United States
-GR  - R01 NS051630/NS/NINDS NIH HHS/United States
 GR  - R21 HD084802/HD/NICHD NIH HHS/United States
+GR  - R01 NS051630/NS/NINDS NIH HHS/United States
 GR  - T32 GM008307/GM/NIGMS NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, N.I.H., Extramural
@@ -22227,7 +23293,7 @@ SO  - Hum Mol Genet. 2021 Aug 28;30(18):1677-1692. doi: 10.1093/hmg/ddab087.
 PMID- 33709078
 OWN - NLM
 STAT- PubMed-not-MEDLINE
-LR  - 20250106
+LR  - 20261028
 IS  - 2632-1297 (Electronic)
 IS  - 2632-1297 (Linking)
 VI  - 3
@@ -22319,6 +23385,7 @@ AD  - Department of Pathology, Amsterdam Neuroscience, Amsterdam University Medi
       Centre, Amsterdam, The Netherlands.
 LA  - eng
 GR  - I01 BX004842/BX/BLRD VA/United States
+GR  - P50 HD104463/HD/NICHD NIH HHS/United States
 GR  - R01 NS086810/NS/NINDS NIH HHS/United States
 GR  - R01 NS099280/NS/NINDS NIH HHS/United States
 PT  - Journal Article
@@ -22731,7 +23798,7 @@ SO  - Nat Commun. 2021 Feb 24;12(1):1265. doi: 10.1038/s41467-021-21021-w.
 PMID- 33585555
 OWN - NLM
 STAT- PubMed-not-MEDLINE
-LR  - 20220309
+LR  - 20261121
 IS  - 2296-889X (Print)
 IS  - 2296-889X (Electronic)
 IS  - 2296-889X (Linking)
@@ -22819,12 +23886,10 @@ AD  - Department of Biochemistry and Molecular Medicine, University of Californi
 AD  - Medical Investigation of Neurodevelopmental Disorders Institute, University of 
       California Davis School of Medicine, Davis, CA, United States.
 LA  - eng
-GR  - R56 ES014901/ES/NIEHS NIH HHS/United States
+GR  - P50 HD103526/HD/NICHD NIH HHS/United States
+GR  - R01 HD036071/HD/NICHD NIH HHS/United States
 GR  - R01 NS107131/NS/NINDS NIH HHS/United States
 GR  - UL1 TR001860/TR/NCATS NIH HHS/United States
-GR  - P50 HD103526/HD/NICHD NIH HHS/United States
-GR  - R01 ES014901/ES/NIEHS NIH HHS/United States
-GR  - R01 HD036071/HD/NICHD NIH HHS/United States
 PT  - Journal Article
 DEP - 20210129
 PL  - Switzerland
@@ -23461,7 +24526,7 @@ SO  - Exp Cell Res. 2021 Jan 15;398(2):112419. doi: 10.1016/j.yexcr.2020.112419.
 PMID- 33195422
 OWN - NLM
 STAT- PubMed-not-MEDLINE
-LR  - 20210214
+LR  - 20261121
 IS  - 2296-889X (Print)
 IS  - 2296-889X (Electronic)
 IS  - 2296-889X (Linking)
@@ -23534,11 +24599,10 @@ AD  - Department of Molecular Biosciences, School of Veterinary Medicine, Univer
 AD  - MIND Institute, University of California Davis Medical Center, Sacramento, CA, 
       United States.
 LA  - eng
-GR  - U54 HD079125/HD/NICHD NIH HHS/United States
-GR  - UL1 TR001860/TR/NCATS NIH HHS/United States
-GR  - U50 DD000596/DD/NCBDD CDC HHS/United States
 GR  - P50 HD103526/HD/NICHD NIH HHS/United States
 GR  - R01 HD036071/HD/NICHD NIH HHS/United States
+GR  - U54 HD079125/HD/NICHD NIH HHS/United States
+GR  - UL1 TR001860/TR/NCATS NIH HHS/United States
 PT  - Journal Article
 DEP - 20201022
 PL  - Switzerland
@@ -24411,7 +25475,7 @@ SO  - Genet Test Mol Biomarkers. 2020 Aug;24(8):527-531. doi: 10.1089/gtmb.2019.
 PMID- 32695777
 OWN - NLM
 STAT- PubMed-not-MEDLINE
-LR  - 20250530
+LR  - 20261120
 IS  - 2296-634X (Print)
 IS  - 2296-634X (Electronic)
 IS  - 2296-634X (Linking)
@@ -24471,6 +25535,7 @@ AD  - Laboratory of Cell and Molecular Biology, NIDDK, National Institutes of He
       Bethesda, MD, United States.
 LA  - eng
 GR  - Z01 DK057808/ImNIH/Intramural NIH HHS/United States
+GR  - ZIA DK057808/ImNIH/Intramural NIH HHS/United States
 PT  - Journal Article
 DEP - 20200630
 PL  - Switzerland
@@ -24644,7 +25709,7 @@ PMID- 32589669
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20200831
-LR  - 20250530
+LR  - 20261121
 IS  - 1553-7404 (Electronic)
 IS  - 1553-7390 (Print)
 IS  - 1553-7390 (Linking)
@@ -24696,6 +25761,7 @@ AD  - Section on Gene Structure and Disease, Laboratory of Cell and Molecular Bi
       Institutes of Health, Bethesda, Maryland, United States of America.
 LA  - eng
 GR  - Z01 DK057808/ImNIH/Intramural NIH HHS/United States
+GR  - ZIA DK057808/ImNIH/Intramural NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, N.I.H., Intramural
 DEP - 20200626
@@ -25085,6 +26151,7 @@ PST - ppublish
 SO  - Mol Genet Genomic Med. 2020 Jun;8(6):e1236. doi: 10.1002/mgg3.1236. Epub 2020 Apr 
       12.
 
+
 PMID- 32258228
 OWN - NLM
 STAT- PubMed-not-MEDLINE
@@ -25247,7 +26314,7 @@ PMID- 32066985
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20200413
-LR  - 20260127
+LR  - 20261121
 IS  - 1546-1726 (Electronic)
 IS  - 1097-6256 (Print)
 IS  - 1097-6256 (Linking)
@@ -25339,17 +26406,18 @@ AD  - Department of Neurology, University of Michigan, Ann Arbor, MI, USA.
       petertod@umich.edu.
 AD  - VA Ann Arbor Healthcare System, Ann Arbor, MI, USA. petertod@umich.edu.
 LA  - eng
-GR  - P30 AG053760/AG/NIA NIH HHS/United States
-GR  - R01 NS097542/NS/NINDS NIH HHS/United States
-GR  - R01 NS086810/NS/NINDS NIH HHS/United States
-GR  - F32 NS089124/NS/NINDS NIH HHS/United States
-GR  - F31 NS113513/NS/NINDS NIH HHS/United States
-GR  - T32 NS076401/NS/NINDS NIH HHS/United States
-GR  - K99 GM126064/GM/NIGMS NIH HHS/United States
-GR  - T32 NS007222/NS/NINDS NIH HHS/United States
-GR  - R01 NS099280/NS/NINDS NIH HHS/United States
 GR  - K08 NS069809/NS/NINDS NIH HHS/United States
+GR  - R01 NS099280/NS/NINDS NIH HHS/United States
+GR  - P30 NS055077/NS/NINDS NIH HHS/United States
+GR  - R01 NS086810/NS/NINDS NIH HHS/United States
+GR  - P30 AG053760/AG/NIA NIH HHS/United States
 GR  - F31 NS090883/NS/NINDS NIH HHS/United States
+GR  - T32 NS007222/NS/NINDS NIH HHS/United States
+GR  - F31 NS113513/NS/NINDS NIH HHS/United States
+GR  - R01 NS097542/NS/NINDS NIH HHS/United States
+GR  - K99 GM126064/GM/NIGMS NIH HHS/United States
+GR  - T32 NS076401/NS/NINDS NIH HHS/United States
+GR  - F32 NS089124/NS/NINDS NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, N.I.H., Extramural
 PT  - Research Support, Non-U.S. Gov't
@@ -26119,7 +27187,6 @@ AID - 10.1016/j.bandc.2019.105511 [doi]
 PST - ppublish
 SO  - Brain Cogn. 2020 Mar;139:105511. doi: 10.1016/j.bandc.2019.105511. Epub 2019 Dec 
       27.
-
 
 PMID- 31880363
 OWN - NLM
@@ -27258,7 +28325,7 @@ PMID- 31481131
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20200730
-LR  - 20240720
+LR  - 20261120
 IS  - 2051-5960 (Electronic)
 IS  - 2051-5960 (Linking)
 VI  - 7
@@ -27343,21 +28410,22 @@ AD  - Department of Biochemistry and Molecular Medicine, University of Californi
 AD  - MIND Institute, University of California Davis Health, Sacramento, California, 
       USA. pjhagerman@ucdavis.edu.
 LA  - eng
-GR  - P30 CA093373/CA/NCI NIH HHS/United States
-GR  - P01 ES011269/ES/NIEHS NIH HHS/United States
-GR  - P30 AG010129/NH/NIH HHS/United States
-GR  - S10 OD018223/OD/NIH HHS/United States
-GR  - R01 ES030318/NH/NIH HHS/United States
-GR  - R01 NS107131/NS/NINDS NIH HHS/United States
-GR  - R01 NS107131/NH/NIH HHS/United States
 GR  - P01 ES011269/NH/NIH HHS/United States
-GR  - R01 GM113929/GM/NIGMS NIH HHS/United States
-GR  - R01 ES030318/ES/NIEHS NIH HHS/United States
-GR  - P50 HD103526/HD/NICHD NIH HHS/United States
-GR  - P30 AG010129/AG/NIA NIH HHS/United States
-GR  - T32OD010931/NH/NIH HHS/United States
 GR  - R01 HD036071/HD/NICHD NIH HHS/United States
 GR  - R01GM113929/NH/NIH HHS/United States
+GR  - R01 ES030318/ES/NIEHS NIH HHS/United States
+GR  - P01 ES011269/ES/NIEHS NIH HHS/United States
+GR  - T32 OD010931/OD/NIH HHS/United States
+GR  - P30 AG010129/NH/NIH HHS/United States
+GR  - T32OD010931/NH/NIH HHS/United States
+GR  - R01 NS107131/NH/NIH HHS/United States
+GR  - R01 ES030318/NH/NIH HHS/United States
+GR  - S10 OD018223/OD/NIH HHS/United States
+GR  - P30 CA093373/CA/NCI NIH HHS/United States
+GR  - R01 GM113929/GM/NIGMS NIH HHS/United States
+GR  - P50 HD103526/HD/NICHD NIH HHS/United States
+GR  - R01 NS107131/NS/NINDS NIH HHS/United States
+GR  - P30 AG010129/AG/NIA NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, N.I.H., Extramural
 PT  - Research Support, Non-U.S. Gov't
@@ -27838,7 +28906,7 @@ PMID- 31332380
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20200128
-LR  - 20260127
+LR  - 20261010
 IS  - 1546-1718 (Electronic)
 IS  - 1061-4036 (Linking)
 VI  - 51
@@ -29179,7 +30247,7 @@ SO  - Cell Rep. 2019 Mar 5;26(10):2531-2539.e4. doi: 10.1016/j.celrep.2019.02.02
 PMID- 30832215
 OWN - NLM
 STAT- PubMed-not-MEDLINE
-LR  - 20250530
+LR  - 20261120
 IS  - 2076-3425 (Print)
 IS  - 2076-3425 (Electronic)
 IS  - 2076-3425 (Linking)
@@ -29236,6 +30304,7 @@ AD  - Section on Gene Structure and Disease, Laboratory of Cell and Molecular Bi
       Institutes of Health, Bethesda, MD 20892, USA. ku@helix.nih.gov.
 LA  - eng
 GR  - Z01 DK057808/ImNIH/Intramural NIH HHS/United States
+GR  - ZIA DK057808/ImNIH/Intramural NIH HHS/United States
 GR  - DK057808/NH/NIH HHS/United States
 PT  - Journal Article
 DEP - 20190301
@@ -29279,7 +30348,7 @@ PMID- 30808398
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20200330
-LR  - 20260127
+LR  - 20261109
 IS  - 2051-5960 (Electronic)
 IS  - 2051-5960 (Linking)
 VI  - 7
@@ -29442,7 +30511,7 @@ PMID- 30665341
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20200803
-LR  - 20260127
+LR  - 20261120
 IS  - 1866-1955 (Electronic)
 IS  - 1866-1947 (Print)
 IS  - 1866-1947 (Linking)
@@ -29513,6 +30582,8 @@ AD  - Clinical Child Psychology Program, University of Kansas, Lawrence, KS, 660
 AD  - Kansas Center for Autism Research and Training (K-CART), University of Kansas, 
       Lawrence, KS, 66045, USA.
 LA  - eng
+GR  - R01 MH112734/MH/NIMH NIH HHS/United States
+GR  - U54 HD090216/HD/NICHD NIH HHS/United States
 GR  - U54HD090216/National Institute of Child Health and Human 
       Development/International
 PT  - Journal Article
@@ -29695,7 +30766,7 @@ PMID- 30606610
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20190715
-LR  - 20250530
+LR  - 20261120
 IS  - 1568-7856 (Electronic)
 IS  - 1568-7864 (Print)
 IS  - 1568-7856 (Linking)
@@ -29751,6 +30822,7 @@ AD  - Section on Gene Structure and Disease, Laboratory of Cell and Molecular Bi
       ku@helix.nih.gov.
 LA  - eng
 GR  - Z01 DK057808/ImNIH/Intramural NIH HHS/United States
+GR  - ZIA DK057808/ImNIH/Intramural NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, N.I.H., Intramural
 DEP - 20181221
@@ -30628,7 +31700,7 @@ PMID- 30312299
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20190215
-LR  - 20260127
+LR  - 20261120
 IS  - 1553-7404 (Electronic)
 IS  - 1553-7390 (Print)
 IS  - 1553-7390 (Linking)
@@ -30685,6 +31757,9 @@ AD  - Section on Gene Structure and Disease, Laboratory of Cell and Molecular Bi
       National Institute of Diabetes, Digestive and Kidney Diseases,National Institutes 
       of Health, Bethesda, MD, United States of America.
 LA  - eng
+GR  - R01 CA076329/CA/NCI NIH HHS/United States
+GR  - Z01 DK057808/ImNIH/Intramural NIH HHS/United States
+GR  - ZIA DK057808/ImNIH/Intramural NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, N.I.H., Extramural
 PT  - Research Support, N.I.H., Intramural
@@ -30743,7 +31818,7 @@ PMID- 30311737
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20190321
-LR  - 20260127
+LR  - 20261120
 IS  - 1601-183X (Electronic)
 IS  - 1601-1848 (Print)
 IS  - 1601-183X (Linking)
@@ -30812,21 +31887,22 @@ AD  - Department of Molecular Biosciences, University of California-Davis, Schoo
 AD  - MIND Institute, University of California-Davis, School of Medicine, Sacramento, 
       California.
 LA  - eng
-GR  - P01 ES011269/ES/NIEHS NIH HHS/United States
+GR  - P30 ES023513/ES/NIEHS NIH HHS/United States
+GR  - HD079125HD088016/HD/NICHD NIH HHS/United States
+GR  - ZIB TR000002/ImNIH/Intramural NIH HHS/United States
+GR  - T32 ES007059/ES/NIEHS NIH HHS/United States
 GR  - R56 ES014901/ES/NIEHS NIH HHS/United States
 GR  - P30 ES005605/ES/NIEHS NIH HHS/United States
-GR  - U54 HD079125/HD/NICHD NIH HHS/United States
-GR  - T32 ES007059/ES/NIEHS NIH HHS/United States
-GR  - R833292/EPA/EPA/United States
-GR  - P50 HD103526/HD/NICHD NIH HHS/United States
-GR  - R01 ES014901/ES/NIEHS NIH HHS/United States
 GR  - UL1 TR000002/TR/NCATS NIH HHS/United States
+GR  - P50 HD103526/HD/NICHD NIH HHS/United States
+GR  - R833292/EPA/EPA/United States
+GR  - UL1 TR001860/TR/NCATS NIH HHS/United States
+GR  - U54 HD079125/HD/NICHD NIH HHS/United States
+GR  - P01 ES011269/ES/NIEHS NIH HHS/United States
+GR  - R01 ES014901/ES/NIEHS NIH HHS/United States
+GR  - TR000002/TR/NCATS NIH HHS/United States
 GR  - F32 HD088016/HD/NICHD NIH HHS/United States
 GR  - ES007059ES011269ES014901/ES/NIEHS NIH HHS/United States
-GR  - HD079125HD088016/HD/NICHD NIH HHS/United States
-GR  - TR000002/TR/NCATS NIH HHS/United States
-GR  - UL1 TR001860/TR/NCATS NIH HHS/United States
-GR  - P30 ES023513/ES/NIEHS NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, N.I.H., Extramural
 PT  - Research Support, Non-U.S. Gov't
@@ -30978,7 +32054,7 @@ SO  - J Fam Psychol. 2019 Jun;33(4):487-492. doi: 10.1037/fam0000458. Epub 2018 
 PMID- 30197656
 OWN - NLM
 STAT- PubMed-not-MEDLINE
-LR  - 20231103
+LR  - 20261109
 IS  - 1664-8021 (Print)
 IS  - 1664-8021 (Electronic)
 IS  - 1664-8021 (Linking)
@@ -31056,12 +32132,11 @@ AU  - Roberts JE
 AD  - Department of Psychology, University of South Carolina, Columbia, SC, United 
       States.
 LA  - eng
-GR  - P30 HD002274/HD/NICHD NIH HHS/United States
-GR  - U54 HD079125/HD/NICHD NIH HHS/United States
-GR  - R01 HD024356/HD/NICHD NIH HHS/United States
 GR  - R01 MH090194/MH/NIMH NIH HHS/United States
 GR  - P30 HD003110/HD/NICHD NIH HHS/United States
 GR  - F32 DC013934/DC/NIDCD NIH HHS/United States
+GR  - U54 HD079125/HD/NICHD NIH HHS/United States
+GR  - R01 HD024356/HD/NICHD NIH HHS/United States
 PT  - Journal Article
 DEP - 20180824
 PL  - Switzerland
@@ -31329,7 +32404,7 @@ SO  - J Cell Biochem. 2019 Feb;120(2):1916-1923. doi: 10.1002/jcb.27505. Epub 20
 PMID- 30158855
 OWN - NLM
 STAT- PubMed-not-MEDLINE
-LR  - 20221013
+LR  - 20261108
 IS  - 1662-5099 (Print)
 IS  - 1662-5099 (Electronic)
 IS  - 1662-5099 (Linking)
@@ -31394,8 +32469,9 @@ AD  - Veterans Administration Ann Arbor Healthcare System, Ann Arbor, MI, United
 LA  - eng
 GR  - I01 BX001689/BX/BLRD VA/United States
 GR  - R01 NS086810/NS/NINDS NIH HHS/United States
-GR  - R01 NS099280/NS/NINDS NIH HHS/United States
 GR  - T32 NS076401/NS/NINDS NIH HHS/United States
+GR  - R01 NS099280/NS/NINDS NIH HHS/United States
+GR  - F31 NS090883/NS/NINDS NIH HHS/United States
 PT  - Journal Article
 DEP - 20180815
 PL  - Switzerland
@@ -31428,7 +32504,7 @@ SO  - Front Mol Neurosci. 2018 Aug 15;11:282. doi: 10.3389/fnmol.2018.00282.
 PMID- 30147707
 OWN - NLM
 STAT- PubMed-not-MEDLINE
-LR  - 20250530
+LR  - 20261109
 IS  - 1664-8021 (Print)
 IS  - 1664-8021 (Electronic)
 IS  - 1664-8021 (Linking)
@@ -31470,6 +32546,7 @@ AD  - Gene Structure and Disease Section, Laboratory of Cell and Molecular Biolo
       Institutes of Health, Bethesda, MD, United States.
 LA  - eng
 GR  - Z01 DK057808/ImNIH/Intramural NIH HHS/United States
+GR  - ZIA DK057808/ImNIH/Intramural NIH HHS/United States
 PT  - Journal Article
 DEP - 20180810
 PL  - Switzerland
@@ -32566,7 +33643,7 @@ SO  - Iran J Child Neurol. 2018 Winter;12(1):36-46.
 PMID- 29375310
 OWN - NLM
 STAT- PubMed-not-MEDLINE
-LR  - 20250530
+LR  - 20261109
 IS  - 1662-5099 (Print)
 IS  - 1662-5099 (Electronic)
 IS  - 1662-5099 (Linking)
@@ -32636,7 +33713,6 @@ AD  - Section on Neuroadaptation and Protein Metabolism, National Institute of M
       Health, National Institutes of Health, United States Department of Health and 
       Human Services, Bethesda, MD, United States.
 LA  - eng
-GR  - ZIA MH000889/ImNIH/Intramural NIH HHS/United States
 PT  - Journal Article
 DEP - 20180112
 PL  - Switzerland
@@ -32913,7 +33989,7 @@ PMID- 29267266
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20190201
-LR  - 20260127
+LR  - 20261010
 IS  - 1530-0366 (Electronic)
 IS  - 1098-3600 (Linking)
 VI  - 20
@@ -35106,7 +36182,7 @@ PMID- 28005950
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20170728
-LR  - 20260127
+LR  - 20261109
 IS  - 1932-6203 (Electronic)
 IS  - 1932-6203 (Linking)
 VI  - 11
@@ -35675,7 +36751,7 @@ SO  - Stem Cell Reports. 2016 Dec 13;7(6):1059-1071. doi: 10.1016/j.stemcr.2016.
 PMID- 27822316
 OWN - NLM
 STAT- PubMed-not-MEDLINE
-LR  - 20191120
+LR  - 20261109
 IS  - 1866-1947 (Print)
 IS  - 1866-1955 (Electronic)
 IS  - 1866-1947 (Linking)
@@ -35733,7 +36809,6 @@ AD  - RTI International, 3040 E. Cornwallis Road, P.O. Box 12194, Research Trian
 LA  - eng
 GR  - P30 HD002274/HD/NICHD NIH HHS/United States
 GR  - R01 HD036071/HD/NICHD NIH HHS/United States
-GR  - U50 DD000596/DD/NCBDD CDC HHS/United States
 PT  - Journal Article
 DEP - 20161103
 PL  - England
@@ -36198,7 +37273,7 @@ PMID- 27761921
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20170619
-LR  - 20260127
+LR  - 20261115
 IS  - 1531-8249 (Electronic)
 IS  - 0364-5134 (Print)
 IS  - 0364-5134 (Linking)
@@ -36625,7 +37700,7 @@ PMID- 27708271
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20170524
-LR  - 20260127
+LR  - 20261010
 IS  - 1435-232X (Electronic)
 IS  - 1434-5161 (Linking)
 VI  - 62
@@ -37135,7 +38210,7 @@ PMID- 27427765
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20170327
-LR  - 20260127
+LR  - 20261109
 IS  - 1553-7404 (Electronic)
 IS  - 1553-7390 (Print)
 IS  - 1553-7390 (Linking)
@@ -37196,7 +38271,6 @@ AD  - Section on Gene Structure and Disease, Laboratory of Cell and Molecular Bi
       National Institute of Diabetes, Digestive and Kidney Diseases, National 
       Institutes of Health, Bethesda, Maryland, United States of America.
 LA  - eng
-GR  - Z01 DK057808/ImNIH/Intramural NIH HHS/United States
 GR  - Z01 DK057808/DK/NIDDK NIH HHS/United States
 PT  - Journal Article
 DEP - 20160718
@@ -37590,7 +38664,7 @@ PMID- 27355445
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20170531
-LR  - 20260127
+LR  - 20261109
 IS  - 1744-4144 (Electronic)
 IS  - 1385-4046 (Print)
 IS  - 1385-4046 (Linking)
@@ -37661,7 +38735,6 @@ LA  - eng
 GR  - P30 HD002274/HD/NICHD NIH HHS/United States
 GR  - R01 MH078041/MH/NIMH NIH HHS/United States
 GR  - U54 HD079125/HD/NICHD NIH HHS/United States
-GR  - U50 DD000596/DD/NCBDD CDC HHS/United States
 GR  - RL1 AG032115/AG/NIA NIH HHS/United States
 GR  - R01 HD036071/HD/NICHD NIH HHS/United States
 PT  - Journal Article
@@ -37709,7 +38782,7 @@ PMID- 27335370
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20170908
-LR  - 20260127
+LR  - 20261108
 IS  - 1530-6860 (Electronic)
 IS  - 0892-6638 (Print)
 IS  - 0892-6638 (Linking)
@@ -37783,11 +38856,10 @@ AD  - Department of Molecular Biosciences, School of Veterinary Medicine, Univer
       of California Davis Medical Center, Sacramento California, USA; and 
       cgiulivi@ucdavis.edu.
 LA  - eng
-GR  - R01 ES020392/ES/NIEHS NIH HHS/United States
-GR  - U54 HD079125/HD/NICHD NIH HHS/United States
-GR  - U50 DD000596/DD/NCBDD CDC HHS/United States
-GR  - R01 HD036071/HD/NICHD NIH HHS/United States
 GR  - R01 ES012691/ES/NIEHS NIH HHS/United States
+GR  - R01 ES020392/ES/NIEHS NIH HHS/United States
+GR  - R01 HD036071/HD/NICHD NIH HHS/United States
+GR  - U54 HD079125/HD/NICHD NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, N.I.H., Extramural
 PT  - Research Support, Non-U.S. Gov't
@@ -38079,7 +39151,7 @@ PMID- 27066582
 OWN - NLM
 STAT- PubMed-not-MEDLINE
 DCOM- 20160412
-LR  - 20220318
+LR  - 20261109
 IS  - 2376-7839 (Print)
 IS  - 2376-7839 (Electronic)
 IS  - 2376-7839 (Linking)
@@ -38149,6 +39221,7 @@ AD  - Department of Neurological Sciences (D.A.H., E.B.-K.), Department of Anato
       Inc. (A.G.H.), Austin, TX.
 LA  - eng
 GR  - K01 HD088762/HD/NICHD NIH HHS/United States
+GR  - R44 HD060450/HD/NICHD NIH HHS/United States
 PT  - Journal Article
 DEP - 20160203
 PL  - United States
@@ -39788,7 +40861,7 @@ PMID- 26322075
 OWN - NLM
 STAT- PubMed-not-MEDLINE
 DCOM- 20150831
-LR  - 20200930
+LR  - 20261109
 IS  - 1664-8021 (Print)
 IS  - 1664-8021 (Electronic)
 IS  - 1664-8021 (Linking)
@@ -39868,7 +40941,6 @@ AU  - Wahlestedt C
 AD  - Center for Therapeutic Innovation and Department of Psychiatry and Behavioral 
       Sciences, Miller School of Medicine, University of Miami Miami, FL, USA.
 LA  - eng
-GR  - R01 MH084880/MH/NIMH NIH HHS/United States
 GR  - R01 NS059866/NS/NINDS NIH HHS/United States
 PT  - Journal Article
 DEP - 20150810
@@ -39904,7 +40976,7 @@ PMID- 26298472
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20170306
-LR  - 20260128
+LR  - 20261121
 IS  - 1473-4230 (Electronic)
 IS  - 1473-4222 (Print)
 IS  - 1473-4222 (Linking)
@@ -40407,7 +41479,7 @@ PMID- 25954027
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20160517
-LR  - 20260128
+LR  - 20261109
 IS  - 1460-2083 (Electronic)
 IS  - 0964-6906 (Print)
 IS  - 0964-6906 (Linking)
@@ -40466,9 +41538,11 @@ AD  - Department of Neurology, University of Michigan, Ann Arbor, MI, USA, Neuro
       U.S. Department of Veterans Affairs Medical Center, Ann Arbor, MI, USA 
       petertod@umich.edu.
 LA  - eng
-GR  - R01 NS086810/NS/NINDS NIH HHS/United States
 GR  - K08NS069809/NS/NINDS NIH HHS/United States
+GR  - R01 NS086810/NS/NINDS NIH HHS/United States
 GR  - R01NS08681001/NS/NINDS NIH HHS/United States
+GR  - I21 BX001841/BX/BLRD VA/United States
+GR  - K08 NS069809/NS/NINDS NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, N.I.H., Extramural
 PT  - Research Support, Non-U.S. Gov't
@@ -40627,7 +41701,7 @@ PMID- 25886163
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20160412
-LR  - 20260128
+LR  - 20261109
 IS  - 1553-7404 (Electronic)
 IS  - 1553-7390 (Print)
 IS  - 1553-7390 (Linking)
@@ -40678,7 +41752,6 @@ AD  - Section on Gene Structure and Disease, Laboratory of Cell and molecular Bi
       Institutes of Health, Bethesda, Maryland, United States of America.
 LA  - eng
 GR  - R01 ES019179/ES/NIEHS NIH HHS/United States
-GR  - Z01 DK057808/ImNIH/Intramural NIH HHS/United States
 GR  - DK057808-07/DK/NIDDK NIH HHS/United States
 GR  - R01ES019179/ES/NIEHS NIH HHS/United States
 PT  - Journal Article
@@ -41221,7 +42294,7 @@ PMID- 25726753
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20151217
-LR  - 20250529
+LR  - 20261108
 IS  - 1098-1004 (Electronic)
 IS  - 1059-7794 (Print)
 IS  - 1059-7794 (Linking)
@@ -41258,6 +42331,7 @@ FAU - Usdin, Karen
 AU  - Usdin K
 LA  - eng
 GR  - Z01 DK057808/ImNIH/Intramural NIH HHS/United States
+GR  - ZIA DK057808/ImNIH/Intramural NIH HHS/United States
 GR  - DK057808-07/DK/NIDDK NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, N.I.H., Extramural
@@ -42720,7 +43794,7 @@ PMID- 25110527
 OWN - NLM
 STAT- PubMed-not-MEDLINE
 DCOM- 20140811
-LR  - 20211021
+LR  - 20261108
 IS  - 1866-1947 (Print)
 IS  - 1866-1955 (Electronic)
 IS  - 1866-1947 (Linking)
@@ -42816,7 +43890,9 @@ AD  - Department of Biochemistry and Molecular Medicine, University of Californi
       USA ; MIND Institute, University of California, Davis, School of Medicine, Davis, 
       CA, USA.
 LA  - eng
+GR  - P30 HD002274/HD/NICHD NIH HHS/United States
 GR  - R01 HD036071/HD/NICHD NIH HHS/United States
+GR  - UL1 TR000002/TR/NCATS NIH HHS/United States
 PT  - Journal Article
 DEP - 20140730
 PL  - England
@@ -43542,7 +44618,7 @@ PMID- 24920338
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20150528
-LR  - 20211021
+LR  - 20261108
 IS  - 1460-2083 (Electronic)
 IS  - 0964-6906 (Print)
 IS  - 0964-6906 (Linking)
@@ -43601,10 +44677,13 @@ AD  - Department of Neurology, University of Michigan Medical School, 109 Zina P
       Pl, Ann Arbor, MI 48109, USA, VA Medical Center, Ann Arbor, MI 48105, USA 
       petertod@umich.edu.
 LA  - eng
-GR  - R01 NS086810/NS/NINDS NIH HHS/United States
-GR  - P30 AG13283/AG/NIA NIH HHS/United States
-GR  - R01NS086810/NS/NINDS NIH HHS/United States
 GR  - K08NS069809/NS/NINDS NIH HHS/United States
+GR  - P30 AG13283/AG/NIA NIH HHS/United States
+GR  - R01 NS086810/NS/NINDS NIH HHS/United States
+GR  - R01NS086810/NS/NINDS NIH HHS/United States
+GR  - I21 BX001841/BX/BLRD VA/United States
+GR  - P30 AG013283/AG/NIA NIH HHS/United States
+GR  - K08 NS069809/NS/NINDS NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, N.I.H., Extramural
 PT  - Research Support, Non-U.S. Gov't
@@ -45111,7 +46190,7 @@ PMID- 24654675
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20150330
-LR  - 20220309
+LR  - 20261108
 IS  - 1557-8534 (Electronic)
 IS  - 1547-3287 (Print)
 IS  - 1547-3287 (Linking)
@@ -45163,14 +46242,15 @@ AU  - Abbeduto L
 FAU - Bhattacharyya, Anita
 AU  - Bhattacharyya A
 LA  - eng
-GR  - P30 HD003352/HD/NICHD NIH HHS/United States
+GR  - R01 NS041564/NS/NINDS NIH HHS/United States
 GR  - UL1 TR000427/TR/NCATS NIH HHS/United States
 GR  - T32 GM007507/GM/NIGMS NIH HHS/United States
 GR  - UL1TR000427/TR/NCATS NIH HHS/United States
 GR  - R01 NS41564/NS/NINDS NIH HHS/United States
 GR  - P30 HD03352/HD/NICHD NIH HHS/United States
-GR  - R01 HD054764/HD/NICHD NIH HHS/United States
 GR  - R21 NS088477/NS/NINDS NIH HHS/United States
+GR  - R01 HD054764/HD/NICHD NIH HHS/United States
+GR  - P30 HD003352/HD/NICHD NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, N.I.H., Extramural
 PT  - Research Support, Non-U.S. Gov't
@@ -46177,7 +47257,7 @@ PMID- 24352881
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20141006
-LR  - 20260128
+LR  - 20261108
 IS  - 1098-1004 (Electronic)
 IS  - 1059-7794 (Print)
 IS  - 1059-7794 (Linking)
@@ -46209,7 +47289,6 @@ AU  - Zhao XN
 FAU - Usdin, Karen
 AU  - Usdin K
 LA  - eng
-GR  - Z01 DK057808/ImNIH/Intramural NIH HHS/United States
 GR  - ZIA DK057808/ImNIH/Intramural NIH HHS/United States
 GR  - DK057808-05/DK/NIDDK NIH HHS/United States
 PT  - Journal Article
@@ -46374,7 +47453,7 @@ PMID- 24261641
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20140617
-LR  - 20260128
+LR  - 20261109
 IS  - 1471-2091 (Electronic)
 IS  - 1471-2091 (Linking)
 VI  - 14
@@ -47414,6 +48493,7 @@ AID - 10.1111/cge.12195 [doi]
 PST - ppublish
 SO  - Clin Genet. 2014 May;85(5):441-5. doi: 10.1111/cge.12195. Epub 2013 Jun 13.
 
+
 PMID- 23602499
 OWN - NLM
 STAT- MEDLINE
@@ -47645,7 +48725,7 @@ PMID- 23553633
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20130712
-LR  - 20260128
+LR  - 20261108
 IS  - 1083-351X (Electronic)
 IS  - 0021-9258 (Print)
 IS  - 0021-9258 (Linking)
@@ -47708,7 +48788,6 @@ GR  - RC1 AG036022/AG/NIA NIH HHS/United States
 GR  - P01ES011269/ES/NIEHS NIH HHS/United States
 GR  - 1R01 HD064817/HD/NICHD NIH HHS/United States
 GR  - P01 ES011269/ES/NIEHS NIH HHS/United States
-GR  - P30 HD002274/HD/NICHD NIH HHS/United States
 GR  - R01 HD064817/HD/NICHD NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, N.I.H., Extramural
@@ -48167,7 +49246,7 @@ PMID- 23250915
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20130830
-LR  - 20260128
+LR  - 20261108
 IS  - 1460-2083 (Electronic)
 IS  - 0964-6906 (Print)
 IS  - 0964-6906 (Linking)
@@ -48219,9 +49298,11 @@ AU  - Todd PK
 LA  - eng
 GR  - K08NS069809/NS/NINDS NIH HHS/United States
 GR  - R01MH085798/MH/NIMH NIH HHS/United States
+GR  - F31 NS073372/NS/NINDS NIH HHS/United States
 GR  - T32 GM008322/GM/NIGMS NIH HHS/United States
 GR  - F31NS073372/NS/NINDS NIH HHS/United States
 GR  - F31 MH097451/MH/NIMH NIH HHS/United States
+GR  - R01 MH085798/MH/NIMH NIH HHS/United States
 GR  - K08 NS069809/NS/NINDS NIH HHS/United States
 GR  - I01 BX001689/BX/BLRD VA/United States
 GR  - T32GM008322/GM/NIGMS NIH HHS/United States
@@ -48356,7 +49437,6 @@ AID - 10.1111/cge.12070 [doi]
 PST - ppublish
 SO  - Clin Genet. 2013 Oct;84(4):382-5. doi: 10.1111/cge.12070. Epub 2012 Dec 25.
 
-
 PMID- 23148490
 OWN - NLM
 STAT- PubMed-not-MEDLINE
@@ -48444,7 +49524,7 @@ PMID- 23146966
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20141003
-LR  - 20260128
+LR  - 20261108
 IS  - 1460-2199 (Electronic)
 IS  - 1047-3211 (Print)
 IS  - 1047-3211 (Linking)
@@ -48723,7 +49803,7 @@ PMID- 22918986
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20140814
-LR  - 20260128
+LR  - 20261108
 IS  - 1460-2199 (Electronic)
 IS  - 1047-3211 (Print)
 IS  - 1047-3211 (Linking)
@@ -48781,10 +49861,14 @@ AU  - Hagerman RJ
 FAU - Olichney, John M
 AU  - Olichney JM
 LA  - eng
-GR  - AG18442/AG/NIA NIH HHS/United States
-GR  - RL1AG032115/AG/NIA NIH HHS/United States
+GR  - R01 AG018442/AG/NIA NIH HHS/United States
 GR  - RL1AG032119/AG/NIA NIH HHS/United States
+GR  - RL1AG032115/AG/NIA NIH HHS/United States
+GR  - RL1 AG032119/AG/NIA NIH HHS/United States
 GR  - UL1DE019583/DE/NIDCR NIH HHS/United States
+GR  - RL1 AG032115/AG/NIA NIH HHS/United States
+GR  - AG18442/AG/NIA NIH HHS/United States
+GR  - UL1 DE019583/DE/NIDCR NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, N.I.H., Extramural
 DEP - 20120823
@@ -49706,7 +50790,7 @@ PMID- 22466801
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20121213
-LR  - 20260128
+LR  - 20261108
 IS  - 1460-2083 (Electronic)
 IS  - 0964-6906 (Print)
 IS  - 0964-6906 (Linking)
@@ -49762,12 +50846,12 @@ AU  - Hagerman PJ
 FAU - Pessah, Isaac N
 AU  - Pessah IN
 LA  - eng
+GR  - RC1 AG036022/AG/NIA NIH HHS/United States
 GR  - R21 NS072094/NS/NINDS NIH HHS/United States
-GR  - RL1 AG032115/AG/NIA NIH HHS/United States
+GR  - UL1 DE019583/DE/NIDCR NIH HHS/United States
 GR  - R01 ES011269/ES/NIEHS NIH HHS/United States
 GR  - RL1 AG032119/AG/NIA NIH HHS/United States
-GR  - RC1 AG036022/AG/NIA NIH HHS/United States
-GR  - UL1 DE019583/DE/NIDCR NIH HHS/United States
+GR  - RL1 AG032115/AG/NIA NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, N.I.H., Extramural
 PT  - Research Support, Non-U.S. Gov't
@@ -51276,7 +52360,7 @@ PMID- 21807882
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20111004
-LR  - 20260128
+LR  - 20261109
 IS  - 1540-8140 (Electronic)
 IS  - 0021-9525 (Print)
 IS  - 0021-9525 (Linking)
@@ -52568,7 +53652,7 @@ PMID- 21430544
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20110928
-LR  - 20260128
+LR  - 20261108
 IS  - 1530-0366 (Electronic)
 IS  - 1098-3600 (Print)
 IS  - 1098-3600 (Linking)
@@ -52652,7 +53736,6 @@ LA  - eng
 GR  - R44 HD060450/HD/NICHD NIH HHS/United States
 GR  - HD02274/HD/NICHD NIH HHS/United States
 GR  - HD040661/HD/NICHD NIH HHS/United States
-GR  - R01 HD040661/HD/NICHD NIH HHS/United States
 GR  - R43HD060450/HD/NICHD NIH HHS/United States
 GR  - R44HD060450/HD/NICHD NIH HHS/United States
 GR  - R43 HD060450/HD/NICHD NIH HHS/United States
@@ -52696,7 +53779,7 @@ PMID- 21389081
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20110823
-LR  - 20260128
+LR  - 20261108
 IS  - 1460-2083 (Electronic)
 IS  - 0964-6906 (Print)
 IS  - 0964-6906 (Linking)
@@ -52748,12 +53831,14 @@ AU  - Yang JE
 FAU - Hagerman, Paul J
 AU  - Hagerman PJ
 LA  - eng
-GR  - R01 HD036071/HD/NICHD NIH HHS/United States
+GR  - UL1 DE019583/DE/NIDCR NIH HHS/United States
 GR  - R01 HD040661/HD/NICHD NIH HHS/United States
 GR  - RL1 AG032119/AG/NIA NIH HHS/United States
-GR  - DA024854/DA/NIDA NIH HHS/United States
-GR  - UL1 RR024146/RR/NCRR NIH HHS/United States
 GR  - DE019583/DE/NIDCR NIH HHS/United States
+GR  - R01 HD036071/HD/NICHD NIH HHS/United States
+GR  - DA024854/DA/NIDA NIH HHS/United States
+GR  - TL1 DA024854/DA/NIDA NIH HHS/United States
+GR  - UL1 RR024146/RR/NCRR NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, N.I.H., Extramural
 DEP - 20110309
@@ -53283,7 +54368,7 @@ PMID- 21051337
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20110531
-LR  - 20211020
+LR  - 20261108
 IS  - 1362-4962 (Electronic)
 IS  - 0305-1048 (Print)
 IS  - 0305-1048 (Linking)
@@ -53327,9 +54412,9 @@ AU  - Wang YH
 FAU - Pearson, Christopher E
 AU  - Pearson CE
 LA  - eng
-GR  - MOP-94966/Canadian Institutes of Health Research/Canada
 GR  - R01 CA085826/CA/NCI NIH HHS/United States
-GR  - Wellcome Trust/United Kingdom
+GR  - MOP-94966/CAPMC/CIHR/Canada
+GR  - WT_/Wellcome Trust/United Kingdom
 PT  - Journal Article
 PT  - Research Support, N.I.H., Extramural
 PT  - Research Support, Non-U.S. Gov't
@@ -53455,7 +54540,7 @@ PMID- 20935171
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20110524
-LR  - 20260128
+LR  - 20261108
 IS  - 1460-2083 (Electronic)
 IS  - 0964-6906 (Print)
 IS  - 0964-6906 (Linking)
@@ -53506,9 +54591,9 @@ FAU - Noctor, Stephen C
 AU  - Noctor SC
 LA  - eng
 GR  - R01 MH094681/MH/NIMH NIH HHS/United States
+GR  - RL1 AG032119/AG/NIA NIH HHS/United States
 GR  - RL1 NS062411/NS/NINDS NIH HHS/United States
 GR  - UL1 DEO19583/PHS HHS/United States
-GR  - RL1 AG032119/AG/NIA NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, N.I.H., Extramural
 PT  - Research Support, Non-U.S. Gov't
@@ -53549,7 +54634,7 @@ PMID- 20858229
 OWN - NLM
 STAT- PubMed-not-MEDLINE
 DCOM- 20110714
-LR  - 20240322
+LR  - 20261108
 IS  - 2040-2392 (Electronic)
 VI  - 1
 IP  - 1
@@ -53590,8 +54675,11 @@ AU  - Hoem G
 FAU - Hagerman, Paul
 AU  - Hagerman P
 LA  - eng
-GR  - R01 HD036071/HD/NICHD NIH HHS/United States
+GR  - P30 HD002274/HD/NICHD NIH HHS/United States
+GR  - UL1 DE019583/DE/NIDCR NIH HHS/United States
+GR  - UL1 RR024146/RR/NCRR NIH HHS/United States
 GR  - RL1 AG032115/AG/NIA NIH HHS/United States
+GR  - R01 HD036071/HD/NICHD NIH HHS/United States
 PT  - Journal Article
 DEP - 20100921
 PL  - England
@@ -53705,7 +54793,7 @@ PMID- 20799337
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20101116
-LR  - 20260127
+LR  - 20261109
 IS  - 1552-4833 (Electronic)
 IS  - 1552-4825 (Print)
 IS  - 1552-4825 (Linking)
@@ -54294,7 +55382,7 @@ PMID- 20410144
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20100517
-LR  - 20260128
+LR  - 20261108
 IS  - 1460-2156 (Electronic)
 IS  - 0006-8950 (Print)
 IS  - 0006-8950 (Linking)
@@ -54372,11 +55460,14 @@ AU  - Tassone F
 FAU - Hagerman, Randi
 AU  - Hagerman R
 LA  - eng
-GR  - AG18442/AG/NIA NIH HHS/United States
+GR  - R01 AG018442/AG/NIA NIH HHS/United States
 GR  - RL1AG032119/AG/NIA NIH HHS/United States
 GR  - RL1AG032115/AG/NIA NIH HHS/United States
+GR  - RL1 AG032119/AG/NIA NIH HHS/United States
 GR  - UL1DE019583/DE/NIDCR NIH HHS/United States
 GR  - RL1 AG032115/AG/NIA NIH HHS/United States
+GR  - AG18442/AG/NIA NIH HHS/United States
+GR  - UL1 DE019583/DE/NIDCR NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, N.I.H., Extramural
 DEP - 20100421
@@ -55992,7 +57083,7 @@ PMID- 19525339
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20091014
-LR  - 20260128
+LR  - 20261108
 IS  - 1943-7811 (Electronic)
 IS  - 1525-1578 (Print)
 IS  - 1525-1578 (Linking)
@@ -56033,7 +57124,6 @@ AU  - Hagerman PJ
 FAU - Tassone, Flora
 AU  - Tassone F
 LA  - eng
-GR  - P30 HD002274/HD/NICHD NIH HHS/United States
 GR  - R01 HD02274/HD/NICHD NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, N.I.H., Extramural
@@ -56230,7 +57320,7 @@ PMID- 19460937
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20091014
-LR  - 20260128
+LR  - 20261108
 IS  - 1943-7811 (Electronic)
 IS  - 1525-1578 (Print)
 IS  - 1525-1578 (Linking)
@@ -56282,7 +57372,6 @@ GR  - RL1AG032115/AG/NIA NIH HHS/United States
 GR  - UL1 RR024146/RR/NCRR NIH HHS/United States
 GR  - RL1 AG032119/AG/NIA NIH HHS/United States
 GR  - RL1 AG032115/AG/NIA NIH HHS/United States
-GR  - R01 HD036071/HD/NICHD NIH HHS/United States
 GR  - R01HD036071/HD/NICHD NIH HHS/United States
 GR  - UL1RR024146/RR/NCRR NIH HHS/United States
 GR  - R01HD055510/HD/NICHD NIH HHS/United States
@@ -61644,7 +62733,7 @@ PMID- 15302914
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20040819
-LR  - 20260128
+LR  - 20261109
 IS  - 1362-4962 (Electronic)
 IS  - 0305-1048 (Print)
 IS  - 0305-1048 (Linking)
@@ -61686,7 +62775,6 @@ AU  - Loeb LA
 FAU - Fry, Michael
 AU  - Fry M
 LA  - eng
-GR  - P01 CA077852/CA/NCI NIH HHS/United States
 GR  - CA77852/CA/NCI NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, Non-U.S. Gov't
@@ -62678,7 +63766,7 @@ PMID- 12659659
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20030725
-LR  - 20240529
+LR  - 20261109
 IS  - 1471-2199 (Electronic)
 IS  - 1471-2199 (Linking)
 VI  - 4
@@ -65688,7 +66776,7 @@ PMID- 10567518
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20000106
-LR  - 20260128
+LR  - 20261107
 IS  - 0270-7306 (Print)
 IS  - 1098-5549 (Electronic)
 IS  - 0270-7306 (Linking)
@@ -65725,7 +66813,6 @@ AU  - Brown V
 FAU - Warren, S T
 AU  - Warren ST
 LA  - eng
-GR  - P01 HD035576/HD/NICHD NIH HHS/United States
 GR  - R37 HD020521/HD/NICHD NIH HHS/United States
 GR  - P01HD35576/HD/NICHD NIH HHS/United States
 GR  - R37HD20521/HD/NICHD NIH HHS/United States
@@ -65863,6 +66950,7 @@ AID - ddc256 [pii]
 AID - 10.1093/hmg/8.12.2293 [doi]
 PST - ppublish
 SO  - Hum Mol Genet. 1999 Nov;8(12):2293-302. doi: 10.1093/hmg/8.12.2293.
+
 
 PMID- 10521303
 OWN - NLM
@@ -66643,7 +67731,6 @@ PHST- 1999/05/20 06:00 [entrez]
 AID - 10.1002/(SICI)1096-8628(19990528)84:3<240::AID-AJMG15>3.0.CO;2-B [pii]
 PST - ppublish
 SO  - Am J Med Genet. 1999 May 28;84(3):240-4.
-
 
 PMID- 10204857
 OWN - NLM
@@ -70445,7 +71532,7 @@ PMID- 8636996
 OWN - NLM
 STAT- MEDLINE
 DCOM- 19960705
-LR  - 20260128
+LR  - 20261109
 IS  - 0022-2836 (Print)
 IS  - 0022-2836 (Linking)
 VI  - 258
@@ -72459,7 +73546,7 @@ PMID- 7927336
 OWN - NLM
 STAT- MEDLINE
 DCOM- 19941109
-LR  - 20260128
+LR  - 20261010
 IS  - 0340-6717 (Print)
 IS  - 0340-6717 (Linking)
 VI  - 94
@@ -72892,7 +73979,7 @@ PMID- 8162055
 OWN - NLM
 STAT- MEDLINE
 DCOM- 19940523
-LR  - 20190512
+LR  - 20261109
 IS  - 0964-6906 (Print)
 IS  - 0964-6906 (Linking)
 VI  - 3
@@ -73190,7 +74277,7 @@ PMID- 7902319
 OWN - NLM
 STAT- MEDLINE
 DCOM- 19940105
-LR  - 20260128
+LR  - 20261010
 IS  - 0340-6717 (Print)
 IS  - 0340-6717 (Linking)
 VI  - 92

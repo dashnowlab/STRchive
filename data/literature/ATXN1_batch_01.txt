@@ -1,9 +1,219 @@
 
+PMID- 42996439
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+DCOM- 20261115
+LR  - 20261115
+DP  - 2026 Oct 20
+TI  - Accurate repeat expansion genotyping from whole-genome and real-time targeted 
+      nanopore sequencing with Mahi-mahi.
+LID - 2026.10.16.26365781 [pii]
+LID - 10.64898/2026.10.16.26365781 [doi]
+AB  - Tandem repeat expansions cause more than 60 Mendelian disorders but are difficult 
+      to detect and size accurately with short-read sequencing because of their length 
+      and repetitive structure. Long-read sequencing (LRS) resolves these loci 
+      directly, yet analytic tooling for nanopore sequencing data has lagged behind 
+      that available for other long-read platforms. Here we present Mahi-mahi, a tandem 
+      repeat genotyper designed for nanopore reads that reports allele-level repeat 
+      length, motif composition, interruptions, and read-level flags for systematic 
+      basecalling artifacts. Across six Genome in a Bottle samples, whole-genome and 
+      adaptive sampling (real-time targeted) data returned calls within one repeat unit 
+      of each other for 829 of 832 alleles, and Mahi-mahi calls were within one repeat 
+      unit of orthogonal HiFi data at 95.6% of compared alleles after excluding three 
+      loci at which the two tools define the repeat differently. In 245 samples from 
+      the 1000 Genomes Project, Mahi-mahi calls were within one repeat unit of 
+      assembly-derived calls for 98.6% of 10,927 alleles at 57 loci, and Mahi-mahi 
+      distinguished pathogenic from nonpathogenic RFC1 alleles of overlapping size by 
+      motif. Across 14 Coriell reference lines, Mahi-mahi identified the expected 
+      expansion in every line and agreed with orthogonal assays to within two repeat 
+      units at HTT, ATXN1, DMPK, and PABPN1. Finally, in 103 samples from three 
+      laboratories, Mahi-mahi detected an expanded allele in all samples in which prior 
+      testing had reported a pathogenic expansion, assigned the same category as the 
+      referring laboratory for 98% of 180 genotypes, and identified known ATXN1 
+      interruption structure. Our results demonstrate that Mahi-mahi accurately 
+      identifies repeat expansions at disease-associated loci and could serve as a 
+      single assay to evaluate repeat expansions.
+FAU - Gibson, Sophia B
+AU  - Gibson SB
+AD  - Department of Genome Sciences, University of Washington, Seattle, WA, USA.
+FAU - Palmer, Rebecca N
+AU  - Palmer RN
+AD  - Oxford Nanopore Technologies plc, Oxford, United Kingdom.
+FAU - Hollizeck, Sebastian
+AU  - Hollizeck S
+AD  - Victorian Clinical Genetics Services, Murdoch Children's Research Institute, 
+      Melbourne, Australia.
+FAU - Koole, Wouter
+AU  - Koole W
+AD  - Department of Genetics, University Medical Center Utrecht, Utrecht, The 
+      Netherlands.
+FAU - Jeffery, Heather M
+AU  - Jeffery HM
+AUID- ORCID: 0000-0003-0388-3673
+AD  - Oxford Nanopore Technologies plc, Oxford, United Kingdom.
+FAU - Albring, Mirjan
+AU  - Albring M
+AD  - Department of Genetics, University Medical Center Utrecht, Utrecht, The 
+      Netherlands.
+FAU - Buchan, Jillian G
+AU  - Buchan JG
+AD  - Department of Laboratory Medicine and Pathology, University of Washington, 
+      Seattle, WA, USA.
+FAU - Cheetham, R Keira
+AU  - Cheetham RK
+AD  - Oxford Nanopore Technologies plc, Oxford, United Kingdom.
+FAU - Elferink, Martin G
+AU  - Elferink MG
+AD  - Department of Genetics, University Medical Center Utrecht, Utrecht, The 
+      Netherlands.
+FAU - Goffena, Joy
+AU  - Goffena J
+AD  - Department of Laboratory Medicine and Pathology, University of Washington, 
+      Seattle, WA, USA.
+AD  - Division of Genetic Medicine, Department of Pediatrics, University of Washington, 
+      Seattle, WA, USA.
+FAU - Hamlin, Elizabeth J
+AU  - Hamlin EJ
+AD  - Department of Laboratory Medicine and Pathology, University of Washington, 
+      Seattle, WA, USA.
+AD  - Division of Genetic Medicine, Department of Pediatrics, University of Washington, 
+      Seattle, WA, USA.
+FAU - Jansen, Rumo
+AU  - Jansen R
+AD  - Department of Genetics, University Medical Center Utrecht, Utrecht, The 
+      Netherlands.
+FAU - Lockhart, Paul J
+AU  - Lockhart PJ
+AD  - Murdoch Children's Research Institute, Melbourne, Australia.
+AD  - University of Melbourne, Melbourne, Australia.
+FAU - Martin, Rachel
+AU  - Martin R
+AD  - Oxford Nanopore Technologies plc, Oxford, United Kingdom.
+FAU - Miller, Angela L
+AU  - Miller AL
+AD  - Department of Laboratory Medicine and Pathology, University of Washington, 
+      Seattle, WA, USA.
+AD  - Division of Genetic Medicine, Department of Pediatrics, University of Washington, 
+      Seattle, WA, USA.
+FAU - van Outersterp, Inge
+AU  - van Outersterp I
+AD  - Department of Genetics, University Medical Center Utrecht, Utrecht, The 
+      Netherlands.
+FAU - Prall, Trent
+AU  - Prall T
+AD  - Department of Laboratory Medicine and Pathology, University of Washington, 
+      Seattle, WA, USA.
+AD  - Division of Genetic Medicine, Department of Pediatrics, University of Washington, 
+      Seattle, WA, USA.
+FAU - Rosinski, Jenna
+AU  - Rosinski J
+AD  - Department of Laboratory Medicine and Pathology, University of Washington, 
+      Seattle, WA, USA.
+AD  - Division of Genetic Medicine, Department of Pediatrics, University of Washington, 
+      Seattle, WA, USA.
+FAU - Rowley, Simone M
+AU  - Rowley SM
+AD  - Victorian Clinical Genetics Services, Murdoch Children's Research Institute, 
+      Melbourne, Australia.
+FAU - Sadedin, Simon
+AU  - Sadedin S
+AD  - Victorian Clinical Genetics Services, Murdoch Children's Research Institute, 
+      Melbourne, Australia.
+AD  - Murdoch Children's Research Institute, Melbourne, Australia.
+FAU - Sewell, Danielle
+AU  - Sewell D
+AD  - Victorian Clinical Genetics Services, Murdoch Children's Research Institute, 
+      Melbourne, Australia.
+FAU - Todd, Macgregor
+AU  - Todd M
+AD  - Victorian Clinical Genetics Services, Murdoch Children's Research Institute, 
+      Melbourne, Australia.
+FAU - Zabelkin, Alexey
+AU  - Zabelkin A
+AD  - Oxford Nanopore Technologies plc, Oxford, United Kingdom.
+FAU - Zalusky, Miranda P G
+AU  - Zalusky MPG
+AD  - Department of Laboratory Medicine and Pathology, University of Washington, 
+      Seattle, WA, USA.
+AD  - Division of Genetic Medicine, Department of Pediatrics, University of Washington, 
+      Seattle, WA, USA.
+FAU - van der Zwaag, Bert
+AU  - van der Zwaag B
+AD  - Department of Genetics, University Medical Center Utrecht, Utrecht, The 
+      Netherlands.
+FAU - Nurk, Sergey
+AU  - Nurk S
+AD  - Oxford Nanopore Technologies plc, Oxford, United Kingdom.
+FAU - Juul, Sissel
+AU  - Juul S
+AD  - Oxford Nanopore Technologies Inc, New York, NY, USA.
+FAU - van Gassen, Koen L I
+AU  - van Gassen KLI
+AD  - Department of Genetics, University Medical Center Utrecht, Utrecht, The 
+      Netherlands.
+FAU - Lunke, Sebastian
+AU  - Lunke S
+AD  - Victorian Clinical Genetics Services, Murdoch Children's Research Institute, 
+      Melbourne, Australia.
+AD  - Murdoch Children's Research Institute, Melbourne, Australia.
+AD  - University of Melbourne, Melbourne, Australia.
+FAU - Miller, Danny E
+AU  - Miller DE
+AUID- ORCID: 0000-0001-6096-8601
+AD  - Department of Genome Sciences, University of Washington, Seattle, WA, USA.
+AD  - Department of Laboratory Medicine and Pathology, University of Washington, 
+      Seattle, WA, USA.
+AD  - Division of Genetic Medicine, Department of Pediatrics, University of Washington, 
+      Seattle, WA, USA.
+AD  - Brotman Baty Institute for Precision Medicine, University of Washington, Seattle, 
+      WA, USA.
+FAU - Rescheneder, Philipp
+AU  - Rescheneder P
+AD  - Oxford Nanopore Technologies GmbH, Munich, Germany.
+LA  - eng
+GR  - DP5 OD033357/OD/NIH HHS/United States
+GR  - U24 HG014453/HG/NHGRI NIH HHS/United States
+PT  - Journal Article
+PT  - Preprint
+DEP - 20261020
+PL  - United States
+TA  - medRxiv
+JT  - medRxiv : the preprint server for health sciences
+JID - 101767986
+PMC - PMC13739018
+OTO - NOTNLM
+OT  - Nanopore sequencing
+OT  - adaptive sampling
+OT  - long-read sequencing
+OT  - repeat expansion
+OT  - tandem repeats
+COIS- RNP, RKC, SN, RM, AZ, SJ, HMJ, and PR are employees of Oxford Nanopore 
+      Technologies (ONT). UMC Utrecht has an ongoing research collaboration with ONT. 
+      KLIvG received travel support from ONT. SL has received travel support from ONT 
+      and Illumina. DEM is on the scientific advisory board at Inso Biosciences; is 
+      engaged in research agreements with ONT, PacBio, Illumina, and GeneDx; has 
+      received travel and/or research support from ONT, PacBio, and Illumina; holds 
+      stock options in MyOme and Inso Biosciences; and is a consultant for MyOme. The 
+      other authors do not have a competing interest.
+EDAT- 2026/11/08 00:48
+MHDA- 2026/11/08 00:49
+PMCR- 2026/11/05
+CRDT- 2026/11/07 06:02
+PHST- 2026/11/08 00:48 [pubmed]
+PHST- 2026/11/08 00:49 [medline]
+PHST- 2026/11/07 06:02 [entrez]
+PHST- 2026/11/05 00:00 [pmc-release]
+AID - 2026.10.16.26365781 [pii]
+AID - 10.64898/2026.10.16.26365781 [doi]
+PST - epublish
+SO  - medRxiv [Preprint]. 2026 Oct 20:2026.10.16.26365781. doi: 
+      10.64898/2026.10.16.26365781.
+
 PMID- 42802208
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20260927
-LR  - 20260930
+LR  - 20261023
 IS  - 1473-4230 (Electronic)
 IS  - 1473-4222 (Print)
 IS  - 1473-4222 (Linking)
@@ -290,7 +500,7 @@ SO  - NPJ Parkinsons Dis. 2026 Sep 24;12(1):233. doi: 10.1038/s41531-026-01585-4
 PMID- 42768770
 OWN - NLM
 STAT- Publisher
-LR  - 20260922
+LR  - 20261007
 IS  - 1531-8257 (Electronic)
 IS  - 0885-3185 (Linking)
 DP  - 2026 Sep 21
@@ -412,8 +622,8 @@ CRDT- 2026/09/22 01:53
 PHST- 2026/08/17 00:00 [revised]
 PHST- 2026/06/05 00:00 [received]
 PHST- 2026/08/25 00:00 [accepted]
-PHST- 2026/09/22 05:37 [medline]
 PHST- 2026/09/22 05:37 [pubmed]
+PHST- 2026/09/22 05:37 [medline]
 PHST- 2026/09/22 01:53 [entrez]
 AID - 10.1002/mds.70534 [doi]
 PST - aheadofprint
@@ -543,7 +753,7 @@ SO  - Cureus. 2026 Aug 16;18(8):e114605. doi: 10.7759/cureus.114605. eCollection
 PMID- 42608759
 OWN - NLM
 STAT- Publisher
-LR  - 20260818
+LR  - 20261015
 IS  - 1673-5374 (Print)
 IS  - 1673-5374 (Linking)
 DP  - 2026 Aug 1
@@ -576,6 +786,7 @@ FAU - Cvetanovic, Marija
 AU  - Cvetanovic M
 AUID- ORCID: 0000-0001-7744-736
 LA  - eng
+GR  - R01 NS134916/NS/NINDS NIH HHS/United States
 PT  - Journal Article
 DEP - 20260801
 PL  - India
@@ -1762,7 +1973,7 @@ PMID- 40900235
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20250903
-LR  - 20250920
+LR  - 20261105
 IS  - 1473-4230 (Electronic)
 IS  - 1473-4222 (Linking)
 VI  - 24
@@ -2133,7 +2344,7 @@ PMID- 39820777
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20250501
-LR  - 20250522
+LR  - 20261101
 IS  - 1473-4230 (Electronic)
 IS  - 1473-4222 (Linking)
 VI  - 24
@@ -2525,7 +2736,7 @@ SO  - BMC Neurol. 2024 Sep 17;24(1):348. doi: 10.1186/s12883-024-03846-2.
 PMID- 39211226
 OWN - NLM
 STAT- PubMed-not-MEDLINE
-LR  - 20250721
+LR  - 20261017
 IS  - 2692-8205 (Electronic)
 IS  - 2692-8205 (Linking)
 DP  - 2024 Aug 17
@@ -2581,7 +2792,6 @@ LA  - eng
 GR  - K99 NS124994/NS/NINDS NIH HHS/United States
 GR  - P50 NS048843/NS/NINDS NIH HHS/United States
 GR  - R00 NS124994/NS/NINDS NIH HHS/United States
-GR  - R01 NS135254/NS/NINDS NIH HHS/United States
 PT  - Journal Article
 PT  - Preprint
 DEP - 20240817
@@ -3804,7 +4014,7 @@ PMID- 37146135
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20230508
-LR  - 20260127
+LR  - 20261121
 IS  - 2375-2548 (Electronic)
 IS  - 2375-2548 (Linking)
 VI  - 9
@@ -3956,6 +4166,17 @@ AD  - Macquarie University Centre for Motor Neuron Disease Research, Faculty of
       Medicine, Health and Human Sciences, Macquarie University, Sydney, NSW 2109, 
       Australia.
 LA  - eng
+GR  - UM1 HG008898/HG/NHGRI NIH HHS/United States
+GR  - R01 HL083141/HL/NHLBI NIH HHS/United States
+GR  - R01 HL092577/HL/NHLBI NIH HHS/United States
+GR  - R01 HL120393/HL/NHLBI NIH HHS/United States
+GR  - UM1 HG008895/HG/NHGRI NIH HHS/United States
+GR  - U54 HG003273/HG/NHGRI NIH HHS/United States
+GR  - R01 HL117626/HL/NHLBI NIH HHS/United States
+GR  - U01 HG004735/HG/NHGRI NIH HHS/United States
+GR  - U01 HL120393/HL/NHLBI NIH HHS/United States
+GR  - HHSN268201500015C/HL/NHLBI NIH HHS/United States
+GR  - R01 HL066216/HL/NHLBI NIH HHS/United States
 PT  - Journal Article
 DEP - 20230505
 PL  - United States
@@ -5024,7 +5245,7 @@ PMID- 35182509
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20220321
-LR  - 20260518
+LR  - 20261031
 IS  - 1474-4465 (Electronic)
 IS  - 1474-4422 (Print)
 IS  - 1474-4422 (Linking)
@@ -5161,7 +5382,6 @@ CN  - Genomics England Research Consortium
 LA  - eng
 GR  - MR/L501542/1/MRC_/Medical Research Council/United Kingdom
 GR  - G1001253/MRC_/Medical Research Council/United Kingdom
-GR  - MC_PC_14089/MRC_/Medical Research Council/United Kingdom
 GR  - MR/M009203/1/MRC_/Medical Research Council/United Kingdom
 GR  - MR/S035699/1/MRC_/Medical Research Council/United Kingdom
 GR  - MC_EX_MR/M009203/1/MRC_/Medical Research Council/United Kingdom
@@ -5174,6 +5394,8 @@ GR  - G0701075/MRC_/Medical Research Council/United Kingdom
 GR  - MR/K000608/1/MRC_/Medical Research Council/United Kingdom
 GR  - DH_/Department of Health/United Kingdom
 GR  - G-1307/PUK_/Parkinson's UK/United Kingdom
+GR  - 221951/WT_/Wellcome Trust/United Kingdom
+GR  - MC_PC_14089/MRC_/Medical Research Council/United Kingdom
 GR  - MC_UU_00015/9/MRC_/Medical Research Council/United Kingdom
 GR  - MR/S006753/1/MRC_/Medical Research Council/United Kingdom
 PT  - Journal Article
@@ -6111,7 +6333,7 @@ PMID- 33502644
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20211124
-LR  - 20220723
+LR  - 20261121
 IS  - 1619-1560 (Electronic)
 IS  - 0959-9851 (Print)
 IS  - 0959-9851 (Linking)
@@ -6221,17 +6443,16 @@ AD  - Mayo Graduate School, Neuroscience Track, Mayo Clinic, Jacksonville, FL, U
 AD  - Department of Clinical Genomics, Mayo Clinic, Jacksonville, FL, USA. 
       ross.owen@mayo.edu.
 LA  - eng
-GR  - R01 FD004789/FD/FDA HHS/United States
-GR  - R01 NS078086/NS/NINDS NIH HHS/United States
-GR  - P50 AG016574/AG/NIA NIH HHS/United States
-GR  - R01 NS092625/NS/NINDS NIH HHS/United States
+GR  - U01 AG045390/AG/NIA NIH HHS/United States
 GR  - U54 NS065736/NS/NINDS NIH HHS/United States
-GR  - P50 NS072187/NS/NINDS NIH HHS/United States
 GR  - U54 NS110435/NS/NINDS NIH HHS/United States
 GR  - P01 NS044233/NS/NINDS NIH HHS/United States
-GR  - U54 NS100693/NS/NINDS NIH HHS/United States
 GR  - P01 AG003949/AG/NIA NIH HHS/United States
-GR  - U01 AG045390/AG/NIA NIH HHS/United States
+GR  - U54 NS100693/NS/NINDS NIH HHS/United States
+GR  - R01 NS092625/NS/NINDS NIH HHS/United States
+GR  - R01 NS078086/NS/NINDS NIH HHS/United States
+GR  - P50 AG016574/AG/NIA NIH HHS/United States
+GR  - P50 NS072187/NS/NINDS NIH HHS/United States
 PT  - Journal Article
 PT  - Research Support, N.I.H., Extramural
 PT  - Research Support, Non-U.S. Gov't
@@ -7205,12 +7426,12 @@ OT  - spinocerebellar ataxia
 COIS- The authors declare that they have no competing interests.
 EDAT- 2020/06/25 06:00
 MHDA- 2021/10/07 06:00
-PMCR- 2020/07/13
+PMCR- 2021/06/21
 CRDT- 2020/06/25 06:00
 PHST- 2020/06/25 06:00 [pubmed]
 PHST- 2021/10/07 06:00 [medline]
 PHST- 2020/06/25 06:00 [entrez]
-PHST- 2020/07/13 00:00 [pmc-release]
+PHST- 2021/06/21 00:00 [pmc-release]
 AID - BPA12872 [pii]
 AID - 10.1111/bpa.12872 [doi]
 PST - ppublish
@@ -7395,7 +7616,7 @@ PMID- 31940111
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20210226
-LR  - 20210708
+LR  - 20261010
 IS  - 1590-3478 (Electronic)
 IS  - 1590-1874 (Linking)
 VI  - 41
@@ -8226,7 +8447,7 @@ PMID- 30324307
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20181227
-LR  - 20181227
+LR  - 20261012
 IS  - 1432-1459 (Electronic)
 IS  - 0340-5354 (Linking)
 VI  - 265
@@ -8490,7 +8711,7 @@ PMID- 30120431
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20200213
-LR  - 20200213
+LR  - 20261115
 IS  - 1476-5497 (Electronic)
 IS  - 0307-0565 (Linking)
 VI  - 43
