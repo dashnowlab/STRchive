@@ -1,112 +1,285 @@
 
-PMID- 42816172
+PMID- 42996439
 OWN - NLM
-STAT- Publisher
-LR  - 20260930
-IS  - 1468-330X (Electronic)
-IS  - 0022-3050 (Linking)
-DP  - 2026 Sep 30
-TI  - PABPN1 pathogenic expansion in the UK Biobank: reframing genetic prevalence of 
-      oculopharyngeal muscular dystrophy.
-LID - jnnp-2026-339153 [pii]
-LID - 10.1136/jnnp-2026-339153 [doi]
-AB  - BACKGROUND: Oculopharyngeal muscular dystrophy (OPMD) is a rare, late-onset, 
-      mostly autosomal dominant muscular dystrophy caused by a trinucleotide GCN repeat 
-      expansion in PABPN1. OPMD affects approximately 1:100 000 individuals in Europe, 
-      with substantially higher prevalence in specific founder populations. Pathogenic 
-      alleles encoding 12-18 alanine residues within the first exon show dosage effect, 
-      incomplete dominance and expression variability.The (GCN)11 allele has a 
-      prevalence of 1%-2% in the European population and is considered pathogenic in 
-      homozygosity. Conversely, heterozygous carriers might display mild, late-onset 
-      phenotypes, suggesting reduced penetrance. METHODS: We investigated whole exome 
-      sequencing data from 470 000 individuals in the UK Biobank cohort, by extracting 
-      PABPN1 rare (Minor Allele Frequency (MAF) < 0.001) coding (NM_004643.3) variants 
-      and focusing on the polyalanine tract. Demographic data and neuromuscular 
-      International Classification of Diseases, Tenth Revision (ICD-10) codes were 
-      collected. RESULTS: We identified 46 individuals with a genotype compatible with 
-      OPMD: 35 with a (GCN)12 genotype, 10 with a (GCN)13 genotype and 1 with a 
-      homozygous (GCN)11 genotype. In addition, 1896 individuals were heterozygous 
-      carriers of the (GCN)11 allele. The majority of (GCN)11 carriers did not present 
-      OPMD-compatible diagnostic codes, while OPMD-compatible diagnostic codes occurred 
-      in 11.4% of (GCN)12 carriers and rose to 70% of (GCN)13 carriers, showing a 
-      positive correlation between polyalanine tract length and clinical expression. 
-      CONCLUSIONS: The cumulative genetic prevalence of pathogenic expansion was 1:10 
-      200, 10 times higher than the estimated clinical prevalence.This analysis is 
-      relevant in the context of emerging therapeutic strategies targeting the PABPN1 
-      polyalanine expansion.
-CI  - (c) Author(s) (or their employer(s)) 2026. No commercial re-use. See rights and 
-      permissions. Published by BMJ Group.
-FAU - Villella, Chiara
-AU  - Villella C
-AD  - Dino Ferrari Centre, Department of Pathophysiology and Transplantation (DEPT), 
-      University of Milan, Milan, Italy.
-FAU - Gagliardi, Delia
-AU  - Gagliardi D
-AD  - Neurology Unit, Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico, Milan, 
-      Italy.
-FAU - Sebastiani, Enrico
-AU  - Sebastiani E
-AD  - Neuromuscular and Rare Diseases Unit, Fondazione IRCCS Ca' Granda Ospedale 
-      Maggiore Policlinico, Milan, Italy.
-FAU - Corti, Stefania
-AU  - Corti S
-AUID- ORCID: 0000-0001-5425-969X
-AD  - Dino Ferrari Centre, Department of Pathophysiology and Transplantation (DEPT), 
-      University of Milan, Milan, Italy.
-AD  - Neuromuscular and Rare Diseases Unit, Fondazione IRCCS Ca' Granda Ospedale 
-      Maggiore Policlinico, Milan, Italy.
-FAU - Comi, Giacomo
-AU  - Comi G
-AD  - Dino Ferrari Centre, Department of Pathophysiology and Transplantation (DEPT), 
-      University of Milan, Milan, Italy.
-AD  - Neurology Unit, Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico, Milan, 
-      Italy.
-FAU - Houlden, Henry
-AU  - Houlden H
-AUID- ORCID: 0000-0002-2866-7777
-AD  - Department of Neuromuscular Diseases, UCL Queen Square Institute of Neurology, 
-      London, UK.
-AD  - Neurogenetics Unit, National Hospital for Neurology and Neurosurgery, London, UK.
-FAU - Tucci, Arianna
-AU  - Tucci A
-AD  - William Harvey Research Institute, Queen Mary University of London, London, UK 
-      dario.ronchi@unimi.it a.tucci@qmul.ac.uk.
-AD  - Department of Neurodegenerative Diseases, UCL Queen Square Institute of 
-      Neurology, London, UK.
-FAU - Ronchi, Dario
-AU  - Ronchi D
-AUID- ORCID: 0000-0002-6093-9816
-AD  - Dino Ferrari Centre, Department of Pathophysiology and Transplantation (DEPT), 
-      University of Milan, Milan, Italy dario.ronchi@unimi.it a.tucci@qmul.ac.uk.
-AD  - Neurology Unit, Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico, Milan, 
-      Italy.
+STAT- PubMed-not-MEDLINE
+DCOM- 20261115
+LR  - 20261115
+DP  - 2026 Oct 20
+TI  - Accurate repeat expansion genotyping from whole-genome and real-time targeted 
+      nanopore sequencing with Mahi-mahi.
+LID - 2026.10.16.26365781 [pii]
+LID - 10.64898/2026.10.16.26365781 [doi]
+AB  - Tandem repeat expansions cause more than 60 Mendelian disorders but are difficult 
+      to detect and size accurately with short-read sequencing because of their length 
+      and repetitive structure. Long-read sequencing (LRS) resolves these loci 
+      directly, yet analytic tooling for nanopore sequencing data has lagged behind 
+      that available for other long-read platforms. Here we present Mahi-mahi, a tandem 
+      repeat genotyper designed for nanopore reads that reports allele-level repeat 
+      length, motif composition, interruptions, and read-level flags for systematic 
+      basecalling artifacts. Across six Genome in a Bottle samples, whole-genome and 
+      adaptive sampling (real-time targeted) data returned calls within one repeat unit 
+      of each other for 829 of 832 alleles, and Mahi-mahi calls were within one repeat 
+      unit of orthogonal HiFi data at 95.6% of compared alleles after excluding three 
+      loci at which the two tools define the repeat differently. In 245 samples from 
+      the 1000 Genomes Project, Mahi-mahi calls were within one repeat unit of 
+      assembly-derived calls for 98.6% of 10,927 alleles at 57 loci, and Mahi-mahi 
+      distinguished pathogenic from nonpathogenic RFC1 alleles of overlapping size by 
+      motif. Across 14 Coriell reference lines, Mahi-mahi identified the expected 
+      expansion in every line and agreed with orthogonal assays to within two repeat 
+      units at HTT, ATXN1, DMPK, and PABPN1. Finally, in 103 samples from three 
+      laboratories, Mahi-mahi detected an expanded allele in all samples in which prior 
+      testing had reported a pathogenic expansion, assigned the same category as the 
+      referring laboratory for 98% of 180 genotypes, and identified known ATXN1 
+      interruption structure. Our results demonstrate that Mahi-mahi accurately 
+      identifies repeat expansions at disease-associated loci and could serve as a 
+      single assay to evaluate repeat expansions.
+FAU - Gibson, Sophia B
+AU  - Gibson SB
+AD  - Department of Genome Sciences, University of Washington, Seattle, WA, USA.
+FAU - Palmer, Rebecca N
+AU  - Palmer RN
+AD  - Oxford Nanopore Technologies plc, Oxford, United Kingdom.
+FAU - Hollizeck, Sebastian
+AU  - Hollizeck S
+AD  - Victorian Clinical Genetics Services, Murdoch Children's Research Institute, 
+      Melbourne, Australia.
+FAU - Koole, Wouter
+AU  - Koole W
+AD  - Department of Genetics, University Medical Center Utrecht, Utrecht, The 
+      Netherlands.
+FAU - Jeffery, Heather M
+AU  - Jeffery HM
+AUID- ORCID: 0000-0003-0388-3673
+AD  - Oxford Nanopore Technologies plc, Oxford, United Kingdom.
+FAU - Albring, Mirjan
+AU  - Albring M
+AD  - Department of Genetics, University Medical Center Utrecht, Utrecht, The 
+      Netherlands.
+FAU - Buchan, Jillian G
+AU  - Buchan JG
+AD  - Department of Laboratory Medicine and Pathology, University of Washington, 
+      Seattle, WA, USA.
+FAU - Cheetham, R Keira
+AU  - Cheetham RK
+AD  - Oxford Nanopore Technologies plc, Oxford, United Kingdom.
+FAU - Elferink, Martin G
+AU  - Elferink MG
+AD  - Department of Genetics, University Medical Center Utrecht, Utrecht, The 
+      Netherlands.
+FAU - Goffena, Joy
+AU  - Goffena J
+AD  - Department of Laboratory Medicine and Pathology, University of Washington, 
+      Seattle, WA, USA.
+AD  - Division of Genetic Medicine, Department of Pediatrics, University of Washington, 
+      Seattle, WA, USA.
+FAU - Hamlin, Elizabeth J
+AU  - Hamlin EJ
+AD  - Department of Laboratory Medicine and Pathology, University of Washington, 
+      Seattle, WA, USA.
+AD  - Division of Genetic Medicine, Department of Pediatrics, University of Washington, 
+      Seattle, WA, USA.
+FAU - Jansen, Rumo
+AU  - Jansen R
+AD  - Department of Genetics, University Medical Center Utrecht, Utrecht, The 
+      Netherlands.
+FAU - Lockhart, Paul J
+AU  - Lockhart PJ
+AD  - Murdoch Children's Research Institute, Melbourne, Australia.
+AD  - University of Melbourne, Melbourne, Australia.
+FAU - Martin, Rachel
+AU  - Martin R
+AD  - Oxford Nanopore Technologies plc, Oxford, United Kingdom.
+FAU - Miller, Angela L
+AU  - Miller AL
+AD  - Department of Laboratory Medicine and Pathology, University of Washington, 
+      Seattle, WA, USA.
+AD  - Division of Genetic Medicine, Department of Pediatrics, University of Washington, 
+      Seattle, WA, USA.
+FAU - van Outersterp, Inge
+AU  - van Outersterp I
+AD  - Department of Genetics, University Medical Center Utrecht, Utrecht, The 
+      Netherlands.
+FAU - Prall, Trent
+AU  - Prall T
+AD  - Department of Laboratory Medicine and Pathology, University of Washington, 
+      Seattle, WA, USA.
+AD  - Division of Genetic Medicine, Department of Pediatrics, University of Washington, 
+      Seattle, WA, USA.
+FAU - Rosinski, Jenna
+AU  - Rosinski J
+AD  - Department of Laboratory Medicine and Pathology, University of Washington, 
+      Seattle, WA, USA.
+AD  - Division of Genetic Medicine, Department of Pediatrics, University of Washington, 
+      Seattle, WA, USA.
+FAU - Rowley, Simone M
+AU  - Rowley SM
+AD  - Victorian Clinical Genetics Services, Murdoch Children's Research Institute, 
+      Melbourne, Australia.
+FAU - Sadedin, Simon
+AU  - Sadedin S
+AD  - Victorian Clinical Genetics Services, Murdoch Children's Research Institute, 
+      Melbourne, Australia.
+AD  - Murdoch Children's Research Institute, Melbourne, Australia.
+FAU - Sewell, Danielle
+AU  - Sewell D
+AD  - Victorian Clinical Genetics Services, Murdoch Children's Research Institute, 
+      Melbourne, Australia.
+FAU - Todd, Macgregor
+AU  - Todd M
+AD  - Victorian Clinical Genetics Services, Murdoch Children's Research Institute, 
+      Melbourne, Australia.
+FAU - Zabelkin, Alexey
+AU  - Zabelkin A
+AD  - Oxford Nanopore Technologies plc, Oxford, United Kingdom.
+FAU - Zalusky, Miranda P G
+AU  - Zalusky MPG
+AD  - Department of Laboratory Medicine and Pathology, University of Washington, 
+      Seattle, WA, USA.
+AD  - Division of Genetic Medicine, Department of Pediatrics, University of Washington, 
+      Seattle, WA, USA.
+FAU - van der Zwaag, Bert
+AU  - van der Zwaag B
+AD  - Department of Genetics, University Medical Center Utrecht, Utrecht, The 
+      Netherlands.
+FAU - Nurk, Sergey
+AU  - Nurk S
+AD  - Oxford Nanopore Technologies plc, Oxford, United Kingdom.
+FAU - Juul, Sissel
+AU  - Juul S
+AD  - Oxford Nanopore Technologies Inc, New York, NY, USA.
+FAU - van Gassen, Koen L I
+AU  - van Gassen KLI
+AD  - Department of Genetics, University Medical Center Utrecht, Utrecht, The 
+      Netherlands.
+FAU - Lunke, Sebastian
+AU  - Lunke S
+AD  - Victorian Clinical Genetics Services, Murdoch Children's Research Institute, 
+      Melbourne, Australia.
+AD  - Murdoch Children's Research Institute, Melbourne, Australia.
+AD  - University of Melbourne, Melbourne, Australia.
+FAU - Miller, Danny E
+AU  - Miller DE
+AUID- ORCID: 0000-0001-6096-8601
+AD  - Department of Genome Sciences, University of Washington, Seattle, WA, USA.
+AD  - Department of Laboratory Medicine and Pathology, University of Washington, 
+      Seattle, WA, USA.
+AD  - Division of Genetic Medicine, Department of Pediatrics, University of Washington, 
+      Seattle, WA, USA.
+AD  - Brotman Baty Institute for Precision Medicine, University of Washington, Seattle, 
+      WA, USA.
+FAU - Rescheneder, Philipp
+AU  - Rescheneder P
+AD  - Oxford Nanopore Technologies GmbH, Munich, Germany.
+LA  - eng
+GR  - DP5 OD033357/OD/NIH HHS/United States
+GR  - U24 HG014453/HG/NHGRI NIH HHS/United States
+PT  - Journal Article
+PT  - Preprint
+DEP - 20261020
+PL  - United States
+TA  - medRxiv
+JT  - medRxiv : the preprint server for health sciences
+JID - 101767986
+PMC - PMC13739018
+OTO - NOTNLM
+OT  - Nanopore sequencing
+OT  - adaptive sampling
+OT  - long-read sequencing
+OT  - repeat expansion
+OT  - tandem repeats
+COIS- RNP, RKC, SN, RM, AZ, SJ, HMJ, and PR are employees of Oxford Nanopore 
+      Technologies (ONT). UMC Utrecht has an ongoing research collaboration with ONT. 
+      KLIvG received travel support from ONT. SL has received travel support from ONT 
+      and Illumina. DEM is on the scientific advisory board at Inso Biosciences; is 
+      engaged in research agreements with ONT, PacBio, Illumina, and GeneDx; has 
+      received travel and/or research support from ONT, PacBio, and Illumina; holds 
+      stock options in MyOme and Inso Biosciences; and is a consultant for MyOme. The 
+      other authors do not have a competing interest.
+EDAT- 2026/11/08 00:48
+MHDA- 2026/11/08 00:49
+PMCR- 2026/11/05
+CRDT- 2026/11/07 06:02
+PHST- 2026/11/08 00:48 [pubmed]
+PHST- 2026/11/08 00:49 [medline]
+PHST- 2026/11/07 06:02 [entrez]
+PHST- 2026/11/05 00:00 [pmc-release]
+AID - 2026.10.16.26365781 [pii]
+AID - 10.64898/2026.10.16.26365781 [doi]
+PST - epublish
+SO  - medRxiv [Preprint]. 2026 Oct 20:2026.10.16.26365781. doi: 
+      10.64898/2026.10.16.26365781.
+
+PMID- 42921317
+OWN - NLM
+STAT- PubMed-not-MEDLINE
+DCOM- 20261024
+LR  - 20261026
+IS  - 2694-2437 (Electronic)
+IS  - 2694-2437 (Linking)
+VI  - 6
+IP  - 5
+DP  - 2026 Oct 21
+TI  - Direct Observation of Structural Unraveling in PABPN1 Polyalanine Expansions.
+PG  - 645-650
+LID - 10.1021/acsbiomedchemau.6c00065 [doi]
+AB  - Above-threshold homorepeat expansions promote alternative conformations and 
+      irreversible aggregation, driving the malfunction of numerous disease-associated 
+      proteins. A detailed understanding of the structural remodeling events in 
+      pathogenic mutants enables the identification of key elements determining 
+      aberrant structure formation. Here, we describe in high resolution the structural 
+      transitions in Poly-(A) Binding Protein Nuclear 1 (PABPN1), in which polyalanine 
+      expansions beyond a +1 single additional residue cause Oculopharyngeal Muscular 
+      Dystrophy (OPMD). PABPN1's polyalanine tract in its wild-type (containing 10 
+      consecutive alanine residues) and +1 and +8 variants populate alternative 
+      polymorphs, with alpha-helical conformations being increasingly favored and rigid 
+      upon expansion. Spontaneous slow unfolding was observed across variants in real 
+      time by Nuclear Magnetic Resonance (NMR) spectroscopy, indicating that increased 
+      dynamics at the C-terminal end of the polyalanine helix emerges as an early 
+      unfolding event associated with functional impairment. Our data help to define 
+      key mechanistic features in pathogenic misfunction induced by homorepeat 
+      expansions and identify specific structural motifs as potential targets for 
+      fragment-based binders to restore protein functionality in polyalanine expansion 
+      disorders.
+CI  - (c) 2026 The Authors. Published by American Chemical Society.
+FAU - Anton, Rosa
+AU  - Anton R
+AD  - Instituto de Quimica Fisica Blas Cabrera (IQF), CSIC. Serrano 119, E-28006 
+      Madrid, Spain.
+FAU - Oroz, Javier
+AU  - Oroz J
+AUID- ORCID: 0000-0003-2687-3013
+AD  - Instituto de Quimica Fisica Blas Cabrera (IQF), CSIC. Serrano 119, E-28006 
+      Madrid, Spain.
 LA  - eng
 PT  - Journal Article
-DEP - 20260930
-PL  - England
-TA  - J Neurol Neurosurg Psychiatry
-JT  - Journal of neurology, neurosurgery, and psychiatry
-JID - 2985191R
-SB  - IM
+DEP - 20260806
+PL  - United States
+TA  - ACS Bio Med Chem Au
+JT  - ACS bio & med chem Au
+JID - 9918232604406676
+PMC - PMC13692728
 OTO - NOTNLM
-OT  - MUSCULAR DYSTROPHY
-OT  - NEUROMUSCULAR
-OT  - Prevalence
-OT  - UK Biobank
-COIS- Competing interests: None declared.
-EDAT- 2026/09/30 23:30
-MHDA- 2026/09/30 23:30
-CRDT- 2026/09/30 21:53
-PHST- 2026/04/20 00:00 [received]
-PHST- 2026/07/15 00:00 [accepted]
-PHST- 2026/09/30 23:30 [medline]
-PHST- 2026/09/30 23:30 [pubmed]
-PHST- 2026/09/30 21:53 [entrez]
-AID - jnnp-2026-339153 [pii]
-AID - 10.1136/jnnp-2026-339153 [doi]
-PST - aheadofprint
-SO  - J Neurol Neurosurg Psychiatry. 2026 Sep 30:jnnp-2026-339153. doi: 
-      10.1136/jnnp-2026-339153.
+OT  - OPMD
+OT  - PABPN1
+OT  - homorepeat
+OT  - polyalanine
+OT  - polymorphism
+OT  - real-time NMR
+EDAT- 2026/10/25 03:36
+MHDA- 2026/10/25 03:37
+PMCR- 2026/08/06
+CRDT- 2026/10/24 05:34
+PHST- 2026/03/23 00:00 [received]
+PHST- 2026/07/30 00:00 [revised]
+PHST- 2026/07/30 00:00 [accepted]
+PHST- 2026/10/25 03:37 [medline]
+PHST- 2026/10/25 03:36 [pubmed]
+PHST- 2026/10/24 05:34 [entrez]
+PHST- 2026/08/06 00:00 [pmc-release]
+AID - 10.1021/acsbiomedchemau.6c00065 [doi]
+PST - epublish
+SO  - ACS Bio Med Chem Au. 2026 Aug 6;6(5):645-650. doi: 
+      10.1021/acsbiomedchemau.6c00065. eCollection 2026 Oct 21.
 
 PMID- 42809144
 OWN - NLM
@@ -418,7 +591,7 @@ PMID- 42157275
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20260627
-LR  - 20260813
+LR  - 20261124
 IS  - 1750-1172 (Electronic)
 IS  - 1750-1172 (Linking)
 VI  - 21
@@ -534,6 +707,7 @@ AD  - Multidisciplinary Service for OPMD Patients, Sheba Medical Center, Tel Has
       Ramat-Gan, Israel. amirdori@tauex.tau.ac.il.
 LA  - eng
 PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
 DEP - 20260519
 PL  - England
 TA  - Orphanet J Rare Dis
