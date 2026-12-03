@@ -95,6 +95,19 @@
   "Gene": "AFF3"
 },
 {
+  "LocusId": "MSA_BIN1",
+  "ReferenceRegion": "chr2:127105468-127105503",
+  "LocusStructure": "(CCT)*",
+  "VariantType": "Repeat",
+  "HGNCId": null,
+  "InheritanceMode": [],
+  "DisplayRU": "CCT",
+  "Disease": "MSA",
+  "NormalMax": 79,
+  "PathologicMin": 80,
+  "Gene": "BIN1"
+},
+{
   "LocusId": "SPD1_HOXD13",
   "ReferenceRegion": "chr2:176093058-176093103",
   "LocusStructure": "(GCN)*",
