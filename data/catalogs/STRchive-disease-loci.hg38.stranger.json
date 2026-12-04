@@ -137,7 +137,7 @@
 },
 {
   "LocusId": "DM2_CNBP",
-  "ReferenceRegion": ["chr3:129172576-129172656", "chr3:129172656-129172696", "chr3:129172696-129172734"],
+  "ReferenceRegion": ["chr3:129172576-129172656", "chr3:129172656-129172696", "chr3:129172696-129172732"],
   "LocusStructure": "(CAGG)*(CAGA)*(CA)*",
   "VariantType": ["Repeat", "Repeat", "Repeat"],
   "VariantId": ["DM2_CNBP", "DM2_CNBP_CAGA", "DM2_CNBP_CA"],
@@ -152,7 +152,7 @@
 },
 {
   "LocusId": "BPES_FOXL2",
-  "ReferenceRegion": "chr3:138946019-138946062",
+  "ReferenceRegion": "chr3:138946020-138946062",
   "LocusStructure": "(NGC)*",
   "VariantType": "Repeat",
   "HGNCId": null,
@@ -210,7 +210,7 @@
 },
 {
   "LocusId": "CCHS_PHOX2B",
-  "ReferenceRegion": "chr4:41745972-41746032",
+  "ReferenceRegion": "chr4:41745971-41746031",
   "LocusStructure": "(NGC)*",
   "VariantType": "Repeat",
   "HGNCId": null,
@@ -320,7 +320,7 @@
 },
 {
   "LocusId": "SCA17_TBP",
-  "ReferenceRegion": "chr6:170561906-170562017",
+  "ReferenceRegion": "chr6:170561907-170562021",
   "LocusStructure": "(CAG)*",
   "VariantType": "Repeat",
   "HGNCId": null,
@@ -441,7 +441,7 @@
 },
 {
   "LocusId": "HSAN-VIII_PRDM12",
-  "ReferenceRegion": "chr9:130681605-130681641",
+  "ReferenceRegion": "chr9:130681606-130681642",
   "LocusStructure": "(CCG)*",
   "VariantType": "Repeat",
   "HGNCId": null,
@@ -480,7 +480,7 @@
 },
 {
   "LocusId": "DRPLA_ATN1",
-  "ReferenceRegion": "chr12:6936716-6936775",
+  "ReferenceRegion": "chr12:6936716-6936773",
   "LocusStructure": "(CAG)*",
   "VariantType": "Repeat",
   "HGNCId": null,
@@ -545,11 +545,11 @@
 },
 {
   "LocusId": "SCA8_ATXN8OS",
-  "ReferenceRegion": ["chr13:70139353-70139383", "chr13:70139383-70139429"],
+  "ReferenceRegion": ["chr13:70139353-70139383", "chr13:70139383-70139428"],
   "LocusStructure": "(CTA)*(CTG)*",
   "VariantType": ["Repeat", "Repeat"],
   "VariantId": ["SCA8_ATXN8OS_CTA", "SCA8_ATXN8OS"],
-  "PathologicRegion": "chr13:70139383-70139429",
+  "PathologicRegion": "chr13:70139383-70139428",
   "HGNCId": null,
   "InheritanceMode": ["AD"],
   "DisplayRU": "CTG",
@@ -560,7 +560,7 @@
 },
 {
   "LocusId": "HPE5_ZIC2",
-  "ReferenceRegion": "chr13:99985448-99985494",
+  "ReferenceRegion": "chr13:99985448-99985493",
   "LocusStructure": "(GCN)*",
   "VariantType": "Repeat",
   "HGNCId": null,
@@ -586,7 +586,7 @@
 },
 {
   "LocusId": "OPMD_PABPN1",
-  "ReferenceRegion": "chr14:23321472-23321503",
+  "ReferenceRegion": "chr14:23321472-23321502",
   "LocusStructure": "(GCN)*",
   "VariantType": "Repeat",
   "HGNCId": null,
@@ -625,11 +625,11 @@
 },
 {
   "LocusId": "aFTLD-U_GOLGA8A",
-  "ReferenceRegion": ["chr15:34419425-34419451"],
-  "LocusStructure": "(CT)*",
-  "VariantType": ["Repeat"],
-  "VariantId": ["aFTLD-U_GOLGA8A"],
-  "PathologicRegion": "chr15:34419425-34419451",
+  "ReferenceRegion": ["chr15:34419424-34419448", "chr15:34419448-34419456"],
+  "LocusStructure": "(CT)*(T)*",
+  "VariantType": ["Repeat", "Repeat"],
+  "VariantId": ["aFTLD-U_GOLGA8A", "aFTLD-U_GOLGA8A_T"],
+  "PathologicRegion": "chr15:34419424-34419448",
   "HGNCId": null,
   "InheritanceMode": [],
   "DisplayRU": "CT",
