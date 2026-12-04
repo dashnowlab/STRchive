@@ -426,7 +426,7 @@
     "locus_structure": {
       "section": "Alleles",
       "title": "Locus Structure",
-      "description": "Structure of the locus including the order of motifs and any interruptions. Only one motif can have a null count. If this is missing it will be inferred to be a simple repeat based on the first reference motif.",
+      "description": "Structure of the locus including the order of motifs and any interruptions. Only one motif can have a null count. If this is missing it will be inferred to be a simple repeat based on the first pathogenic motif.",
       "type": "array",
       "uniqueItems": true,
       "items": {
@@ -452,13 +452,15 @@
               "flank_repeat",
               "internal_repeat",
               "interruption",
+              "flank_sequence",
               null
             ],
             "enum_descriptions": {
               "pathogenic_repeat": "The pathogenic motif. This will typically have a count of null as it is expected to vary.",
               "flank_repeat": "Must be outside the locus coordinates. The order in the locus structure list will be used to determine the location. For example, if it occurs before the pathogenic repeat, it will be considered 5' flanking. These are expected to be present in the reference genome.",
-              "internal_repeat": "A repeat that is located within the locus coordinates. It may occur in only some alleles and may be absent from the reference genome.",
-              "interruption": "A non-repetitive interruption in the repeat structure, e.g. an insertion that doesn't match the surrounding motif. Must be within the locus coordinates."
+              "internal_repeat": "A repeat that is located within the locus coordinates. It may occur in only some alleles and may be absent from the reference genome. It is descriptive only and is not used to calculate catalog coordinates, so the pathogenic repeat spans the locus coordinates.",
+              "interruption": "A non-repetitive interruption in the repeat structure, e.g. an insertion that doesn't match the surrounding motif. Must be within the locus coordinates. It is descriptive only and is not used to calculate catalog coordinates.",
+              "flank_sequence": "Non-repetitive sequence outside the locus coordinates, e.g. between the pathogenic repeat and a flank_repeat. The motif field holds the sequence (count 1). Like flank_repeat, its order in the locus structure list determines whether it is 5' or 3' of the pathogenic repeat."
             }
           }
         },
