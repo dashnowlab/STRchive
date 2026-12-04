@@ -38,7 +38,7 @@ if stages not in ("all", "new-refs", "old-refs", "skip-refs", "quick"):
 _citations = expand("{base_dir}STRchive-citations.json", base_dir = base_dir) \
     if stages in ("all", "new-refs", "old-refs") else []
 
-# Reference alleles require a reference genome download (slow), so skip for "quick"
+# Reference alleles fetch sequence from the UCSC API (network-dependent), so skip for "quick"
 _ref_alleles = (
     expand("{base_dir}ref-alleles/ref-alleles.hg19.txt", base_dir = base_dir) +
     expand("{base_dir}ref-alleles/ref-alleles.hg38.txt", base_dir = base_dir) +
@@ -657,9 +657,9 @@ rule get_ref_alleles:
         result_T2T = "{base_dir}ref-alleles/ref-alleles.T2T-chm13.txt"
     shell:
         """
-        python {scripts_dir}ref-allele.py --catalogs {input.hg19} --fasta 'https://hgdownload.soe.ucsc.edu/goldenPath/hg19/bigZips/hg19.fa.gz' --out {output.result_hg19} --storage {ref_directory}
-        python {scripts_dir}ref-allele.py --catalogs {input.hg38} --fasta 'https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/analysisSet/hg38.analysisSet.fa.gz' --out {output.result_hg38} --storage {ref_directory}
-        python {scripts_dir}ref-allele.py --catalogs {input.T2T} --fasta 'https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/CHM13/assemblies/analysis_set/chm13v2.0_maskedY_rCRS.fa.gz' --out {output.result_T2T} --storage {ref_directory}
+        python {scripts_dir}ref-allele.py --catalogs {input.hg19} --out {output.result_hg19}
+        python {scripts_dir}ref-allele.py --catalogs {input.hg38} --out {output.result_hg38}
+        python {scripts_dir}ref-allele.py --catalogs {input.T2T} --out {output.result_T2T}
         """
 
 
