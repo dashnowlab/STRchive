@@ -6,6 +6,7 @@ import shutil
 import time
 import urllib.error
 import urllib.request
+import json
 
 def split_repeat_sequence(motifs, sequence):
     """
@@ -48,48 +49,165 @@ def split_repeat_sequence(motifs, sequence):
     
     return split_seq
 
-def read_bed(bed, format):
+def _split_motifs(field):
     """
-    Reads the bed file and returns the locus information as a dictionary
+    Splits a comma-separated motif field into a list of upper case motifs
 
-    :param bed: the bed file
-    :param format: the format of the bed file (strchive or pacbio)
-    :return: the list of loci information
+    >>> _split_motifs('cag, CCG,,None')
+    ['CAG', 'CCG']
     """
-    
-    with open(bed) as fh:
+    return [x.strip().upper() for x in field.split(',') if x.strip() and x.strip() != 'None']
+
+def _unique(items):
+    """
+    Removes duplicates while preserving order
+
+    >>> _unique(['CAG', 'CCG', 'CAG'])
+    ['CAG', 'CCG']
+    """
+    return list(dict.fromkeys(items))
+
+def _parse_info(field):
+    """
+    Parses a semicolon-separated key=value annotation field
+
+    >>> _parse_info('ID=HD_HTT;MOTIFS=CAG,CCG;STRUC=<TR>')
+    {'ID': 'HD_HTT', 'MOTIFS': 'CAG,CCG', 'STRUC': '<TR>'}
+    """
+    return dict(x.split('=', 1) for x in field.split(';') if '=' in x)
+
+def _parse_region(region):
+    """
+    Parses a region string of the form chrom:start-end
+
+    >>> _parse_region('chr4:3074876-3074927')
+    ('chr4', 3074876, 3074927)
+    """
+    chrom, coords = region.rsplit(':', 1)
+    start, end = coords.split('-')
+    return chrom, int(start), int(end)
+
+# Supported catalog formats and the names accepted for them (case-insensitive)
+FORMAT_ALIASES = {
+    'strchive': 'general', 'general': 'general',
+    'trgt': 'trgt', 'pacbio': 'trgt',
+    'atarva': 'atarva',
+    'straglr': 'straglr',
+    'longtr': 'longtr',
+    'strkit': 'strkit',
+    'ucsc': 'ucsc',
+    'expansionhunter': 'expansionhunter', 'eh': 'expansionhunter',
+    'stranger': 'stranger',
+}
+
+def get_format(name, path=None):
+    """
+    Determines the catalog format from its name, falling back on the file name
+    (STRchive-disease-loci.<genome>.<format>.<ext>)
+
+    >>> get_format('TRGT')
+    'trgt'
+    >>> get_format('STRchive')
+    'general'
+    >>> get_format('mine', 'data/catalogs/STRchive-disease-loci.hg38.longTR.bed')
+    'longtr'
+    """
+    if name.lower() in FORMAT_ALIASES:
+        return FORMAT_ALIASES[name.lower()]
+    if path is not None:
+        for part in reversed(os.path.basename(path).split('.')):
+            if part.lower() in FORMAT_ALIASES:
+                return FORMAT_ALIASES[part.lower()]
+    raise ValueError(f"Unknown catalog format: {name}. Supported formats are: {', '.join(sorted(FORMAT_ALIASES))}.")
+
+def read_catalog(path, format):
+    """
+    Reads a catalog file and yields the locus records it contains. Coordinates are
+    returned as 0-based, half-open intervals. A locus may have more than one record
+    (e.g. separately genotyped adjacent repeats).
+
+    :param path: the catalog file
+    :param format: the format of the catalog (see FORMAT_ALIASES)
+    :return: dicts with keys chrom, start, end, motifs, id (locus ID) and label
+             (record-level ID when it differs from the locus ID)
+    """
+    format = get_format(format, path)
+
+    if format in ('expansionhunter', 'stranger'):
+        with open(path) as fh:
+            catalog = json.load(fh)
+        for entry in catalog:
+            # Motifs appear in the LocusStructure in the same order as the regions
+            motifs = [x.upper() for x in re.findall(r'\(([^)]+)\)[*+]', entry['LocusStructure'])]
+            regions = entry['ReferenceRegion']
+            if isinstance(regions, str):
+                regions = [regions]
+                motifs = [','.join(_unique(motifs))]
+            variant_ids = entry.get('VariantId') or [None] * len(regions)
+            for i, region in enumerate(regions):
+                chrom, start, end = _parse_region(region)
+                label = variant_ids[i] if i < len(variant_ids) and variant_ids[i] != entry['LocusId'] else None
+                yield {
+                    'chrom': chrom, 'start': start, 'end': end,
+                    'motifs': _split_motifs(motifs[i]) if i < len(motifs) else [],
+                    'id': entry['LocusId'],
+                    'label': label,
+                }
+        return
+
+    header = None
+    with open(path) as fh:
         for line in fh:
+            if not line.strip() or line.startswith('track') or line.startswith('browser'):
+                continue
             if line.startswith('#'):
                 header = line.lstrip('#').strip().split('\t')
-                ref_motif_index = header.index('reference_motif_reference_orientation')
-                path_motif_index = header.index('pathogenic_motif_reference_orientation')
-                locusid_index = header.index('id')
                 continue
-            line = line.strip().split('\t')
+            fields = line.rstrip('\n').split('\t')
+            chrom, start, end = fields[0], int(fields[1]), int(fields[2])
+            label = None
 
-            if format.lower() == 'strchive':
-                motifs = list(dict.fromkeys([x.strip().upper() for x in line[ref_motif_index].split(',')] + [x.strip().upper() for x in line[path_motif_index].split(',')]))
-                locusid = line[locusid_index]
-            elif format.lower() == 'pacbio' or format.lower() == 'trgt':
-                annotations = line[3].split(';')
-                motifs = [x.strip().upper() for x in annotations[1].split('=')[1].split(',')]
-                locusid = annotations[0].split('=')[1]
-            elif format.lower() == 'atarva':
-                # motifs are in the 4th column, locusid in the 6th column
-                motifs = [x.strip().upper() for x in line[3].split(',')]
-                locusid = line[5]
+            if format == 'general':
+                if header is None:
+                    raise ValueError(f"{path} has no header line, which is required for the general format")
+                locusid = fields[header.index('id')]
+                motifs = _unique(_split_motifs(fields[header.index('reference_motif_reference_orientation')]) +
+                                 _split_motifs(fields[header.index('pathogenic_motif_reference_orientation')]))
+            elif format == 'trgt':
+                info = _parse_info(fields[3])
+                locusid = info['ID']
+                motifs = _split_motifs(info['MOTIFS'])
+            elif format == 'strkit':
+                info = _parse_info(fields[3])
+                locusid = info['ID']
+                motifs = _split_motifs(info['MOTIF'])
+            elif format == 'atarva':
+                # chrom, start, end, motif, motif_len, id. Adjacent repeats have the suffix _flank
+                motifs = _split_motifs(fields[3])
+                locusid = fields[5]
+                if locusid.endswith('_flank'):
+                    label = locusid
+                    locusid = locusid[:-len('_flank')]
+            elif format == 'straglr':
+                # chrom, start, end, motif, locus id, variant id
+                motifs = _split_motifs(fields[3])
+                locusid = fields[4]
+                if len(fields) > 5 and fields[5] != locusid:
+                    label = fields[5]
+            elif format == 'longtr':
+                # LongTR uses 1-based, closed intervals
+                start -= 1
+                motifs = _split_motifs(fields[3])
+                locusid = fields[4]
+            elif format == 'ucsc':
+                # BED9 + gene, reference motif, pathogenic motif, ...
+                locusid = fields[3]
+                motifs = _unique(_split_motifs(fields[10]) + _split_motifs(fields[11]))
 
-            else:
-                raise ValueError(f"Unknown format: {format}. Supported formats are 'strchive', 'pacbio', 'trgt', and 'atarva'.")
-
-            locus = {
-                'chrom': line[0],
-                'start': int(line[1]),
-                'end': int(line[2]),
-                'motifs': motifs,
-                'id': locusid
+            yield {
+                'chrom': chrom, 'start': start, 'end': end,
+                'motifs': motifs, 'id': locusid, 'label': label,
             }
-            yield locus
 
 def get_ref(fasta, ref_directory='.'):
     """
@@ -149,110 +267,126 @@ def get_ref(fasta, ref_directory='.'):
     # If the file is not found, raise an error
     raise FileNotFoundError(f"Reference genome file not found and couldn't be downloaded: {fasta}")
 
-def compare_beds(bed1, bed2, name1, name2, ref, flank=10):
-    for bed1_info, bed2_info in zip(read_bed(bed1, name1), read_bed(bed2, name2)):
+def load_catalogs(catalogs, names):
+    """
+    Loads all catalogs, grouping records by locus ID
 
-        if bed1_info['id'] != bed2_info['id']:
-            raise ValueError(f"IDs do not match: {bed1_info['id']} != {bed2_info['id']}")
+    :return: a list of locus IDs in order of first appearance, and a list of
+             {locus ID: [records]} dicts (one per catalog)
+    """
+    order = {}
+    loaded = []
+    for path, name in zip(catalogs, names):
+        loci = {}
+        for record in read_catalog(path, get_format(name, path)):
+            loci.setdefault(record['id'], []).append(record)
+            order.setdefault(record['id'], None)
+        loaded.append(loci)
+    return list(order), loaded
 
-        # choose the start of the left flank based on the smallest start coordinate
-        lflank_start = bed1_info['start'] - flank if bed1_info['start'] < bed2_info['start'] else bed2_info['start'] - flank
-        
-        # choose the end of the right flank based on the largest end coordinate
-        rflank_end = bed1_info['end'] + flank if bed1_info['end'] > bed2_info['end'] else bed2_info['end'] + flank
-        
-        # fetching the sequences
-        # NOTE: the flank sequences are extracted from the start and end of bed1_info locus
-        lflank            = ref.fetch(bed1_info['chrom'], lflank_start, bed1_info['start']).upper()
-        rflank            = ref.fetch(bed1_info['chrom'], bed1_info['end'], rflank_end).upper()
-        bed1_info_seq = ref.fetch(bed1_info['chrom'], bed1_info['start'], bed1_info['end']).upper()
-        bed2_info_seq   = ""
+def align_records(records, ref, flank=10, split_motifs=False):
+    """
+    Extracts the reference sequence for a set of records describing the same locus,
+    padding each with spaces so the flanks and repeat sequences line up.
 
-        # flank sequence initialisers
-        bed1_info_lflank = ""; bed1_info_rflank = ""
-        bed2_info_lflank = ""; bed2_info_rflank = ""
-            
-        if bed1_info['start'] > bed2_info['start']:
-            # if bed1_info start is greater than bed2_info start
-            diff = bed1_info['start'] - bed2_info['start']
-            # pull difference bases into the repeat for bed2_info and add gaps in the flank
-            bed2_info_seq    = lflank[-diff:] + bed1_info_seq
-            bed2_info_lflank = lflank[:-diff] + " "*diff
-            # add difference gaps in the repeat for bed2_info and unchanged flank
-            bed1_info_seq  = " "*diff + bed1_info_seq
-            bed1_info_lflank = lflank
-            
-        elif bed1_info['start'] < bed2_info['start']:
-            # if bed2_info start is greater than bed1_info start
-            diff = bed2_info['start'] - bed1_info['start']
-            # add difference gaps to bed2_info repeat sequence and different bases to flank
-            bed2_info_seq = " "*diff + bed1_info_seq[diff:]
-            bed2_info_lflank = lflank + bed1_info_seq[:diff]
-            # add difference gaps to bed1_info flank 
-            bed1_info_lflank = lflank[:-diff] + " "*diff
-        else:
-            # start coordinates are same
-            bed2_info_lflank   = lflank
-            bed1_info_lflank = lflank
-            bed2_info_seq = bed1_info_seq
-            
-        if bed1_info['end'] < bed2_info['end']:
-            # if bed1_info end is smaller than bed2_info end
-            diff = bed2_info['end'] - bed1_info['end']
-            # add the difference based from flank to bed2_info repeat and gaps in flank
-            bed2_info_seq = bed2_info_seq + rflank[:diff]
-            bed2_info_rflank = " "*diff + rflank[diff:]
-            # add the difference gaps bed1_info repeat and unchanged flank
-            bed1_info_seq += " "*diff
-            bed1_info_rflank = rflank
-        
-        elif bed2_info['end'] < bed1_info['end']:
-            # if bed2_info end is smalled than bed1_info end
-            diff = bed1_info['end'] - bed2_info['end']
-            # remove difference bases from bed2_info repeat and add gaps and add difference bases to the flank
-            bed2_info_seq = bed2_info_seq[:-diff] + " "*diff
-            bed2_info_rflank = bed2_info_seq[-diff:] + rflank
-            # unchanged bed1_info repeat sequence and add difference gaps to bed1_info flank
-            bed1_info_rflank = " "*diff + rflank
-        else:
-            # if the end coordinates are the same
-            bed1_info_rflank = rflank
-            bed2_info_rflank = rflank
+    The left flank column spans from (smallest start - flank) to the largest start,
+    the repeat column from the smallest start to the largest end, and the right flank
+    column from the smallest end to (largest end + flank). Bases outside a record's
+    flank or repeat are replaced by spaces in that column.
 
-        bed1_info_seq = split_repeat_sequence(bed1_info['motifs'], bed1_info_seq)
-        bed2_info_seq = split_repeat_sequence(bed2_info['motifs'], bed2_info_seq)
+    When split_motifs is True, the repeat sequence is split into motifs separated by spaces.
 
-        yield f"{bed1_info['id']}\n"
-        yield f"{bed1_info['chrom']}\t{bed1_info['start']}\t{bed1_info['end']}\t{','.join(bed1_info['motifs'])}\t{name1}\n"
-        yield f"{bed2_info['chrom']}\t{bed2_info['start']}\t{bed2_info['end']}\t{','.join(bed2_info['motifs'])}\t{name2}\n"
-        yield f"{bed1_info_lflank}\t{bed1_info_seq}\t{bed1_info_rflank}\n"
-        yield f"{bed2_info_lflank}\t{bed2_info_seq}\t{bed2_info_rflank}\n"
+    :return: a list of (left flank, repeat sequence, right flank) tuples
+    """
+    chrom = records[0]['chrom']
+    min_start = min(r['start'] for r in records)
+    max_start = max(r['start'] for r in records)
+    min_end = min(r['end'] for r in records)
+    max_end = max(r['end'] for r in records)
+    window_start = max(0, min_start - flank)
+    window_end = max_end + flank
+    seq = ref.fetch(chrom, window_start, window_end).upper()
+
+    def column(col_start, col_end, keep):
+        return ''.join(seq[pos - window_start] if keep(pos) else ' ' for pos in range(col_start, col_end))
+
+    aligned = []
+    for r in records:
+        lflank = column(window_start, max_start, lambda pos: pos < r['start'])
+        repeat = column(min_start, max_end, lambda pos: r['start'] <= pos < r['end'])
+        rflank = column(min_end, window_end, lambda pos: pos >= r['end'])
+        aligned.append((lflank, split_repeat_sequence(r['motifs'], repeat) if split_motifs and r['motifs'] else repeat, rflank))
+    return aligned
+
+def compare_catalogs(catalogs, names, ref, flank=10, split_motifs=False):
+    """
+    Compares the reference alleles defined for each locus across all catalogs
+
+    :param catalogs: list of catalog files
+    :param names: list of names (and formats) for each catalog
+    :param ref: reference genome (pysam.FastaFile)
+    :param flank: flanking sequence length to extract
+    :param split_motifs: split each repeat sequence into motifs separated by spaces
+    """
+    locus_ids, loaded = load_catalogs(catalogs, names)
+
+    for locusid in locus_ids:
+        rows = []
+        for name, loci in zip(names, loaded):
+            for record in loci.get(locusid, []):
+                label = f"{name} ({record['label']})" if record['label'] else name
+                rows.append((label, record))
+
+        chroms = {r['chrom'] for _, r in rows}
+        if len(chroms) > 1:
+            sys.stderr.write(f"Warning: {locusid} is on different chromosomes across catalogs ({', '.join(sorted(chroms))}). Skipping.\n")
+            continue
+
+        missing = [name for name, loci in zip(names, loaded) if locusid not in loci]
+
+        yield f"{locusid}\n"
+        for label, r in rows:
+            yield f"{r['chrom']}\t{r['start']}\t{r['end']}\t{','.join(r['motifs'])}\t{label}\n"
+        if missing:
+            yield f"Not in: {', '.join(missing)}\n"
+        for lflank, seq, rflank in align_records([r for _, r in rows], ref, flank, split_motifs):
+            yield f"{lflank}\t{seq}\t{rflank}\n"
         yield "\n"
 
-def main(beds: list[str], names: list[str], fasta: str, out: str, storage: str = '.', flank: int = 10):
+def main(catalogs: list[str], fasta: str, out: str, names: list[str] = None, storage: str = '.', flank: int = 10, split_motifs: bool = False):
     """
     Extracts the flanking sequences and the repeat sequence for tandem repeat loci from the reference genome
+    and compares them across catalogs
 
-    # Accept one or more bedfiles and a corresponding list of names.
-    :param list[str] beds: List of input bed files containing the tandem repeat loci
-    :param list[str] names: List of names corresponding to each bed file
+    :param catalogs: List of catalog files (BED or JSON) containing the tandem repeat loci
     :param fasta: Reference genome fasta file (required)
-    :param output: Output file name for the extracted sequences
+    :param out: Output file name for the extracted sequences
+    :param names: Names for each catalog, used as labels and to determine the format
+                  (default: format inferred from each file name, e.g. STRchive-disease-loci.hg38.TRGT.bed)
     :param storage: Reference genome storage directory (default: current directory)
     :param flank: Flanking sequence length to extract (default: 10)
+    :param split_motifs: Split each repeat sequence into its motifs, separated by spaces
     """
+    if names is None:
+        # e.g. STRchive-disease-loci.hg38.TRGT.bed -> TRGT
+        names = []
+        for catalog in catalogs:
+            fmt = get_format(os.path.basename(catalog), catalog)
+            parts = os.path.basename(catalog).split('.')
+            name = next(x for x in reversed(parts) if FORMAT_ALIASES.get(x.lower()) == fmt)
+            names.append('STRchive' if fmt == 'general' else name)
+    if len(names) != len(catalogs):
+        raise ValueError(f"Number of names ({len(names)}) does not match number of catalogs ({len(catalogs)})")
+
     ref = get_ref(fasta, storage)
     sys.stderr.write(f"Successfully accessed reference genome: {os.path.basename(fasta)}\n")
 
-    # Assuming the bed files are sorted and contain the same loci
     with open(out, 'w') as outfh:
-        
-        for line in compare_beds(beds[0], beds[1], names[0], names[1], ref, flank):
+        for line in compare_catalogs(catalogs, names, ref, flank, split_motifs):
             outfh.write(line)
 
-
     ref.close()
-     
+
 if __name__ == "__main__":
     import doctest
     doctest.testmod()

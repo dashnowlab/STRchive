@@ -637,23 +637,29 @@ rule path_size_plot:
         python {scripts_dir}path-size-json.py {input.in_json} {output.results}
         """
 
+# Catalogs compared in the reference allele files. STRchive (general) comes first
+# so its locus order is used. Names are inferred from the file names.
+_ref_allele_catalogs = ["general", "TRGT", "atarva", "expansionhunter", "longTR",
+                        "straglr", "stranger", "strkit", "ucsc"]
+
+def _catalog_files(genome):
+    return [f"{{base_dir}}catalogs/STRchive-disease-loci.{genome}.{name}.{'json' if name in ('expansionhunter', 'stranger') else 'bed'}"
+            for name in _ref_allele_catalogs]
+
 rule get_ref_alleles:
     input:
-        bed_hg19 = "{base_dir}catalogs/STRchive-disease-loci.hg19.general.bed",
-        TRGT_hg19 = "{base_dir}catalogs/STRchive-disease-loci.hg19.TRGT.bed",
-        bed_hg38 = "{base_dir}catalogs/STRchive-disease-loci.hg38.general.bed",
-        TRGT_hg38 = "{base_dir}catalogs/STRchive-disease-loci.hg38.TRGT.bed",
-        bed_T2T = "{base_dir}catalogs/STRchive-disease-loci.T2T-chm13.general.bed",
-        TRGT_T2T = "{base_dir}catalogs/STRchive-disease-loci.T2T-chm13.TRGT.bed"
+        hg19 = _catalog_files("hg19"),
+        hg38 = _catalog_files("hg38"),
+        T2T = _catalog_files("T2T-chm13")
     output:
         result_hg19 = "{base_dir}ref-alleles/ref-alleles.hg19.txt",
         result_hg38 = "{base_dir}ref-alleles/ref-alleles.hg38.txt",
         result_T2T = "{base_dir}ref-alleles/ref-alleles.T2T-chm13.txt"
     shell:
         """
-        python {scripts_dir}ref-allele.py --beds {input.bed_hg19} {input.TRGT_hg19} --names STRchive TRGT --fasta 'https://hgdownload.soe.ucsc.edu/goldenPath/hg19/bigZips/hg19.fa.gz' --out {output.result_hg19} --storage {ref_directory}
-        python {scripts_dir}ref-allele.py --beds {input.bed_hg38} {input.TRGT_hg38} --names STRchive TRGT --fasta 'https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/analysisSet/hg38.analysisSet.fa.gz' --out {output.result_hg38} --storage {ref_directory}
-        python {scripts_dir}ref-allele.py --beds {input.bed_T2T} {input.TRGT_T2T} --names STRchive TRGT --fasta 'https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/CHM13/assemblies/analysis_set/chm13v2.0_maskedY_rCRS.fa.gz' --out {output.result_T2T} --storage {ref_directory}
+        python {scripts_dir}ref-allele.py --catalogs {input.hg19} --fasta 'https://hgdownload.soe.ucsc.edu/goldenPath/hg19/bigZips/hg19.fa.gz' --out {output.result_hg19} --storage {ref_directory}
+        python {scripts_dir}ref-allele.py --catalogs {input.hg38} --fasta 'https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/analysisSet/hg38.analysisSet.fa.gz' --out {output.result_hg38} --storage {ref_directory}
+        python {scripts_dir}ref-allele.py --catalogs {input.T2T} --fasta 'https://s3-us-west-2.amazonaws.com/human-pangenomics/T2T/CHM13/assemblies/analysis_set/chm13v2.0_maskedY_rCRS.fa.gz' --out {output.result_T2T} --storage {ref_directory}
         """
 
 
