@@ -524,7 +524,7 @@
     "ref_copies": {
       "section": "Alleles",
       "title": "Reference Copies",
-      "description": "Number of reference motif copies in the hg38 reference genome",
+      "description": "Number of reference motif copies in the hg38 reference genome, calculated as (stop_hg38 - start_hg38) / reference motif length and rounded to 1 decimal place. It may include interruptions and other motifs.",
       "type": ["number", "null"],
       "minimum": 0
     },

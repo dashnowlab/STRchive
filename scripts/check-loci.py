@@ -7,6 +7,8 @@ import doctest
 import os
 import time
 import json
+import copy
+import subprocess
 import jsbeautifier
 from Bio.Seq import Seq
 #import pandas as pd
@@ -53,7 +55,7 @@ def parse_args():
     parser.add_argument('--schema', default=None, help='JSON schema file path (optional)')
     parser.add_argument('--curations', default=None, help='criTRia disease curations JSON file path (optional)')
     parser.add_argument('--out', default=None, help='Defaults to same as input JSON file path (overwriting)')
-    parser.add_argument('--pause', default=5, help='Pause time in seconds before overwriting the file. Default: 5')
+    parser.add_argument('--pause', type=float, default=5, help='Pause time in seconds before overwriting the file. Default: 5')
     parser.add_argument('--lit', default=None, help='json file of literature with at least the fields "id", "additional_literature", "references". This will overwrite these literature fields in the STRchive loci json if they are present')
     parser.add_argument('--liftover', action='store_true', help='Lift over coordinates from hg38 to hg19 and T2T, overwriting the existing coordinates')
     return parser.parse_args()
@@ -301,6 +303,244 @@ def check_motif_orientation(record, canonical_motifs):
 
     return record
 
+# Locus-level warnings, collected so they can be shown as GitHub annotations on pull requests
+LOCUS_WARNINGS = []
+
+def locus_warning(locus_id, message):
+    """
+    Write a warning about a locus to stderr and record it for GitHub annotations.
+
+    >>> import contextlib, io
+    >>> err = io.StringIO()
+    >>> with contextlib.redirect_stderr(err):
+    ...     locus_warning('X', 'has a problem.')
+    >>> print(err.getvalue(), end='')
+    WARNING: X has a problem.
+    >>> LOCUS_WARNINGS[-1]
+    ('X', 'has a problem.')
+    """
+    sys.stderr.write(f"WARNING: {locus_id} {message}\n")
+    LOCUS_WARNINGS.append((locus_id, message))
+
+def github_annotations(json_lines, json_path, warnings):
+    """
+    Format locus warnings as GitHub Actions workflow commands, so they appear as annotations
+    on the pull request, next to the locus's "id" line in the json file.
+    See https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-commands
+
+    >>> lines = ['[', '{', '  "id": "HD_HTT",', '  "gene": "HTT"', '}', ']']
+    >>> for a in github_annotations(lines, 'data/STRchive-loci.json', [('HD_HTT', 'is 50% odd.'), ('MISSING', 'is not in the file.')]):
+    ...     print(a)
+    ::warning file=data/STRchive-loci.json,line=3,title=check-loci HD_HTT::HD_HTT is 50%25 odd.
+    ::warning file=data/STRchive-loci.json,title=check-loci MISSING::MISSING is not in the file.
+    """
+    def escape(text):
+        return text.replace('%', '%25').replace('\r', '%0D').replace('\n', '%0A')
+    annotations = []
+    for locus_id, message in warnings:
+        location = f"file={json_path}"
+        for i, line in enumerate(json_lines, start=1):
+            if line.strip().rstrip(',') == f'"id": "{locus_id}"':
+                location += f",line={i}"
+                break
+        annotations.append(f"::warning {location},title=check-loci {locus_id}::{escape(f'{locus_id} {message}')}")
+    return annotations
+
+def changed_loci(base_records, records):
+    """
+    IDs of loci that are new or different compared with the base records.
+
+    >>> base = [{'id': 'A', 'start_hg38': 1}, {'id': 'B', 'start_hg38': 2}]
+    >>> new = [{'id': 'A', 'start_hg38': 1}, {'id': 'B', 'start_hg38': 3}, {'id': 'C', 'start_hg38': 4}]
+    >>> sorted(changed_loci(base, new))
+    ['B', 'C']
+    """
+    base_by_id = {record['id']: record for record in base_records}
+    return {record['id'] for record in records if base_by_id.get(record['id']) != record}
+
+def load_base_records(json_path, base_ref):
+    """
+    Load the loci json from the pull request's base branch (e.g. main) using git.
+    Returns None if it can't be loaded (e.g. the base branch hasn't been fetched).
+    """
+    try:
+        result = subprocess.run(['git', 'show', f'origin/{base_ref}:{json_path}'],
+                                capture_output=True, text=True, check=True)
+        return json.loads(result.stdout)
+    except (subprocess.CalledProcessError, FileNotFoundError, json.JSONDecodeError) as err:
+        sys.stderr.write(f"WARNING: couldn't load {json_path} from origin/{base_ref} ({err}); annotating all loci.\n")
+        return None
+
+def calc_ref_copies(start, stop, reference_motifs):
+    """
+    Calculate the number of reference motif copies in the hg38 reference genome
+    as (stop - start) / length of the first reference motif, rounded to 1 decimal place.
+    Coordinates are 0-based, half-open.
+
+    Args:
+        start (int): start_hg38 coordinate
+        stop (int): stop_hg38 coordinate
+        reference_motifs (list): reference motifs in reference orientation (the first is used)
+    Returns:
+        float or None: the number of reference copies, or None if it cannot be calculated
+
+    >>> calc_ref_copies(100, 130, ['CAG'])
+    10.0
+    >>> calc_ref_copies(100, 131, ['CAG'])
+    10.3
+    >>> calc_ref_copies(100, 130, ['CAG', 'CAA'])
+    10.0
+    >>> calc_ref_copies(100, 130, ['CNG'])
+    10.0
+    >>> calc_ref_copies(100, 127, ['GGGGCC', 'GGGGCCGG'])
+    4.5
+    >>> calc_ref_copies(100, 130, []) is None
+    True
+    >>> calc_ref_copies(100, 130, None) is None
+    True
+    >>> calc_ref_copies(100, 130, ['']) is None
+    True
+    >>> calc_ref_copies(None, 130, ['CAG']) is None
+    True
+    >>> calc_ref_copies(100, None, ['CAG']) is None
+    True
+    """
+    if start is None or stop is None:
+        return None
+    if not reference_motifs or not reference_motifs[0]:
+        return None
+    return round((int(stop) - int(start)) / len(reference_motifs[0]), 1)
+
+def check_ref_copies(record):
+    """
+    Set ref_copies to the value calculated by calc_ref_copies, reporting (to stderr) any change.
+    The stored value is kept if it can't be calculated.
+    Also flags loci with no reference motif or with reference motifs of differing lengths.
+
+    Args:
+        record (dict): a dictionary containing a single locus from the STRchive json
+    Returns:
+        float or None: the calculated ref_copies value
+
+    >>> check_ref_copies({'id': 'X', 'start_hg38': 0, 'stop_hg38': 30, 'reference_motif_reference_orientation': ['CAG'], 'ref_copies': 10.0})
+    10.0
+    >>> import contextlib, io
+    >>> rec = {'id': 'X', 'start_hg38': 0, 'stop_hg38': 33, 'reference_motif_reference_orientation': ['CAG', 'CAGG'], 'ref_copies': 10.0}
+    >>> err = io.StringIO()
+    >>> with contextlib.redirect_stderr(err):
+    ...     check_ref_copies(rec)
+    11.0
+    >>> rec['ref_copies']
+    11.0
+    >>> print(err.getvalue(), end='')
+    WARNING: X has reference motifs of different lengths ['CAG', 'CAGG']; using the first (CAG) to calculate ref_copies. Please review.
+    Updated X ref_copies from 10.0 to 11.0 ((stop_hg38 - start_hg38) / motif length = 33 / 3)
+    >>> rec = {'id': 'Y', 'start_hg38': 0, 'stop_hg38': 33, 'reference_motif_reference_orientation': [], 'ref_copies': 5.0}
+    >>> err = io.StringIO()
+    >>> with contextlib.redirect_stderr(err):
+    ...     check_ref_copies(rec) is None
+    True
+    >>> rec['ref_copies']
+    5.0
+    >>> print(err.getvalue(), end='')
+    WARNING: Y has no reference motif; cannot calculate ref_copies. Please review.
+    """
+    motifs = record.get('reference_motif_reference_orientation')
+    motifs = [m for m in motifs if m] if motifs else []
+    if not motifs:
+        locus_warning(record['id'], "has no reference motif; cannot calculate ref_copies. Please review.")
+    elif len(set(len(m) for m in motifs)) > 1:
+        locus_warning(record['id'], f"has reference motifs of different lengths {motifs}; using the first ({motifs[0]}) to calculate ref_copies. Please review.")
+
+    start = record.get('start_hg38')
+    stop = record.get('stop_hg38')
+    calculated = calc_ref_copies(start, stop, motifs)
+    stored = record.get('ref_copies')
+    if calculated is not None and (stored is None or float(stored) != calculated):
+        sys.stderr.write(f"Updated {record['id']} ref_copies from {stored} to {calculated} "
+                         f"((stop_hg38 - start_hg38) / motif length = {int(stop) - int(start)} / {len(motifs[0])})\n")
+        record['ref_copies'] = calculated
+    return calculated
+
+def check_ref_copies_thresholds(record, ref_copies):
+    """
+    Warn (to stderr) when the reference allele falls outside the benign range, which suggests
+    the locus coordinates include sequence beyond the counted repeat.
+    Whole copies (floor of ref_copies) are compared, so partial copies at the edges are ignored.
+    Only checked when the first reference motif is a rotation of one of the pathogenic motifs,
+    because otherwise the thresholds count a different motif.
+    For contraction loci (pathogenic_max < benign_min), warns when the reference is at or below pathogenic_max.
+
+    Args:
+        record (dict): a dictionary containing a single locus from the STRchive json
+        ref_copies (float): the calculated number of reference copies
+    Returns:
+        bool: True if a warning was written
+
+    >>> import contextlib, io
+    >>> rec = {'id': 'X', 'reference_motif_reference_orientation': ['CAG'], 'pathogenic_motif_reference_orientation': ['AGC'], 'benign_max': 30, 'pathogenic_min': 40}
+    >>> check_ref_copies_thresholds(rec, 30.7)
+    False
+    >>> err = io.StringIO()
+    >>> with contextlib.redirect_stderr(err):
+    ...     check_ref_copies_thresholds(rec, 31.0)
+    True
+    >>> print(err.getvalue(), end='')
+    WARNING: X reference allele (31 whole copies) is above benign_max 30. The coordinates may include sequence beyond the counted repeat. Please review.
+    >>> err = io.StringIO()
+    >>> with contextlib.redirect_stderr(err):
+    ...     check_ref_copies_thresholds(rec, 45.0)
+    True
+    >>> print(err.getvalue(), end='')
+    WARNING: X reference allele (45 whole copies) is at or above pathogenic_min 40. The coordinates may include sequence beyond the counted repeat. Please review.
+    >>> check_ref_copies_thresholds({'id': 'Y', 'reference_motif_reference_orientation': ['TTTTA'], 'pathogenic_motif_reference_orientation': ['TTTCA'], 'benign_max': None, 'pathogenic_min': 9}, 20.4)
+    False
+    >>> check_ref_copies_thresholds(rec, None)
+    False
+
+    Contraction locus (e.g. CHNG3_MIR7-2: 4 copies benign, 3 pathogenic)
+
+    >>> contraction = {'id': 'Z', 'reference_motif_reference_orientation': ['TTTG'], 'pathogenic_motif_reference_orientation': ['GTTT'], 'benign_min': 4, 'benign_max': 4, 'pathogenic_min': 3, 'pathogenic_max': 3}
+    >>> check_ref_copies_thresholds(contraction, 4.8)
+    False
+    >>> err = io.StringIO()
+    >>> with contextlib.redirect_stderr(err):
+    ...     check_ref_copies_thresholds(contraction, 3.0)
+    True
+    >>> print(err.getvalue(), end='')
+    WARNING: Z reference allele (3 whole copies) is at or below pathogenic_max 3 (contraction locus). The coordinates may not cover the whole repeat. Please review.
+    """
+    if ref_copies is None:
+        return False
+    ref_motifs = record.get('reference_motif_reference_orientation') or []
+    path_motifs = record.get('pathogenic_motif_reference_orientation') or []
+    if not ref_motifs or not ref_motifs[0]:
+        return False
+    if not any(ref_motifs[0] in circular_permuted(m) for m in path_motifs if m):
+        return False
+
+    whole_copies = int(ref_copies)
+    benign_min = record.get('benign_min')
+    benign_max = record.get('benign_max')
+    pathogenic_min = record.get('pathogenic_min')
+    pathogenic_max = record.get('pathogenic_max')
+    if pathogenic_max is not None and benign_min is not None and pathogenic_max < benign_min:
+        # contraction locus: disease is caused by fewer copies
+        if whole_copies <= pathogenic_max:
+            locus_warning(record['id'], f"reference allele ({whole_copies} whole copies) is at or below "
+                                        f"pathogenic_max {pathogenic_max} (contraction locus). The coordinates may not cover the whole repeat. Please review.")
+            return True
+        return False
+    if pathogenic_min is not None and whole_copies >= pathogenic_min:
+        problem = f"is at or above pathogenic_min {pathogenic_min}"
+    elif benign_max is not None and whole_copies > benign_max:
+        problem = f"is above benign_max {benign_max}"
+    else:
+        return False
+    locus_warning(record['id'], f"reference allele ({whole_copies} whole copies) {problem}. "
+                                f"The coordinates may include sequence beyond the counted repeat. Please review.")
+    return True
+
 def fix_type(record, schema):
     """
     Args:
@@ -463,6 +703,7 @@ def parse_curations(curations_json):
         return curation_dict
 
 def main(json_fname, json_schema = None, curations_json = None, out_json = None, pause = 5, lit = None, liftover = False, ref_dir = "ref-data/"):
+    LOCUS_WARNINGS.clear() # doctests run in the same process before main
     if out_json == json_fname:
         sys.stderr.write(f'WARNING: overwriting {json_fname} in {pause} seconds\n')
         sys.stderr.write('Press Ctrl+C to cancel\n')
@@ -482,6 +723,7 @@ def main(json_fname, json_schema = None, curations_json = None, out_json = None,
     # Read JSON file
     with open(json_fname, 'r') as json_file:
         data = json.load(json_file)
+        submitted_data = copy.deepcopy(data) # as submitted, before any changes made here
 
         if lit:
             with open(lit, 'r') as lit_file:
@@ -513,6 +755,10 @@ def main(json_fname, json_schema = None, curations_json = None, out_json = None,
             # Check if the field contains a string that should be a list
             record = check_list_fields(record)
             record = check_motif_orientation(record, canonical_motifs)
+            # Calculate ref_copies from the coordinates, replacing the stored value
+            ref_copies = check_ref_copies(record)
+            # Report reference alleles outside the benign range, which suggests the coordinates need review
+            check_ref_copies_thresholds(record, ref_copies)
 
             # Update disease association tags based on curations
             if curations_json:
@@ -544,6 +790,23 @@ def main(json_fname, json_schema = None, curations_json = None, out_json = None,
             options.brace_style="expand"
             out_json_file.write(jsbeautifier.beautify(json.dumps(data, ensure_ascii=False), options))
             out_json_file.write('\n')
+
+        # On GitHub Actions, show locus warnings as annotations on the pull request.
+        # Only for the schema check, as the Snakefile also runs this script to add citations.
+        # On pull requests, only loci the PR changes are annotated, so known warnings
+        # don't appear on every unrelated PR. They are still written to stderr.
+        if os.environ.get('GITHUB_ACTIONS') == 'true' and json_schema is not None:
+            warnings = LOCUS_WARNINGS
+            base_ref = os.environ.get('GITHUB_BASE_REF')
+            if base_ref:
+                base_records = load_base_records(json_fname, base_ref)
+                if base_records is not None:
+                    changed = changed_loci(base_records, submitted_data)
+                    warnings = [w for w in LOCUS_WARNINGS if w[0] in changed]
+            with open(out_json) as f:
+                json_lines = f.read().splitlines()
+            for annotation in github_annotations(json_lines, out_json, warnings):
+                print(annotation)
 
 if __name__ == '__main__':
     doctest.testmod()
