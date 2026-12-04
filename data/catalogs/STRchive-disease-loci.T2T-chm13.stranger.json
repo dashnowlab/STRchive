@@ -137,11 +137,11 @@
 },
 {
   "LocusId": "DM2_CNBP",
-  "ReferenceRegion": ["chr3:131917482-131917557", "chr3:131917557-131917597", "chr3:131917597-131917635"],
+  "ReferenceRegion": ["chr3:131917482-131917554", "chr3:131917554-131917594", "chr3:131917594-131917632"],
   "LocusStructure": "(CAGG)*(CAGA)*(CA)*",
   "VariantType": ["Repeat", "Repeat", "Repeat"],
   "VariantId": ["DM2_CNBP", "DM2_CNBP_CAGA", "DM2_CNBP_CA"],
-  "PathologicRegion": "chr3:131917482-131917557",
+  "PathologicRegion": "chr3:131917482-131917554",
   "HGNCId": null,
   "InheritanceMode": ["AD"],
   "DisplayRU": "CAGG",
@@ -372,7 +372,7 @@
 },
 {
   "LocusId": "FRA7A_ZNF713",
-  "ReferenceRegion": "chr7:56047900-56047939",
+  "ReferenceRegion": "chr7:56047894-56047939",
   "LocusStructure": "(CGG)*",
   "VariantType": "Repeat",
   "HGNCId": null,
@@ -1007,7 +1007,7 @@
 },
 {
   "LocusId": "SBMA_AR",
-  "ReferenceRegion": "chrX:65975147-65975250",
+  "ReferenceRegion": "chrX:65975148-65975214",
   "LocusStructure": "(CAG)*",
   "VariantType": "Repeat",
   "HGNCId": null,

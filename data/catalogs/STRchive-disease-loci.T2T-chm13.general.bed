@@ -10,7 +10,7 @@ chr2	100563685	100563738	FRA2A_AFF3	AFF3	CCG	CCG	300	AD	Intellectual disability 
 chr2	176581179	176581224	SPD1_HOXD13	HOXD13	GCN	GCN	22	AD	Synpolydactyly 1
 chr2	191369982	191370024	GDPAG_GLS	GLS	CAG	CAG	680	AR	Glutaminase deficiency
 chr3	63956302	63956333	SCA7_ATXN7	ATXN7	CAG	CAG	37	AD	Spinocerebellar ataxia type 7
-chr3	131917482	131917557	DM2_CNBP	CNBP	CAGG	CAGG	75	AD	Myotonic dystrophy type 2
+chr3	131917482	131917554	DM2_CNBP	CNBP	CAGG	CAGG	75	AD	Myotonic dystrophy type 2
 chr3	141687011	141687054	BPES_FOXL2	FOXL2	GCN	NGC	15	AD,AR	Blepharophimosis, epicanthus inversus, and ptosis
 chr3	186521667	186521706	FAME4_YEATS2	YEATS2	TTTTA	TTTCA	1000	AD	Familial adult myoclonic epilepsy 4
 chr4	3073603	3073687	HD_HTT	HTT	CAG	CAG	36	AD	Huntington disease
@@ -27,7 +27,7 @@ chr6	171935458	171935569	SCA17_TBP	TBP	CAG	CAG	49	AD	Spinocerebellar ataxia type
 chr7	27335684	27335720	HFG_HOXA13-III	HOXA13	GCN	NGC	22	AD	Hand-foot-genital syndrome 3
 chr7	27335813	27335849	HFG_HOXA13-II	HOXA13	GCN	NGC	18	AD	Hand-foot-genital syndrome 2
 chr7	27335912	27335954	HFG_HOXA13-I	HOXA13	GCN	NGC	22	AD	Hand-foot-genital syndrome 1
-chr7	56047900	56047939	FRA7A_ZNF713	ZNF713	CGG	CGG	450	AD	Autism spectrum disorder associated with fragile site FRA7A
+chr7	56047894	56047939	FRA7A_ZNF713	ZNF713	CGG	CGG	450	AD	Autism spectrum disorder associated with fragile site FRA7A
 chr8	105716409	105716441	OPDM1_LRP12	LRP12	CCG	CCG	50	AD	Oculopharyngodistal myopathy type 1
 chr8	119495247	119495353	FAME1_SAMD12	SAMD12	TAAAA	TGAAA	105	AD	Familial adult myoclonic epilepsy type 1
 chr9	27584063	27584155	FTDALS1_C9orf72	C9orf72	GGCCCC	CCCCGG	31	AD	Frontotemporal dementia (FTD) and/or amyotrophic lateral sclerosis (ALS)
@@ -75,7 +75,7 @@ chrX	19573823	19573871	FRAXG_BCLAF3	BCLAF3	CCG	CCG	482	XR	Neurodevelopmental dis
 chrX	24597766	24597802	PRTS_ARX	ARX	GCN	NGC	20	XR	Partington syndrome
 chrX	24597886	24597934	EIEE1_ARX	ARX	GCN	NGC	17	XR	Early-infantile epileptic encephalopathy
 chrX	30882677	30882743	DMD_DMD	DMD	TTC	CTT	59	XR	Duchenne muscular dystrophy
-chrX	65975147	65975250	SBMA_AR	AR	CAG	CAG	38	XR	Spinal and bulbar muscular atrophy, Kennedy Disease
+chrX	65975148	65975214	SBMA_AR	AR	CAG	CAG	38	XR	Spinal and bulbar muscular atrophy, Kennedy Disease
 chrX	69887153	69887230	XDP_TAF1	TAF1	AGAGGG	AGAGGG	35	XR	X-linked dystonia-parkinsonism (XDP) a.k.a. Dystonia 3, torsion, X-linked (DYT3)
 chrX	135876774	135876804	VACTERLX_ZIC3	ZIC3	GCN	GCN	12	XR	X-linked VACTERL syndrome
 chrX	138816203	138816248	XLID_SOX3	SOX3	GCN	NGC	22	XR	X-linked intellectual developmental disorder with isolated growth hormone deficiency; X-linked panhypopituitarism (PHPX)
