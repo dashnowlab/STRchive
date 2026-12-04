@@ -126,6 +126,11 @@ def add_flank_coordinates(row, genome = 'hg38'):
 
     >>> add_flank_coordinates({'chrom': 'chr1', 'start_hg38': 100, 'stop_hg38': 200, 'locus_structure': [{'motif': 'CAG', 'count': None, 'type': 'pathogenic_repeat'}, {'motif': 'CAACAG', 'count': 1, 'type': 'interruption'}, {'motif': 'CCG', 'count': 12, 'type': 'flank_repeat'}]}, genome='hg38')
     [{'motif': 'CAG', 'count': None, 'type': 'pathogenic_repeat', 'length': 94, 'location': 'internal', 'start_hg38': 100, 'stop_hg38': 194}, {'motif': 'CAACAG', 'count': 1, 'type': 'interruption', 'length': 6, 'location': 'internal', 'start_hg38': 194, 'stop_hg38': 200}, {'motif': 'CCG', 'count': 12, 'type': 'flank_repeat', 'length': 36, 'location': 'right', 'start_hg38': 200, 'stop_hg38': 236}]
+
+    Internal repeats are dropped, so the pathogenic repeat spans the whole locus (e.g. SCA37_DAB1)
+
+    >>> add_flank_coordinates({'id': 'SCA37_DAB1', 'chrom': 'chr1', 'start_hg38': 57367043, 'stop_hg38': 57367121, 'locus_structure': [{'motif': 'AAAAT', 'count': 7, 'type': 'internal_repeat'}, {'motif': 'GAAAT', 'count': None, 'type': 'pathogenic_repeat'}]}, genome='hg38')
+    [{'motif': 'GAAAT', 'count': None, 'type': 'pathogenic_repeat', 'length': 78, 'location': 'internal', 'start_hg38': 57367043, 'stop_hg38': 57367121}]
     
     """
 
@@ -133,11 +138,14 @@ def add_flank_coordinates(row, genome = 'hg38'):
         # No locus structure, return empty list
         return []
 
-    new_locus_structure = deepcopy(row['locus_structure'])
+    # Internal repeats are dropped, so the pathogenic repeat spans the full STRchive coordinates.
+    # They describe the reference motif within the locus (e.g. AAAAT in SCA37_DAB1), and the pathogenic
+    # motif is often an insertion within that repeat, so its position can't be inferred from them.
+    new_locus_structure = [deepcopy(x) for x in row['locus_structure'] if x['type'] != 'internal_repeat']
 
     # Locus structure includes:
     # - pathogenic_repeat: unknown size, inside the STRchive coordinates - the ref size can be inferred from the coordinates of everything else
-    # - internal_repeat: defined count, inside the STRchive coordinates
+    # - internal_repeat: defined count, inside the STRchive coordinates. Not used for coordinates (see above)
     # - interruption: defined count, inside the STRchive coordinates
     # - flank_repeat: defined count, OUTSIDE the STRchive coordinates - can be left or right flanks (determined from the order)
     # The logic:
