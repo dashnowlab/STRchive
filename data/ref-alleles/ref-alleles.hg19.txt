@@ -301,31 +301,31 @@ ucsc           	ttttatgttc TTTTATTTTATTTTATTTTATTTTATTTTATTTTATTTT ttgagacaga
 
 HD_HTT
 STRchive             	chr4	3076603	3076660	CAG
-TRGT                 	chr4	3076603	3076696	CAG,CCG
-atarva               	chr4	3076603	3076654	CAG
-atarva (HD_HTT_flank)	chr4	3076660	3076696	CCG
-expansionhunter      	chr4	3076603	3076654	CAG
-expansionhunter      	chr4	3076660	3076696	CCG
+TRGT                 	chr4	3076603	3076693	CAG,CCG
+atarva               	chr4	3076603	3076660	CAG
+atarva (HD_HTT_flank)	chr4	3076666	3076693	CCG
+expansionhunter      	chr4	3076603	3076660	CAG
+expansionhunter      	chr4	3076666	3076693	CCG
 longTR               	chr4	3076603	3076660	CAG
-straglr              	chr4	3076603	3076654	CAG
-straglr (HD_HTT_CCG) 	chr4	3076660	3076696	CCG
-stranger             	chr4	3076603	3076654	CAG
-stranger (HD_HTT_CCG)	chr4	3076660	3076696	CCG
+straglr              	chr4	3076603	3076660	CAG
+straglr (HD_HTT_CCG) 	chr4	3076666	3076693	CCG
+stranger             	chr4	3076603	3076660	CAG
+stranger (HD_HTT_CCG)	chr4	3076666	3076693	CCG
 strkit               	chr4	3076603	3076660	CAG
 ucsc                 	chr4	3076603	3076660	CAG
-STRchive             	caagtccttc CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG.................................... cctcagcttc
-TRGT                 	caagtccttc CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAGCCGCCACCGCCGCCGCCGCCGCCGCCGCCT cctcagcttc
-atarva               	caagtccttc CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG.......................................... cctcagcttc
-atarva (HD_HTT_flank)	caagtccttc .........................................................CAACAGCCGCCACCGCCGCCGCCGCCGCCGCCGCCT cctcagcttc
-expansionhunter      	caagtccttc CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG.......................................... cctcagcttc
-expansionhunter      	caagtccttc .........................................................CAACAGCCGCCACCGCCGCCGCCGCCGCCGCCGCCT cctcagcttc
-longTR               	caagtccttc CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG.................................... cctcagcttc
-straglr              	caagtccttc CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG.......................................... cctcagcttc
-straglr (HD_HTT_CCG) 	caagtccttc .........................................................CAACAGCCGCCACCGCCGCCGCCGCCGCCGCCGCCT cctcagcttc
-stranger             	caagtccttc CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG.......................................... cctcagcttc
-stranger (HD_HTT_CCG)	caagtccttc .........................................................CAACAGCCGCCACCGCCGCCGCCGCCGCCGCCGCCT cctcagcttc
-strkit               	caagtccttc CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG.................................... cctcagcttc
-ucsc                 	caagtccttc CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG.................................... cctcagcttc
+STRchive             	caagtccttc CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG................................. cctcctcagc
+TRGT                 	caagtccttc CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAGCCGCCACCGCCGCCGCCGCCGCCGCCG cctcctcagc
+atarva               	caagtccttc CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG................................. cctcctcagc
+atarva (HD_HTT_flank)	caagtccttc ...............................................................CCGCCACCGCCGCCGCCGCCGCCGCCG cctcctcagc
+expansionhunter      	caagtccttc CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG................................. cctcctcagc
+expansionhunter      	caagtccttc ...............................................................CCGCCACCGCCGCCGCCGCCGCCGCCG cctcctcagc
+longTR               	caagtccttc CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG................................. cctcctcagc
+straglr              	caagtccttc CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG................................. cctcctcagc
+straglr (HD_HTT_CCG) 	caagtccttc ...............................................................CCGCCACCGCCGCCGCCGCCGCCGCCG cctcctcagc
+stranger             	caagtccttc CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG................................. cctcctcagc
+stranger (HD_HTT_CCG)	caagtccttc ...............................................................CCGCCACCGCCGCCGCCGCCGCCGCCG cctcctcagc
+strkit               	caagtccttc CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG................................. cctcctcagc
+ucsc                 	caagtccttc CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG................................. cctcctcagc
 
 CANVAS_RFC1
 STRchive       	chr4	39350044	39350103	AAAAG,AAGGG,ACAGG,AAAGG,CAGGG

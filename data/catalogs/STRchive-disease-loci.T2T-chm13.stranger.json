@@ -180,11 +180,11 @@
 },
 {
   "LocusId": "HD_HTT",
-  "ReferenceRegion": ["chr4:3073603-3073681", "chr4:3073687-3073723"],
+  "ReferenceRegion": ["chr4:3073603-3073687", "chr4:3073693-3073720"],
   "LocusStructure": "(CAG)*CAACAG(CCG)*",
   "VariantType": ["Repeat", "Repeat"],
   "VariantId": ["HD_HTT", "HD_HTT_CCG"],
-  "PathologicRegion": "chr4:3073603-3073681",
+  "PathologicRegion": "chr4:3073603-3073687",
   "HGNCId": null,
   "InheritanceMode": ["AD"],
   "DisplayRU": "CAG",
