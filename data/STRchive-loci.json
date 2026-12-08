@@ -2916,11 +2916,11 @@
   {
     "motif": "CAACAG",
     "count": 1,
-    "type": "interruption"
+    "type": "flank_sequence"
   },
   {
     "motif": "CCG",
-    "count": 12,
+    "count": 9,
     "type": "flank_repeat"
   }],
   "benign_min": 6,

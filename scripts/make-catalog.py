@@ -124,8 +124,18 @@ def add_flank_coordinates(row, genome = 'hg38'):
     >>> add_flank_coordinates({'chrom': 'chr1', 'start_hg38': 100, 'stop_hg38': 200, 'locus_structure': []}, genome='hg38')
     []
 
-    >>> add_flank_coordinates({'chrom': 'chr1', 'start_hg38': 100, 'stop_hg38': 200, 'locus_structure': [{'motif': 'CAG', 'count': None, 'type': 'pathogenic_repeat'}, {'motif': 'CAACAG', 'count': 1, 'type': 'interruption'}, {'motif': 'CCG', 'count': 12, 'type': 'flank_repeat'}]}, genome='hg38')
-    [{'motif': 'CAG', 'count': None, 'type': 'pathogenic_repeat', 'length': 94, 'location': 'internal', 'start_hg38': 100, 'stop_hg38': 194}, {'motif': 'CAACAG', 'count': 1, 'type': 'interruption', 'length': 6, 'location': 'internal', 'start_hg38': 194, 'stop_hg38': 200}, {'motif': 'CCG', 'count': 12, 'type': 'flank_repeat', 'length': 36, 'location': 'right', 'start_hg38': 200, 'stop_hg38': 236}]
+    >>> add_flank_coordinates({'chrom': 'chr1', 'start_hg38': 100, 'stop_hg38': 200, 'locus_structure': [{'motif': 'CAG', 'count': None, 'type': 'pathogenic_repeat'}, {'motif': 'CAACAG', 'count': 1, 'type': 'flank_sequence'}, {'motif': 'CCG', 'count': 12, 'type': 'flank_repeat'}]}, genome='hg38')
+    [{'motif': 'CAG', 'count': None, 'type': 'pathogenic_repeat', 'length': 100, 'location': 'internal', 'start_hg38': 100, 'stop_hg38': 200}, {'motif': 'CAACAG', 'count': 1, 'type': 'flank_sequence', 'length': 6, 'location': 'right', 'start_hg38': 200, 'stop_hg38': 206}, {'motif': 'CCG', 'count': 12, 'type': 'flank_repeat', 'length': 36, 'location': 'right', 'start_hg38': 206, 'stop_hg38': 242}]
+
+    Interruptions are within the locus and descriptive only, so they don't change the coordinates
+
+    >>> add_flank_coordinates({'id': 'X', 'chrom': 'chr1', 'start_hg38': 100, 'stop_hg38': 200, 'locus_structure': [{'motif': 'CGG', 'count': None, 'type': 'pathogenic_repeat'}, {'motif': 'AGG', 'count': 1, 'type': 'interruption'}]}, genome='hg38')
+    [{'motif': 'CGG', 'count': None, 'type': 'pathogenic_repeat', 'length': 100, 'location': 'internal', 'start_hg38': 100, 'stop_hg38': 200}]
+
+    Internal repeats are dropped, so the pathogenic repeat spans the whole locus (e.g. SCA37_DAB1)
+
+    >>> add_flank_coordinates({'id': 'SCA37_DAB1', 'chrom': 'chr1', 'start_hg38': 57367043, 'stop_hg38': 57367121, 'locus_structure': [{'motif': 'AAAAT', 'count': 7, 'type': 'internal_repeat'}, {'motif': 'GAAAT', 'count': None, 'type': 'pathogenic_repeat'}]}, genome='hg38')
+    [{'motif': 'GAAAT', 'count': None, 'type': 'pathogenic_repeat', 'length': 78, 'location': 'internal', 'start_hg38': 57367043, 'stop_hg38': 57367121}]
     
     """
 
@@ -133,19 +143,24 @@ def add_flank_coordinates(row, genome = 'hg38'):
         # No locus structure, return empty list
         return []
 
-    new_locus_structure = deepcopy(row['locus_structure'])
+    # Internal repeats and interruptions are dropped, so the pathogenic repeat spans the full STRchive coordinates.
+    # They describe sequence within the locus (e.g. AAAAT in SCA37_DAB1), and the pathogenic motif is often
+    # an insertion within that repeat, so its position can't be inferred from them.
+    new_locus_structure = [deepcopy(x) for x in row['locus_structure'] if x['type'] not in ('internal_repeat', 'interruption')]
 
     # Locus structure includes:
     # - pathogenic_repeat: unknown size, inside the STRchive coordinates - the ref size can be inferred from the coordinates of everything else
-    # - internal_repeat: defined count, inside the STRchive coordinates
-    # - interruption: defined count, inside the STRchive coordinates
+    # - internal_repeat: defined count, inside the STRchive coordinates. Not used for coordinates (see above)
+    # - interruption: defined count, inside the STRchive coordinates. Not used for coordinates (see above)
     # - flank_repeat: defined count, OUTSIDE the STRchive coordinates - can be left or right flanks (determined from the order)
+    # - flank_sequence: non-repetitive sequence, OUTSIDE the STRchive coordinates, placed by order like flank_repeat
+    #   (e.g. HD_HTT: (CAG)n then CAACAG then (CCG)n, where only the CAG tract is within the coordinates)
     # The logic:
     # - Calculate the total length of the STR region by adding the left and right flank lengths if applicable
     # - For each motif in the locus structure:
     #   - If it's a pathogenic_repeat, we can't determine its length yet
-    #   - If it's an internal_repeat or interruption, we can use its count to determine its length
-    #   - If it's a flank_repeat, we need to determine if it's on the left or right flank
+    #   - If it's a flank_repeat or flank_sequence, we use its count to determine its length,
+    #     and its order (before or after the pathogenic repeat) to determine if it's on the left or right flank
 
     internal_length = row['stop_' + genome] - row['start_' + genome]
     pathogenic_repeat_found = False
@@ -154,10 +169,7 @@ def add_flank_coordinates(row, genome = 'hg38'):
             pathogenic_repeat_found = True
             struct_dict['length'] = struct_dict['count']
             struct_dict['location'] = 'internal'
-        elif struct_dict['type'] == 'internal_repeat' or struct_dict['type'] == 'interruption':
-            struct_dict['length'] = len(struct_dict['motif']) * struct_dict['count']
-            struct_dict['location'] = 'internal'
-        elif struct_dict['type'] == 'flank_repeat':
+        elif struct_dict['type'] in ('flank_repeat', 'flank_sequence'):
             struct_dict['length'] = len(struct_dict['motif']) * struct_dict['count']
             if pathogenic_repeat_found:
                 # Add to right flank
@@ -208,11 +220,11 @@ def trgt_catalog(row, genome = 'hg38', struc_type = 'default'):
     >>> trgt_catalog({'chrom': 'chr1', 'start_hg38': 100, 'stop_hg38': 200, 'period': 3, 'pathogenic_motif_reference_orientation': ['CAG', 'CCG'], 'gene': 'mygene', 'id': 'myid', 'locus_structure': [], 'reference_motif_reference_orientation': ['CAG'], 'benign_motif_reference_orientation': [], 'unknown_motif_reference_orientation': []})
     'chr1\t100\t200\tID=myid;MOTIFS=CAG,CCG;STRUC=<TR>'
 
-    >>> trgt_catalog({'chrom': 'chr1', 'start_hg38': 100, 'stop_hg38': 200, 'period': 3, 'pathogenic_motif_reference_orientation': ['CAG', 'CCG'], 'gene': 'mygene', 'id': 'myid', 'locus_structure': [{'motif': 'CAG', 'count': None, 'type': 'pathogenic_repeat'}, {'motif': 'CAACAG', 'count': 1, 'type': 'interruption'}, {'motif': 'CCG', 'count': 12, 'type': 'internal_repeat'}], 'reference_motif_reference_orientation': ['CAG'], 'benign_motif_reference_orientation': [], 'unknown_motif_reference_orientation': []})
-    'chr1\t100\t200\tID=myid;MOTIFS=CAG,CCG;STRUC=<TR>'
+    >>> trgt_catalog({'chrom': 'chr1', 'start_hg38': 100, 'stop_hg38': 200, 'period': 3, 'pathogenic_motif_reference_orientation': ['CAG', 'CCG'], 'gene': 'mygene', 'id': 'myid', 'locus_structure': [{'motif': 'CAG', 'count': None, 'type': 'pathogenic_repeat'}, {'motif': 'CAACAG', 'count': 1, 'type': 'flank_sequence'}, {'motif': 'CCG', 'count': 12, 'type': 'internal_repeat'}], 'reference_motif_reference_orientation': ['CAG'], 'benign_motif_reference_orientation': [], 'unknown_motif_reference_orientation': []})
+    'chr1\t100\t206\tID=myid;MOTIFS=CAG,CCG;STRUC=<TR>'
     
-    >>> trgt_catalog({'chrom': 'chr1', 'start_hg38': 100, 'stop_hg38': 200, 'period': 3, 'pathogenic_motif_reference_orientation': ['CAG', 'CCG'], 'gene': 'mygene', 'id': 'myid', 'locus_structure': [{'motif': 'CAG', 'count': None, 'type': 'pathogenic_repeat'}, {'motif': 'CAACAG', 'count': 1, 'type': 'interruption'}, {'motif': 'CCG', 'count': 12, 'type': 'flank_repeat'}], 'reference_motif_reference_orientation': ['CAG'], 'benign_motif_reference_orientation': [], 'unknown_motif_reference_orientation': []})
-    'chr1\t100\t236\tID=myid;MOTIFS=CAG,CCG;STRUC=<TR>'
+    >>> trgt_catalog({'chrom': 'chr1', 'start_hg38': 100, 'stop_hg38': 200, 'period': 3, 'pathogenic_motif_reference_orientation': ['CAG', 'CCG'], 'gene': 'mygene', 'id': 'myid', 'locus_structure': [{'motif': 'CAG', 'count': None, 'type': 'pathogenic_repeat'}, {'motif': 'CAACAG', 'count': 1, 'type': 'flank_sequence'}, {'motif': 'CCG', 'count': 12, 'type': 'flank_repeat'}], 'reference_motif_reference_orientation': ['CAG'], 'benign_motif_reference_orientation': [], 'unknown_motif_reference_orientation': []})
+    'chr1\t100\t242\tID=myid;MOTIFS=CAG,CCG;STRUC=<TR>'
 
     >>> trgt_catalog({'chrom': 'chr1', 'start_hg38': 100, 'stop_hg38': 200, 'period': 3, 'pathogenic_motif_reference_orientation': ['CAGG'], 'gene': 'CNBP', 'id': 'DM2_CNBP', 'locus_structure': [{'motif': 'CAGG', 'count': None, 'type': 'pathogenic_repeat'}, {'motif': 'CAGA', 'count': 10, 'type': 'flank_repeat'}, {'motif': 'CA', 'count': 5, 'type': 'flank_repeat'}], 'reference_motif_reference_orientation': [], 'benign_motif_reference_orientation': [], 'unknown_motif_reference_orientation': []}, struc_type='motif')
     'chr1\t100\t250\tID=DM2_CNBP;MOTIFS=CAGG,CAGA,CA;STRUC=(CAGG)n(CAGA)10(CA)5'
@@ -234,8 +246,9 @@ def trgt_catalog(row, genome = 'hg38', struc_type = 'default'):
             start = min(start, struct_dict['start_' + genome])
             stop = max(stop, struct_dict['stop_' + genome])
 
-            if struct_dict['type'] == 'interruption':
-                # interruptions are not included in the structure
+            if struct_dict['type'] == 'flank_sequence':
+                # non-repetitive flanking sequence is a literal in the structure, not a motif
+                struc += struct_dict['motif'] * struct_dict['count']
                 continue
             motifs.append(struct_dict['motif'])
             if struct_dict['count'] is None:
@@ -311,7 +324,8 @@ def repeat_bed_records(row, genome='hg38'):
             stop = struct_dict['stop_' + genome]
             if struct_dict['type'] == 'pathogenic_repeat':
                 records.append([row['chrom'], start, stop, motif, motif_len, row['id']])
-            elif struct_dict['type'] == 'interruption' or struct_dict['type'] == 'internal_repeat':
+            elif struct_dict['type'] == 'flank_sequence':
+                # non-repetitive flanking sequence is not genotyped
                 continue
             else:
                 records.append([row['chrom'], start, stop, motif, motif_len, f"{row['id']}_flank"])
@@ -374,8 +388,8 @@ def expansionhunter_catalog(row, genome):
     >>> expansionhunter_catalog({'chrom': 'chr1', 'start_hg38': 100, 'stop_hg38': 200, 'pathogenic_motif_reference_orientation': ['CAG'], 'locus_structure': [], 'id': 'myid'}, 'hg38')
     {'LocusId': 'myid', 'LocusStructure': '(CAG)*', 'ReferenceRegion': 'chr1:100-200', 'VariantType': 'Repeat'}
 
-    >>> expansionhunter_catalog({'chrom': 'chr1', 'start_hg38': 100, 'stop_hg38': 200, 'pathogenic_motif_reference_orientation': ['CAG'], 'locus_structure': [{'motif': 'CAG', 'count': None, 'type': 'pathogenic_repeat'}, {'motif': 'CAACAG', 'count': 1, 'type': 'interruption'}, {'motif': 'CCG', 'count': 3, 'type': 'flank_repeat'}], 'id': 'myid'}, 'hg38')
-    {'LocusId': 'myid', 'LocusStructure': '(CAG)*CAACAG(CCG)*', 'ReferenceRegion': ['chr1:100-194', 'chr1:200-209'], 'VariantType': ['Repeat', 'Repeat']}
+    >>> expansionhunter_catalog({'chrom': 'chr1', 'start_hg38': 100, 'stop_hg38': 200, 'pathogenic_motif_reference_orientation': ['CAG'], 'locus_structure': [{'motif': 'CAG', 'count': None, 'type': 'pathogenic_repeat'}, {'motif': 'CAACAG', 'count': 1, 'type': 'flank_sequence'}, {'motif': 'CCG', 'count': 3, 'type': 'flank_repeat'}], 'id': 'myid'}, 'hg38')
+    {'LocusId': 'myid', 'LocusStructure': '(CAG)*CAACAG(CCG)*', 'ReferenceRegion': ['chr1:100-200', 'chr1:206-215'], 'VariantType': ['Repeat', 'Repeat']}
     """
     locus_structure = add_flank_coordinates(row, genome)
     locus_dict = {'LocusId': row['id']}
@@ -391,7 +405,7 @@ def expansionhunter_catalog(row, genome):
     variant_types = []
     for struct_dict in locus_structure:
         motif = struct_dict['motif']
-        if struct_dict['type'] == 'interruption':
+        if struct_dict['type'] == 'flank_sequence':
             structure_parts.append(motif * struct_dict['count'])
             continue
 
@@ -449,7 +463,7 @@ def stranger_catalog(row, genome = 'hg38'):
     # >>> stranger_catalog({'chrom': 'chr1', 'start_hg38': 100, 'stop_hg38': 200, 'pathogenic_motif_reference_orientation': ['CAG'], 'gene': 'mygene', 'id': 'myid', 'locus_structure': [], 'benign_max': 5, 'pathogenic_min': 10, 'inheritance': 'AD', 'disease_id': 'disease_id', 'disease': 'Disease Name', 'year': 2023}, genome='hg38')
     # {'LocusId': 'myid', 'ReferenceRegion': 'chr1:100-200', 'LocusStructure': '(CAG)*', 'VariantType': 'Repeat', 'HGNCId': None, 'InheritanceMode': 'AD', 'DisplayRU': 'CAG', 'Disease': 'disease_id', 'NormalMax': 5, 'PathologicMin': 10, 'Gene': 'mygene'}
 
-    # >>> stranger_catalog({'chrom': 'chr1', 'start_hg38': 100, 'stop_hg38': 200, 'pathogenic_motif_reference_orientation': ['CAG'], 'gene': 'mygene', 'id': 'myid', 'locus_structure': [{'motif': 'CAG', 'count': None, 'type': 'pathogenic_repeat'}, {'motif': 'CAACAG', 'count': 1, 'type': 'interruption'}, {'motif': 'CCG', 'count': 3, 'type': 'flank_repeat'}], 'benign_max': 5, 'pathogenic_min': 10, 'inheritance': 'AD', 'disease_id': 'disease_id', 'disease': 'Disease Name', 'year': 2023}, genome='hg38')
+    # >>> stranger_catalog({'chrom': 'chr1', 'start_hg38': 100, 'stop_hg38': 200, 'pathogenic_motif_reference_orientation': ['CAG'], 'gene': 'mygene', 'id': 'myid', 'locus_structure': [{'motif': 'CAG', 'count': None, 'type': 'pathogenic_repeat'}, {'motif': 'CAACAG', 'count': 1, 'type': 'flank_sequence'}, {'motif': 'CCG', 'count': 3, 'type': 'flank_repeat'}], 'benign_max': 5, 'pathogenic_min': 10, 'inheritance': 'AD', 'disease_id': 'disease_id', 'disease': 'Disease Name', 'year': 2023}, genome='hg38')
     # {'LocusId': 'myid', 'ReferenceRegion': ['chr1:100-200', 'chr1:206-215'], 'LocusStructure': '(CAG)*CAACAG(CCG)*', 'VariantType': ['Repeat', 'Repeat'], 'VariantId': ['myid', 'myid_CCG'], 'PathologicRegion': 'chr1:100-200', 'HGNCId': None, 'InheritanceMode': 'AD', 'DisplayRU': 'CAG', 'Disease': 'disease_id', 'NormalMax': 5, 'PathologicMin': 10, 'Gene': 'mygene'}
     """
 
@@ -466,8 +480,8 @@ def stranger_catalog(row, genome = 'hg38'):
         locus_dict['VariantId'] = [] # used to store the ID of the variant, e.g. myid_CCG for the CCG motif in the locus structure
         for struct_dict in locus_structure:
             
-            if struct_dict['type'] == 'interruption':
-                locus_dict['LocusStructure'] += f"{struct_dict['motif']*struct_dict['count']}" # interruptions are included in the structure but not in the variant list
+            if struct_dict['type'] == 'flank_sequence':
+                locus_dict['LocusStructure'] += f"{struct_dict['motif']*struct_dict['count']}" # flanking sequence is included in the structure but not in the variant list
             else:
                 locus_dict['ReferenceRegion'].append(f"{row['chrom']}:{struct_dict['start_' + genome]}-{struct_dict['stop_' + genome]}") # 0-based coordinates
                 locus_dict['LocusStructure'] += f"({struct_dict['motif']})*"
