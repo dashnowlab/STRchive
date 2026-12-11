@@ -301,9 +301,9 @@
 },
 {
   "LocusId": "CPEO_POLG",
-  "LocusStructure": "(GCT)*(GTT)*(GCT)*",
-  "ReferenceRegion": ["chr15:89333579-89333585", "chr15:89333585-89333588", "chr15:89333588-89333629"],
-  "VariantType": ["Repeat", "Repeat", "Repeat"]
+  "LocusStructure": "(CTG)*TTG(CTG)*",
+  "ReferenceRegion": ["chr15:89333589-89333595", "chr15:89333598-89333628"],
+  "VariantType": ["Repeat", "Repeat"]
 },
 {
   "LocusId": "DBQD2_XYLT1",

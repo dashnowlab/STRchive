@@ -1065,40 +1065,32 @@ strkit                     	attgtttttc TTTGTTTGTTTGTTTG..... ctttgagacg
 ucsc                       	attgtttttc TTTGTTTGTTTGTTTG..... ctttgagacg
 
 CPEO_POLG
-STRchive                	chr15	87088411	87088452	CTG
-TRGT                    	chr15	87088402	87088452	GCT,GTT,CTG
-atarva (CPEO_POLG_flank)	chr15	87088402	87088408	GCT
-atarva (CPEO_POLG_flank)	chr15	87088408	87088411	GTT
-atarva                  	chr15	87088411	87088452	GCT
-expansionhunter         	chr15	87088402	87088408	GCT
-expansionhunter         	chr15	87088408	87088411	GTT
-expansionhunter         	chr15	87088411	87088452	GCT
-longTR                  	chr15	87088411	87088452	CTG
-straglr (CPEO_POLG_GCT) 	chr15	87088402	87088408	GCT
-straglr (CPEO_POLG_GTT) 	chr15	87088408	87088411	GTT
-straglr                 	chr15	87088411	87088452	GCT
-stranger (CPEO_POLG_GCT)	chr15	87088402	87088408	GCT
-stranger (CPEO_POLG_GTT)	chr15	87088408	87088411	GTT
-stranger                	chr15	87088411	87088452	GCT
-strkit                  	chr15	87088411	87088452	CTG
-ucsc                    	chr15	87088411	87088452	CTG
-STRchive                	agcacttgcg .........GCTGCTGTTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTGC cgccgccgct
-TRGT                    	agcacttgcg GCTGCTGAGGCTGCTGTTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTGC cgccgccgct
-atarva (CPEO_POLG_flank)	agcacttgcg GCTGCT............................................ cgccgccgct
-atarva (CPEO_POLG_flank)	agcacttgcg ......GAG......................................... cgccgccgct
-atarva                  	agcacttgcg .........GCTGCTGTTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTGC cgccgccgct
-expansionhunter         	agcacttgcg GCTGCT............................................ cgccgccgct
-expansionhunter         	agcacttgcg ......GAG......................................... cgccgccgct
-expansionhunter         	agcacttgcg .........GCTGCTGTTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTGC cgccgccgct
-longTR                  	agcacttgcg .........GCTGCTGTTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTGC cgccgccgct
-straglr (CPEO_POLG_GCT) 	agcacttgcg GCTGCT............................................ cgccgccgct
-straglr (CPEO_POLG_GTT) 	agcacttgcg ......GAG......................................... cgccgccgct
-straglr                 	agcacttgcg .........GCTGCTGTTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTGC cgccgccgct
-stranger (CPEO_POLG_GCT)	agcacttgcg GCTGCT............................................ cgccgccgct
-stranger (CPEO_POLG_GTT)	agcacttgcg ......GAG......................................... cgccgccgct
-stranger                	agcacttgcg .........GCTGCTGTTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTGC cgccgccgct
-strkit                  	agcacttgcg .........GCTGCTGTTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTGC cgccgccgct
-ucsc                    	agcacttgcg .........GCTGCTGTTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTGC cgccgccgct
+STRchive                	chr15	87088421	87088451	CTG
+TRGT                    	chr15	87088412	87088451	CTG
+atarva (CPEO_POLG_flank)	chr15	87088412	87088418	CTG
+atarva                  	chr15	87088421	87088451	CTG
+expansionhunter         	chr15	87088412	87088418	CTG
+expansionhunter         	chr15	87088421	87088451	CTG
+longTR                  	chr15	87088421	87088451	CTG
+straglr (CPEO_POLG_CTG) 	chr15	87088412	87088418	CTG
+straglr                 	chr15	87088421	87088451	CTG
+stranger (CPEO_POLG_CTG)	chr15	87088412	87088418	CTG
+stranger                	chr15	87088421	87088451	CTG
+strkit                  	chr15	87088421	87088451	CTG
+ucsc                    	chr15	87088421	87088451	CTG
+STRchive                	gctgctgagg .........CTGCTGCTGCTGCTGCTGCTGCTGCTGCTG ccgccgccgc
+TRGT                    	gctgctgagg CTGCTGTTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTG ccgccgccgc
+atarva (CPEO_POLG_flank)	gctgctgagg CTGCTG................................. ccgccgccgc
+atarva                  	gctgctgagg .........CTGCTGCTGCTGCTGCTGCTGCTGCTGCTG ccgccgccgc
+expansionhunter         	gctgctgagg CTGCTG................................. ccgccgccgc
+expansionhunter         	gctgctgagg .........CTGCTGCTGCTGCTGCTGCTGCTGCTGCTG ccgccgccgc
+longTR                  	gctgctgagg .........CTGCTGCTGCTGCTGCTGCTGCTGCTGCTG ccgccgccgc
+straglr (CPEO_POLG_CTG) 	gctgctgagg CTGCTG................................. ccgccgccgc
+straglr                 	gctgctgagg .........CTGCTGCTGCTGCTGCTGCTGCTGCTGCTG ccgccgccgc
+stranger (CPEO_POLG_CTG)	gctgctgagg CTGCTG................................. ccgccgccgc
+stranger                	gctgctgagg .........CTGCTGCTGCTGCTGCTGCTGCTGCTGCTG ccgccgccgc
+strkit                  	gctgctgagg .........CTGCTGCTGCTGCTGCTGCTGCTGCTGCTG ccgccgccgc
+ucsc                    	gctgctgagg .........CTGCTGCTGCTGCTGCTGCTGCTGCTGCTG ccgccgccgc
 
 DBQD2_XYLT1
 STRchive       	chr16	17477909	17478002	CCG
