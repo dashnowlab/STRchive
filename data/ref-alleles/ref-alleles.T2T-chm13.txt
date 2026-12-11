@@ -224,60 +224,60 @@ strkit                   	cggccgcccg GCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG............
 ucsc                     	cggccgcccg GCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG............ cagccccagc
 
 DM2_CNBP
-STRchive                	chr3	131917482	131917557	CAGG
-TRGT                    	chr3	131917482	131917635	CAGG,CAGA,CA
-atarva                  	chr3	131917482	131917557	CAGG
-atarva (DM2_CNBP_flank) 	chr3	131917557	131917597	CAGA
-atarva (DM2_CNBP_flank) 	chr3	131917597	131917635	CA
-expansionhunter         	chr3	131917482	131917557	CAGG
-expansionhunter         	chr3	131917557	131917597	CAGA
-expansionhunter         	chr3	131917597	131917635	CA
-longTR                  	chr3	131917482	131917557	CAGG
-straglr                 	chr3	131917482	131917557	CAGG
-straglr (DM2_CNBP_CAGA) 	chr3	131917557	131917597	CAGA
-straglr (DM2_CNBP_CA)   	chr3	131917597	131917635	CA
-stranger                	chr3	131917482	131917557	CAGG
-stranger (DM2_CNBP_CAGA)	chr3	131917557	131917597	CAGA
-stranger (DM2_CNBP_CA)  	chr3	131917597	131917635	CA
-strkit                  	chr3	131917482	131917557	CAGG
-ucsc                    	chr3	131917482	131917557	CAGG
-STRchive                	gtgagacaga CAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGACAGGCAGCCAGGCAGGCAGGCAGGCAGGCAGGCAG.............................................................................. actcattcac
-TRGT                    	gtgagacaga CAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGACAGGCAGCCAGGCAGGCAGGCAGGCAGGCAGGCAGACAGACAGACAGACAGACAGACAGACACACACACACACACACACACACACACACACACACACACACACTGGCAGTAAT actcattcac
-atarva                  	gtgagacaga CAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGACAGGCAGCCAGGCAGGCAGGCAGGCAGGCAGGCAG.............................................................................. actcattcac
-atarva (DM2_CNBP_flank) 	gtgagacaga ...........................................................................ACAGACAGACAGACAGACAGACAGACACACACACACACAC...................................... actcattcac
-atarva (DM2_CNBP_flank) 	gtgagacaga ...................................................................................................................ACACACACACACACACACACACACACACTGGCAGTAAT actcattcac
-expansionhunter         	gtgagacaga CAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGACAGGCAGCCAGGCAGGCAGGCAGGCAGGCAGGCAG.............................................................................. actcattcac
-expansionhunter         	gtgagacaga ...........................................................................ACAGACAGACAGACAGACAGACAGACACACACACACACAC...................................... actcattcac
-expansionhunter         	gtgagacaga ...................................................................................................................ACACACACACACACACACACACACACACTGGCAGTAAT actcattcac
-longTR                  	gtgagacaga CAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGACAGGCAGCCAGGCAGGCAGGCAGGCAGGCAGGCAG.............................................................................. actcattcac
-straglr                 	gtgagacaga CAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGACAGGCAGCCAGGCAGGCAGGCAGGCAGGCAGGCAG.............................................................................. actcattcac
-straglr (DM2_CNBP_CAGA) 	gtgagacaga ...........................................................................ACAGACAGACAGACAGACAGACAGACACACACACACACAC...................................... actcattcac
-straglr (DM2_CNBP_CA)   	gtgagacaga ...................................................................................................................ACACACACACACACACACACACACACACTGGCAGTAAT actcattcac
-stranger                	gtgagacaga CAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGACAGGCAGCCAGGCAGGCAGGCAGGCAGGCAGGCAG.............................................................................. actcattcac
-stranger (DM2_CNBP_CAGA)	gtgagacaga ...........................................................................ACAGACAGACAGACAGACAGACAGACACACACACACACAC...................................... actcattcac
-stranger (DM2_CNBP_CA)  	gtgagacaga ...................................................................................................................ACACACACACACACACACACACACACACTGGCAGTAAT actcattcac
-strkit                  	gtgagacaga CAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGACAGGCAGCCAGGCAGGCAGGCAGGCAGGCAGGCAG.............................................................................. actcattcac
-ucsc                    	gtgagacaga CAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGACAGGCAGCCAGGCAGGCAGGCAGGCAGGCAGGCAG.............................................................................. actcattcac
+STRchive                	chr3	131917482	131917554	CAGG
+TRGT                    	chr3	131917482	131917630	CAGG,CAGA,CA
+atarva                  	chr3	131917482	131917554	CAGG
+atarva (DM2_CNBP_flank) 	chr3	131917554	131917594	CAGA
+atarva (DM2_CNBP_flank) 	chr3	131917594	131917630	CA
+expansionhunter         	chr3	131917482	131917554	CAGG
+expansionhunter         	chr3	131917554	131917594	CAGA
+expansionhunter         	chr3	131917594	131917630	CA
+longTR                  	chr3	131917482	131917554	CAGG
+straglr                 	chr3	131917482	131917554	CAGG
+straglr (DM2_CNBP_CAGA) 	chr3	131917554	131917594	CAGA
+straglr (DM2_CNBP_CA)   	chr3	131917594	131917630	CA
+stranger                	chr3	131917482	131917554	CAGG
+stranger (DM2_CNBP_CAGA)	chr3	131917554	131917594	CAGA
+stranger (DM2_CNBP_CA)  	chr3	131917594	131917630	CA
+strkit                  	chr3	131917482	131917554	CAGG
+ucsc                    	chr3	131917482	131917554	CAGG
+STRchive                	gtgagacaga CAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGACAGGCAGCCAGGCAGGCAGGCAGGCAGGCAGG............................................................................ gtaatactca
+TRGT                    	gtgagacaga CAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGACAGGCAGCCAGGCAGGCAGGCAGGCAGGCAGGCAGACAGACAGACAGACAGACAGACAGACACACACACACACACACACACACACACACACACACACACACACTGGCA gtaatactca
+atarva                  	gtgagacaga CAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGACAGGCAGCCAGGCAGGCAGGCAGGCAGGCAGG............................................................................ gtaatactca
+atarva (DM2_CNBP_flank) 	gtgagacaga ........................................................................CAGACAGACAGACAGACAGACAGACAGACACACACACACA.................................... gtaatactca
+atarva (DM2_CNBP_flank) 	gtgagacaga ................................................................................................................CACACACACACACACACACACACACACACACTGGCA gtaatactca
+expansionhunter         	gtgagacaga CAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGACAGGCAGCCAGGCAGGCAGGCAGGCAGGCAGG............................................................................ gtaatactca
+expansionhunter         	gtgagacaga ........................................................................CAGACAGACAGACAGACAGACAGACAGACACACACACACA.................................... gtaatactca
+expansionhunter         	gtgagacaga ................................................................................................................CACACACACACACACACACACACACACACACTGGCA gtaatactca
+longTR                  	gtgagacaga CAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGACAGGCAGCCAGGCAGGCAGGCAGGCAGGCAGG............................................................................ gtaatactca
+straglr                 	gtgagacaga CAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGACAGGCAGCCAGGCAGGCAGGCAGGCAGGCAGG............................................................................ gtaatactca
+straglr (DM2_CNBP_CAGA) 	gtgagacaga ........................................................................CAGACAGACAGACAGACAGACAGACAGACACACACACACA.................................... gtaatactca
+straglr (DM2_CNBP_CA)   	gtgagacaga ................................................................................................................CACACACACACACACACACACACACACACACTGGCA gtaatactca
+stranger                	gtgagacaga CAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGACAGGCAGCCAGGCAGGCAGGCAGGCAGGCAGG............................................................................ gtaatactca
+stranger (DM2_CNBP_CAGA)	gtgagacaga ........................................................................CAGACAGACAGACAGACAGACAGACAGACACACACACACA.................................... gtaatactca
+stranger (DM2_CNBP_CA)  	gtgagacaga ................................................................................................................CACACACACACACACACACACACACACACACTGGCA gtaatactca
+strkit                  	gtgagacaga CAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGACAGGCAGCCAGGCAGGCAGGCAGGCAGGCAGG............................................................................ gtaatactca
+ucsc                    	gtgagacaga CAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGGCAGACAGGCAGCCAGGCAGGCAGGCAGGCAGGCAGG............................................................................ gtaatactca
 
 BPES_FOXL2
-STRchive       	chr3	141687011	141687054	GCN,NGC
-TRGT           	chr3	141687011	141687054	NGC,GCN
-atarva         	chr3	141687011	141687054	NGC
-expansionhunter	chr3	141687011	141687054	NGC
-longTR         	chr3	141687011	141687054	NGC,GCN
-straglr        	chr3	141687011	141687054	NGC
-stranger       	chr3	141687011	141687054	NGC
-strkit         	chr3	141687011	141687054	NGC
-ucsc           	chr3	141687011	141687054	GCN,NGC
-STRchive       	ctaccggggc CCGCGGCTGCAGCCGCAGCTGCTGCAGCCGCTGCGGCTGCCGC catctggcag
-TRGT           	ctaccggggc CCGCGGCTGCAGCCGCAGCTGCTGCAGCCGCTGCGGCTGCCGC catctggcag
-atarva         	ctaccggggc CCGCGGCTGCAGCCGCAGCTGCTGCAGCCGCTGCGGCTGCCGC catctggcag
-expansionhunter	ctaccggggc CCGCGGCTGCAGCCGCAGCTGCTGCAGCCGCTGCGGCTGCCGC catctggcag
-longTR         	ctaccggggc CCGCGGCTGCAGCCGCAGCTGCTGCAGCCGCTGCGGCTGCCGC catctggcag
-straglr        	ctaccggggc CCGCGGCTGCAGCCGCAGCTGCTGCAGCCGCTGCGGCTGCCGC catctggcag
-stranger       	ctaccggggc CCGCGGCTGCAGCCGCAGCTGCTGCAGCCGCTGCGGCTGCCGC catctggcag
-strkit         	ctaccggggc CCGCGGCTGCAGCCGCAGCTGCTGCAGCCGCTGCGGCTGCCGC catctggcag
-ucsc           	ctaccggggc CCGCGGCTGCAGCCGCAGCTGCTGCAGCCGCTGCGGCTGCCGC catctggcag
+STRchive       	chr3	141687012	141687054	GCN,NGC
+TRGT           	chr3	141687012	141687054	NGC,GCN
+atarva         	chr3	141687012	141687054	NGC
+expansionhunter	chr3	141687012	141687054	NGC
+longTR         	chr3	141687012	141687054	NGC,GCN
+straglr        	chr3	141687012	141687054	NGC
+stranger       	chr3	141687012	141687054	NGC
+strkit         	chr3	141687012	141687054	NGC
+ucsc           	chr3	141687012	141687054	GCN,NGC
+STRchive       	taccggggcc CGCGGCTGCAGCCGCAGCTGCTGCAGCCGCTGCGGCTGCCGC catctggcag
+TRGT           	taccggggcc CGCGGCTGCAGCCGCAGCTGCTGCAGCCGCTGCGGCTGCCGC catctggcag
+atarva         	taccggggcc CGCGGCTGCAGCCGCAGCTGCTGCAGCCGCTGCGGCTGCCGC catctggcag
+expansionhunter	taccggggcc CGCGGCTGCAGCCGCAGCTGCTGCAGCCGCTGCGGCTGCCGC catctggcag
+longTR         	taccggggcc CGCGGCTGCAGCCGCAGCTGCTGCAGCCGCTGCGGCTGCCGC catctggcag
+straglr        	taccggggcc CGCGGCTGCAGCCGCAGCTGCTGCAGCCGCTGCGGCTGCCGC catctggcag
+stranger       	taccggggcc CGCGGCTGCAGCCGCAGCTGCTGCAGCCGCTGCGGCTGCCGC catctggcag
+strkit         	taccggggcc CGCGGCTGCAGCCGCAGCTGCTGCAGCCGCTGCGGCTGCCGC catctggcag
+ucsc           	taccggggcc CGCGGCTGCAGCCGCAGCTGCTGCAGCCGCTGCGGCTGCCGC catctggcag
 
 FAME4_YEATS2
 STRchive       	chr3	186521667	186521706	TTTTA,TTTCA
@@ -348,24 +348,24 @@ strkit         	tctgtttcaa AAAAGAAAAGAAAAGAAAAGAAAAGAAAAGAAAAGAAAAGAAAAGAAAAGAAA
 ucsc           	tctgtttcaa AAAAGAAAAGAAAAGAAAAGAAAAGAAAAGAAAAGAAAAGAAAAGAAAAGAAAAGAAAA agcatgttct
 
 CCHS_PHOX2B
-STRchive       	chr4	41719745	41719805	GCN,NGC
-TRGT           	chr4	41719745	41719805	NGC,GCN
-atarva         	chr4	41719745	41719805	NGC
-expansionhunter	chr4	41719745	41719805	NGC
-longTR         	chr4	41719745	41719805	NGC,GCN
-straglr        	chr4	41719745	41719805	NGC
-stranger       	chr4	41719745	41719805	NGC
-strkit         	chr4	41719745	41719805	NGC
-ucsc           	chr4	41719745	41719805	GCN,NGC
-STRchive       	caggcctcca GCTGCCGCCGCTGCCGCTGCCGCCGCCGCCGCTGCCGCGGCCGCCGCCGCTGCTGCTGCG ccgcccttgc
-TRGT           	caggcctcca GCTGCCGCCGCTGCCGCTGCCGCCGCCGCCGCTGCCGCGGCCGCCGCCGCTGCTGCTGCG ccgcccttgc
-atarva         	caggcctcca GCTGCCGCCGCTGCCGCTGCCGCCGCCGCCGCTGCCGCGGCCGCCGCCGCTGCTGCTGCG ccgcccttgc
-expansionhunter	caggcctcca GCTGCCGCCGCTGCCGCTGCCGCCGCCGCCGCTGCCGCGGCCGCCGCCGCTGCTGCTGCG ccgcccttgc
-longTR         	caggcctcca GCTGCCGCCGCTGCCGCTGCCGCCGCCGCCGCTGCCGCGGCCGCCGCCGCTGCTGCTGCG ccgcccttgc
-straglr        	caggcctcca GCTGCCGCCGCTGCCGCTGCCGCCGCCGCCGCTGCCGCGGCCGCCGCCGCTGCTGCTGCG ccgcccttgc
-stranger       	caggcctcca GCTGCCGCCGCTGCCGCTGCCGCCGCCGCCGCTGCCGCGGCCGCCGCCGCTGCTGCTGCG ccgcccttgc
-strkit         	caggcctcca GCTGCCGCCGCTGCCGCTGCCGCCGCCGCCGCTGCCGCGGCCGCCGCCGCTGCTGCTGCG ccgcccttgc
-ucsc           	caggcctcca GCTGCCGCCGCTGCCGCTGCCGCCGCCGCCGCTGCCGCGGCCGCCGCCGCTGCTGCTGCG ccgcccttgc
+STRchive       	chr4	41719744	41719804	GCN,NGC
+TRGT           	chr4	41719744	41719804	NGC,GCN
+atarva         	chr4	41719744	41719804	NGC
+expansionhunter	chr4	41719744	41719804	NGC
+longTR         	chr4	41719744	41719804	NGC,GCN
+straglr        	chr4	41719744	41719804	NGC
+stranger       	chr4	41719744	41719804	NGC
+strkit         	chr4	41719744	41719804	NGC
+ucsc           	chr4	41719744	41719804	GCN,NGC
+STRchive       	ccaggcctcc AGCTGCCGCCGCTGCCGCTGCCGCCGCCGCCGCTGCCGCGGCCGCCGCCGCTGCTGCTGC gccgcccttg
+TRGT           	ccaggcctcc AGCTGCCGCCGCTGCCGCTGCCGCCGCCGCCGCTGCCGCGGCCGCCGCCGCTGCTGCTGC gccgcccttg
+atarva         	ccaggcctcc AGCTGCCGCCGCTGCCGCTGCCGCCGCCGCCGCTGCCGCGGCCGCCGCCGCTGCTGCTGC gccgcccttg
+expansionhunter	ccaggcctcc AGCTGCCGCCGCTGCCGCTGCCGCCGCCGCCGCTGCCGCGGCCGCCGCCGCTGCTGCTGC gccgcccttg
+longTR         	ccaggcctcc AGCTGCCGCCGCTGCCGCTGCCGCCGCCGCCGCTGCCGCGGCCGCCGCCGCTGCTGCTGC gccgcccttg
+straglr        	ccaggcctcc AGCTGCCGCCGCTGCCGCTGCCGCCGCCGCCGCTGCCGCGGCCGCCGCCGCTGCTGCTGC gccgcccttg
+stranger       	ccaggcctcc AGCTGCCGCCGCTGCCGCTGCCGCCGCCGCCGCTGCCGCGGCCGCCGCCGCTGCTGCTGC gccgcccttg
+strkit         	ccaggcctcc AGCTGCCGCCGCTGCCGCTGCCGCCGCCGCCGCTGCCGCGGCCGCCGCCGCTGCTGCTGC gccgcccttg
+ucsc           	ccaggcctcc AGCTGCCGCCGCTGCCGCTGCCGCCGCCGCCGCTGCCGCGGCCGCCGCCGCTGCTGCTGC gccgcccttg
 
 FAME7_RAPGEF2
 STRchive       	chr4	162693303	162693405	TTTTA,TTTCA
@@ -516,24 +516,24 @@ strkit                  	ggctgcgcaa ............................................
 ucsc                    	ggctgcgcaa .....................................................................GCGGCGGCGGCGGCTGCGGCGGCGGCGGCGGCTGCGGCGGCGGCAGCTGCA gtgccccggt
 
 SCA17_TBP
-STRchive       	chr6	171935458	171935569	CAG
-TRGT           	chr6	171935458	171935569	CAG
-atarva         	chr6	171935458	171935569	CAG
-expansionhunter	chr6	171935458	171935569	CAG
-longTR         	chr6	171935458	171935569	CAG
-straglr        	chr6	171935458	171935569	CAG
-stranger       	chr6	171935458	171935569	CAG
-strkit         	chr6	171935458	171935569	CAG
-ucsc           	chr6	171935458	171935569	CAG
-STRchive       	agcaacaaag GCAGCAGCAGCAACAACAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCA acaggcagtg
-TRGT           	agcaacaaag GCAGCAGCAGCAACAACAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCA acaggcagtg
-atarva         	agcaacaaag GCAGCAGCAGCAACAACAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCA acaggcagtg
-expansionhunter	agcaacaaag GCAGCAGCAGCAACAACAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCA acaggcagtg
-longTR         	agcaacaaag GCAGCAGCAGCAACAACAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCA acaggcagtg
-straglr        	agcaacaaag GCAGCAGCAGCAACAACAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCA acaggcagtg
-stranger       	agcaacaaag GCAGCAGCAGCAACAACAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCA acaggcagtg
-strkit         	agcaacaaag GCAGCAGCAGCAACAACAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCA acaggcagtg
-ucsc           	agcaacaaag GCAGCAGCAGCAACAACAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCA acaggcagtg
+STRchive       	chr6	171935459	171935573	CAG
+TRGT           	chr6	171935459	171935573	CAG
+atarva         	chr6	171935459	171935573	CAG
+expansionhunter	chr6	171935459	171935573	CAG
+longTR         	chr6	171935459	171935573	CAG
+straglr        	chr6	171935459	171935573	CAG
+stranger       	chr6	171935459	171935573	CAG
+strkit         	chr6	171935459	171935573	CAG
+ucsc           	chr6	171935459	171935573	CAG
+STRchive       	gcaacaaagg CAGCAGCAGCAACAACAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAG gcagtggcag
+TRGT           	gcaacaaagg CAGCAGCAGCAACAACAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAG gcagtggcag
+atarva         	gcaacaaagg CAGCAGCAGCAACAACAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAG gcagtggcag
+expansionhunter	gcaacaaagg CAGCAGCAGCAACAACAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAG gcagtggcag
+longTR         	gcaacaaagg CAGCAGCAGCAACAACAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAG gcagtggcag
+straglr        	gcaacaaagg CAGCAGCAGCAACAACAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAG gcagtggcag
+stranger       	gcaacaaagg CAGCAGCAGCAACAACAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAG gcagtggcag
+strkit         	gcaacaaagg CAGCAGCAGCAACAACAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAG gcagtggcag
+ucsc           	gcaacaaagg CAGCAGCAGCAACAACAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAACAG gcagtggcag
 
 HFG_HOXA13-III
 STRchive       	chr7	27335684	27335720	GCN,NGC
@@ -596,24 +596,24 @@ strkit         	ccccggcccc GGCAGCCGCCGCCGCTGCAGCCGCTGCTGCAGCCGCCGCCGC cccttccatg
 ucsc           	ccccggcccc GGCAGCCGCCGCCGCTGCAGCCGCTGCTGCAGCCGCCGCCGC cccttccatg
 
 FRA7A_ZNF713
-STRchive       	chr7	56047900	56047939	CGG
-TRGT           	chr7	56047900	56047939	CGG
-atarva         	chr7	56047900	56047939	CGG
-expansionhunter	chr7	56047900	56047939	CGG
-longTR         	chr7	56047900	56047939	CGG
-straglr        	chr7	56047900	56047939	CGG
-stranger       	chr7	56047900	56047939	CGG
-strkit         	chr7	56047900	56047939	CGG
-ucsc           	chr7	56047900	56047939	CGG
-STRchive       	caccgcggcg GCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCG tcagggggcg
-TRGT           	caccgcggcg GCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCG tcagggggcg
-atarva         	caccgcggcg GCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCG tcagggggcg
-expansionhunter	caccgcggcg GCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCG tcagggggcg
-longTR         	caccgcggcg GCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCG tcagggggcg
-straglr        	caccgcggcg GCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCG tcagggggcg
-stranger       	caccgcggcg GCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCG tcagggggcg
-strkit         	caccgcggcg GCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCG tcagggggcg
-ucsc           	caccgcggcg GCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCG tcagggggcg
+STRchive       	chr7	56047894	56047939	CGG
+TRGT           	chr7	56047894	56047939	CGG
+atarva         	chr7	56047894	56047939	CGG
+expansionhunter	chr7	56047894	56047939	CGG
+longTR         	chr7	56047894	56047939	CGG
+straglr        	chr7	56047894	56047939	CGG
+stranger       	chr7	56047894	56047939	CGG
+strkit         	chr7	56047894	56047939	CGG
+ucsc           	chr7	56047894	56047939	CGG
+STRchive       	cgggtccacc GCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCG tcagggggcg
+TRGT           	cgggtccacc GCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCG tcagggggcg
+atarva         	cgggtccacc GCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCG tcagggggcg
+expansionhunter	cgggtccacc GCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCG tcagggggcg
+longTR         	cgggtccacc GCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCG tcagggggcg
+straglr        	cgggtccacc GCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCG tcagggggcg
+stranger       	cgggtccacc GCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCG tcagggggcg
+strkit         	cgggtccacc GCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCG tcagggggcg
+ucsc           	cgggtccacc GCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCG tcagggggcg
 
 OPDM1_LRP12
 STRchive       	chr8	105716409	105716441	CCG
@@ -704,24 +704,24 @@ strkit                 	aaaaatacaa ................GAAGAAGAAGAAGAAGAAGAAGAAGAA a
 ucsc                   	aaaaatacaa ................GAAGAAGAAGAAGAAGAAGAAGAAGAA aataaagaaa
 
 HSAN-VIII_PRDM12
-STRchive       	chr9	142886568	142886595	CCG
-TRGT           	chr9	142886568	142886595	CCG
-atarva         	chr9	142886568	142886595	CCG
-expansionhunter	chr9	142886568	142886595	CCG
-longTR         	chr9	142886568	142886595	CCG
-straglr        	chr9	142886568	142886595	CCG
-stranger       	chr9	142886568	142886595	CCG
-strkit         	chr9	142886568	142886595	CCG
-ucsc           	chr9	142886568	142886595	CCG
-STRchive       	cgcccgcgct CGCCGCCGCCGCCGCCGCCGCCGCCGC gcaccacctg
-TRGT           	cgcccgcgct CGCCGCCGCCGCCGCCGCCGCCGCCGC gcaccacctg
-atarva         	cgcccgcgct CGCCGCCGCCGCCGCCGCCGCCGCCGC gcaccacctg
-expansionhunter	cgcccgcgct CGCCGCCGCCGCCGCCGCCGCCGCCGC gcaccacctg
-longTR         	cgcccgcgct CGCCGCCGCCGCCGCCGCCGCCGCCGC gcaccacctg
-straglr        	cgcccgcgct CGCCGCCGCCGCCGCCGCCGCCGCCGC gcaccacctg
-stranger       	cgcccgcgct CGCCGCCGCCGCCGCCGCCGCCGCCGC gcaccacctg
-strkit         	cgcccgcgct CGCCGCCGCCGCCGCCGCCGCCGCCGC gcaccacctg
-ucsc           	cgcccgcgct CGCCGCCGCCGCCGCCGCCGCCGCCGC gcaccacctg
+STRchive       	chr9	142886569	142886596	CCG
+TRGT           	chr9	142886569	142886596	CCG
+atarva         	chr9	142886569	142886596	CCG
+expansionhunter	chr9	142886569	142886596	CCG
+longTR         	chr9	142886569	142886596	CCG
+straglr        	chr9	142886569	142886596	CCG
+stranger       	chr9	142886569	142886596	CCG
+strkit         	chr9	142886569	142886596	CCG
+ucsc           	chr9	142886569	142886596	CCG
+STRchive       	gcccgcgctc GCCGCCGCCGCCGCCGCCGCCGCCGCG caccacctgc
+TRGT           	gcccgcgctc GCCGCCGCCGCCGCCGCCGCCGCCGCG caccacctgc
+atarva         	gcccgcgctc GCCGCCGCCGCCGCCGCCGCCGCCGCG caccacctgc
+expansionhunter	gcccgcgctc GCCGCCGCCGCCGCCGCCGCCGCCGCG caccacctgc
+longTR         	gcccgcgctc GCCGCCGCCGCCGCCGCCGCCGCCGCG caccacctgc
+straglr        	gcccgcgctc GCCGCCGCCGCCGCCGCCGCCGCCGCG caccacctgc
+stranger       	gcccgcgctc GCCGCCGCCGCCGCCGCCGCCGCCGCG caccacctgc
+strkit         	gcccgcgctc GCCGCCGCCGCCGCCGCCGCCGCCGCG caccacctgc
+ucsc           	gcccgcgctc GCCGCCGCCGCCGCCGCCGCCGCCGCG caccacctgc
 
 MODY8_CEL
 STRchive       	chr9	145285333	145285861	GGCCCCCCCCGTGCCGCCCACGGGTGACTCCGG,ACGGGTGACTCCGGGGCCCCCCCGTGCCGCCC
@@ -781,24 +781,24 @@ strkit         	cccggatagc CGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGC cgggagaggc
 ucsc           	cccggatagc CGGCGGCGGCGGCGGCGGCGGCGGCGGCGGCGGC cgggagaggc
 
 DRPLA_ATN1
-STRchive       	chr12	6947903	6947941	CAG
-TRGT           	chr12	6947903	6947941	CAG
-atarva         	chr12	6947903	6947941	CAG
-expansionhunter	chr12	6947903	6947941	CAG
-longTR         	chr12	6947903	6947941	CAG
-straglr        	chr12	6947903	6947941	CAG
-stranger       	chr12	6947903	6947941	CAG
-strkit         	chr12	6947903	6947941	CAG
-ucsc           	chr12	6947903	6947941	CAG
-STRchive       	ccatcaccac CAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCA tcacggaaac
-TRGT           	ccatcaccac CAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCA tcacggaaac
-atarva         	ccatcaccac CAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCA tcacggaaac
-expansionhunter	ccatcaccac CAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCA tcacggaaac
-longTR         	ccatcaccac CAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCA tcacggaaac
-straglr        	ccatcaccac CAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCA tcacggaaac
-stranger       	ccatcaccac CAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCA tcacggaaac
-strkit         	ccatcaccac CAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCA tcacggaaac
-ucsc           	ccatcaccac CAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAGCA tcacggaaac
+STRchive       	chr12	6947903	6947939	CAG
+TRGT           	chr12	6947903	6947939	CAG
+atarva         	chr12	6947903	6947939	CAG
+expansionhunter	chr12	6947903	6947939	CAG
+longTR         	chr12	6947903	6947939	CAG
+straglr        	chr12	6947903	6947939	CAG
+stranger       	chr12	6947903	6947939	CAG
+strkit         	chr12	6947903	6947939	CAG
+ucsc           	chr12	6947903	6947939	CAG
+STRchive       	ccatcaccac CAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAG catcacggaa
+TRGT           	ccatcaccac CAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAG catcacggaa
+atarva         	ccatcaccac CAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAG catcacggaa
+expansionhunter	ccatcaccac CAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAG catcacggaa
+longTR         	ccatcaccac CAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAG catcacggaa
+straglr        	ccatcaccac CAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAG catcacggaa
+stranger       	ccatcaccac CAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAG catcacggaa
+strkit         	ccatcaccac CAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAG catcacggaa
+ucsc           	ccatcaccac CAGCAACAGCAACAGCAGCAGCAGCAGCAGCAGCAG catcacggaa
 
 FRA12A_DIP2B
 STRchive       	chr12	50468095	50468118	CGG
@@ -909,24 +909,24 @@ strkit                     	aaacctggct ..............................CTGCTGCTGCT
 ucsc                       	aaacctggct ..............................CTGCTGCTGCTGCTGCTGCTGCTGCTG cattttttaa
 
 HPE5_ZIC2
-STRchive       	chr13	99196358	99196404	GCN
-TRGT           	chr13	99196358	99196404	GCN
-atarva         	chr13	99196358	99196404	GCN
-expansionhunter	chr13	99196358	99196404	GCN
-longTR         	chr13	99196358	99196404	GCN
-straglr        	chr13	99196358	99196404	GCN
-stranger       	chr13	99196358	99196404	GCN
-strkit         	chr13	99196358	99196404	GCN
-ucsc           	chr13	99196358	99196404	GCN
-STRchive       	cctgtcccca GCGGCGGCGGCAGCGGCGGCGGCGGCTGCGGCGGCGGCGGCCGCGG tgtccgcggt
-TRGT           	cctgtcccca GCGGCGGCGGCAGCGGCGGCGGCGGCTGCGGCGGCGGCGGCCGCGG tgtccgcggt
-atarva         	cctgtcccca GCGGCGGCGGCAGCGGCGGCGGCGGCTGCGGCGGCGGCGGCCGCGG tgtccgcggt
-expansionhunter	cctgtcccca GCGGCGGCGGCAGCGGCGGCGGCGGCTGCGGCGGCGGCGGCCGCGG tgtccgcggt
-longTR         	cctgtcccca GCGGCGGCGGCAGCGGCGGCGGCGGCTGCGGCGGCGGCGGCCGCGG tgtccgcggt
-straglr        	cctgtcccca GCGGCGGCGGCAGCGGCGGCGGCGGCTGCGGCGGCGGCGGCCGCGG tgtccgcggt
-stranger       	cctgtcccca GCGGCGGCGGCAGCGGCGGCGGCGGCTGCGGCGGCGGCGGCCGCGG tgtccgcggt
-strkit         	cctgtcccca GCGGCGGCGGCAGCGGCGGCGGCGGCTGCGGCGGCGGCGGCCGCGG tgtccgcggt
-ucsc           	cctgtcccca GCGGCGGCGGCAGCGGCGGCGGCGGCTGCGGCGGCGGCGGCCGCGG tgtccgcggt
+STRchive       	chr13	99196358	99196403	GCN
+TRGT           	chr13	99196358	99196403	GCN
+atarva         	chr13	99196358	99196403	GCN
+expansionhunter	chr13	99196358	99196403	GCN
+longTR         	chr13	99196358	99196403	GCN
+straglr        	chr13	99196358	99196403	GCN
+stranger       	chr13	99196358	99196403	GCN
+strkit         	chr13	99196358	99196403	GCN
+ucsc           	chr13	99196358	99196403	GCN
+STRchive       	cctgtcccca GCGGCGGCGGCAGCGGCGGCGGCGGCTGCGGCGGCGGCGGCCGCG gtgtccgcgg
+TRGT           	cctgtcccca GCGGCGGCGGCAGCGGCGGCGGCGGCTGCGGCGGCGGCGGCCGCG gtgtccgcgg
+atarva         	cctgtcccca GCGGCGGCGGCAGCGGCGGCGGCGGCTGCGGCGGCGGCGGCCGCG gtgtccgcgg
+expansionhunter	cctgtcccca GCGGCGGCGGCAGCGGCGGCGGCGGCTGCGGCGGCGGCGGCCGCG gtgtccgcgg
+longTR         	cctgtcccca GCGGCGGCGGCAGCGGCGGCGGCGGCTGCGGCGGCGGCGGCCGCG gtgtccgcgg
+straglr        	cctgtcccca GCGGCGGCGGCAGCGGCGGCGGCGGCTGCGGCGGCGGCGGCCGCG gtgtccgcgg
+stranger       	cctgtcccca GCGGCGGCGGCAGCGGCGGCGGCGGCTGCGGCGGCGGCGGCCGCG gtgtccgcgg
+strkit         	cctgtcccca GCGGCGGCGGCAGCGGCGGCGGCGGCTGCGGCGGCGGCGGCCGCG gtgtccgcgg
+ucsc           	cctgtcccca GCGGCGGCGGCAGCGGCGGCGGCGGCTGCGGCGGCGGCGGCCGCG gtgtccgcgg
 
 SCA27B_FGF14
 STRchive       	chr13	101377549	101377792	GAA,AAG
@@ -949,24 +949,24 @@ strkit         	aactttctgt GAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGA
 ucsc           	aactttctgt GAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAAGAA aaatgtgttt
 
 OPMD_PABPN1
-STRchive       	chr14	17522488	17522519	GCN
-TRGT           	chr14	17522488	17522519	GCN
-atarva         	chr14	17522488	17522519	GCN
-expansionhunter	chr14	17522488	17522519	GCN
-longTR         	chr14	17522488	17522519	GCN
-straglr        	chr14	17522488	17522519	GCN
-stranger       	chr14	17522488	17522519	GCN
-strkit         	chr14	17522488	17522519	GCN
-ucsc           	chr14	17522488	17522519	GCN
-STRchive       	agcggcgatg GCGGCGGCGGCGGCGGCGGCAGCAGCAGCGG gggctgcggg
-TRGT           	agcggcgatg GCGGCGGCGGCGGCGGCGGCAGCAGCAGCGG gggctgcggg
-atarva         	agcggcgatg GCGGCGGCGGCGGCGGCGGCAGCAGCAGCGG gggctgcggg
-expansionhunter	agcggcgatg GCGGCGGCGGCGGCGGCGGCAGCAGCAGCGG gggctgcggg
-longTR         	agcggcgatg GCGGCGGCGGCGGCGGCGGCAGCAGCAGCGG gggctgcggg
-straglr        	agcggcgatg GCGGCGGCGGCGGCGGCGGCAGCAGCAGCGG gggctgcggg
-stranger       	agcggcgatg GCGGCGGCGGCGGCGGCGGCAGCAGCAGCGG gggctgcggg
-strkit         	agcggcgatg GCGGCGGCGGCGGCGGCGGCAGCAGCAGCGG gggctgcggg
-ucsc           	agcggcgatg GCGGCGGCGGCGGCGGCGGCAGCAGCAGCGG gggctgcggg
+STRchive       	chr14	17522488	17522518	GCN
+TRGT           	chr14	17522488	17522518	GCN
+atarva         	chr14	17522488	17522518	GCN
+expansionhunter	chr14	17522488	17522518	GCN
+longTR         	chr14	17522488	17522518	GCN
+straglr        	chr14	17522488	17522518	GCN
+stranger       	chr14	17522488	17522518	GCN
+strkit         	chr14	17522488	17522518	GCN
+ucsc           	chr14	17522488	17522518	GCN
+STRchive       	agcggcgatg GCGGCGGCGGCGGCGGCGGCAGCAGCAGCG ggggctgcgg
+TRGT           	agcggcgatg GCGGCGGCGGCGGCGGCGGCAGCAGCAGCG ggggctgcgg
+atarva         	agcggcgatg GCGGCGGCGGCGGCGGCGGCAGCAGCAGCG ggggctgcgg
+expansionhunter	agcggcgatg GCGGCGGCGGCGGCGGCGGCAGCAGCAGCG ggggctgcgg
+longTR         	agcggcgatg GCGGCGGCGGCGGCGGCGGCAGCAGCAGCG ggggctgcgg
+straglr        	agcggcgatg GCGGCGGCGGCGGCGGCGGCAGCAGCAGCG ggggctgcgg
+stranger       	agcggcgatg GCGGCGGCGGCGGCGGCGGCAGCAGCAGCG ggggctgcgg
+strkit         	agcggcgatg GCGGCGGCGGCGGCGGCGGCAGCAGCAGCG ggggctgcgg
+ucsc           	agcggcgatg GCGGCGGCGGCGGCGGCGGCAGCAGCAGCG ggggctgcgg
 
 SCA3_ATXN3
 STRchive       	chr14	86300519	86300603	CTG
@@ -1009,80 +1009,88 @@ strkit         	agctgcggca GCGGCGGCGGCGGCGGCGGCGGCGGC cggggagggg
 ucsc           	agctgcggca GCGGCGGCGGCGGCGGCGGCGGCGGC cggggagggg
 
 aFTLD-U_GOLGA8A
-STRchive       	chr15	32225152	32225178	TTTC,CT
-TRGT           	chr15	32225152	32225178	CT,TTTC,CCTT,CCCTCT
-atarva         	chr15	32225152	32225178	CT
-expansionhunter	chr15	32225152	32225178	CT
-longTR         	chr15	32225152	32225178	CT,CCTT,CCCTCT,TTTC
-straglr        	chr15	32225152	32225178	CT
-stranger       	chr15	32225152	32225178	CT
-strkit         	chr15	32225152	32225178	CT
-ucsc           	chr15	32225152	32225178	TTTC,CT
-STRchive       	cagctcccgt TTCTTTCTTTCTTTCTTTCTTTCTTT tttttctgag
-TRGT           	cagctcccgt TTCTTTCTTTCTTTCTTTCTTTCTTT tttttctgag
-atarva         	cagctcccgt TTCTTTCTTTCTTTCTTTCTTTCTTT tttttctgag
-expansionhunter	cagctcccgt TTCTTTCTTTCTTTCTTTCTTTCTTT tttttctgag
-longTR         	cagctcccgt TTCTTTCTTTCTTTCTTTCTTTCTTT tttttctgag
-straglr        	cagctcccgt TTCTTTCTTTCTTTCTTTCTTTCTTT tttttctgag
-stranger       	cagctcccgt TTCTTTCTTTCTTTCTTTCTTTCTTT tttttctgag
-strkit         	cagctcccgt TTCTTTCTTTCTTTCTTTCTTTCTTT tttttctgag
-ucsc           	cagctcccgt TTCTTTCTTTCTTTCTTTCTTTCTTT tttttctgag
+STRchive                      	chr15	32225151	32225175	TTTC,CT
+TRGT                          	chr15	32225151	32225183	CT,T,TTTC,CCTT,CCCTCT
+atarva                        	chr15	32225151	32225175	CT
+atarva (aFTLD-U_GOLGA8A_flank)	chr15	32225175	32225183	T
+expansionhunter               	chr15	32225151	32225175	CT
+expansionhunter               	chr15	32225175	32225183	T
+longTR                        	chr15	32225151	32225175	CT,CCTT,CCCTCT,TTTC
+straglr                       	chr15	32225151	32225175	CT
+straglr (aFTLD-U_GOLGA8A_T)   	chr15	32225175	32225183	T
+stranger                      	chr15	32225151	32225175	CT
+stranger (aFTLD-U_GOLGA8A_T)  	chr15	32225175	32225183	T
+strkit                        	chr15	32225151	32225175	CT
+ucsc                          	chr15	32225151	32225175	TTTC,CT
+STRchive                      	ccagctcccg TTTCTTTCTTTCTTTCTTTCTTTC........ ctgagacgga
+TRGT                          	ccagctcccg TTTCTTTCTTTCTTTCTTTCTTTCTTTTTTTT ctgagacgga
+atarva                        	ccagctcccg TTTCTTTCTTTCTTTCTTTCTTTC........ ctgagacgga
+atarva (aFTLD-U_GOLGA8A_flank)	ccagctcccg ........................TTTTTTTT ctgagacgga
+expansionhunter               	ccagctcccg TTTCTTTCTTTCTTTCTTTCTTTC........ ctgagacgga
+expansionhunter               	ccagctcccg ........................TTTTTTTT ctgagacgga
+longTR                        	ccagctcccg TTTCTTTCTTTCTTTCTTTCTTTC........ ctgagacgga
+straglr                       	ccagctcccg TTTCTTTCTTTCTTTCTTTCTTTC........ ctgagacgga
+straglr (aFTLD-U_GOLGA8A_T)   	ccagctcccg ........................TTTTTTTT ctgagacgga
+stranger                      	ccagctcccg TTTCTTTCTTTCTTTCTTTCTTTC........ ctgagacgga
+stranger (aFTLD-U_GOLGA8A_T)  	ccagctcccg ........................TTTTTTTT ctgagacgga
+strkit                        	ccagctcccg TTTCTTTCTTTCTTTCTTTCTTTC........ ctgagacgga
+ucsc                          	ccagctcccg TTTCTTTCTTTCTTTCTTTCTTTC........ ctgagacgga
 
 CHNG3_MIR7-2
-STRchive       	chr15	86324038	86324057	TTTG,GTTT
-TRGT           	chr15	86324038	86324057	GTTT,TTTG
-atarva         	chr15	86324038	86324057	GTTT
-expansionhunter	chr15	86324038	86324057	GTTT
-longTR         	chr15	86324038	86324057	GTTT,TTTG
-straglr        	chr15	86324038	86324057	GTTT
-stranger       	chr15	86324038	86324057	GTTT
-strkit         	chr15	86324038	86324057	GTTT
-ucsc           	chr15	86324038	86324057	TTTG,GTTT
-STRchive       	attgtttttc TTTGTTTGTTTGTTTGTTT ttctttgaga
-TRGT           	attgtttttc TTTGTTTGTTTGTTTGTTT ttctttgaga
-atarva         	attgtttttc TTTGTTTGTTTGTTTGTTT ttctttgaga
-expansionhunter	attgtttttc TTTGTTTGTTTGTTTGTTT ttctttgaga
-longTR         	attgtttttc TTTGTTTGTTTGTTTGTTT ttctttgaga
-straglr        	attgtttttc TTTGTTTGTTTGTTTGTTT ttctttgaga
-stranger       	attgtttttc TTTGTTTGTTTGTTTGTTT ttctttgaga
-strkit         	attgtttttc TTTGTTTGTTTGTTTGTTT ttctttgaga
-ucsc           	attgtttttc TTTGTTTGTTTGTTTGTTT ttctttgaga
+STRchive                   	chr15	86324038	86324054	TTTG,GTTT
+TRGT                       	chr15	86324038	86324059	GTTT,T,TTTG
+atarva                     	chr15	86324038	86324054	GTTT
+atarva (CHNG3_MIR7-2_flank)	chr15	86324054	86324059	T
+expansionhunter            	chr15	86324038	86324054	GTTT
+expansionhunter            	chr15	86324054	86324059	T
+longTR                     	chr15	86324038	86324054	GTTT,TTTG
+straglr                    	chr15	86324038	86324054	GTTT
+straglr (CHNG3_MIR7-2_T)   	chr15	86324054	86324059	T
+stranger                   	chr15	86324038	86324054	GTTT
+stranger (CHNG3_MIR7-2_T)  	chr15	86324054	86324059	T
+strkit                     	chr15	86324038	86324054	GTTT
+ucsc                       	chr15	86324038	86324054	TTTG,GTTT
+STRchive                   	attgtttttc TTTGTTTGTTTGTTTG..... ctttgagacg
+TRGT                       	attgtttttc TTTGTTTGTTTGTTTGTTTTT ctttgagacg
+atarva                     	attgtttttc TTTGTTTGTTTGTTTG..... ctttgagacg
+atarva (CHNG3_MIR7-2_flank)	attgtttttc ................TTTTT ctttgagacg
+expansionhunter            	attgtttttc TTTGTTTGTTTGTTTG..... ctttgagacg
+expansionhunter            	attgtttttc ................TTTTT ctttgagacg
+longTR                     	attgtttttc TTTGTTTGTTTGTTTG..... ctttgagacg
+straglr                    	attgtttttc TTTGTTTGTTTGTTTG..... ctttgagacg
+straglr (CHNG3_MIR7-2_T)   	attgtttttc ................TTTTT ctttgagacg
+stranger                   	attgtttttc TTTGTTTGTTTGTTTG..... ctttgagacg
+stranger (CHNG3_MIR7-2_T)  	attgtttttc ................TTTTT ctttgagacg
+strkit                     	attgtttttc TTTGTTTGTTTGTTTG..... ctttgagacg
+ucsc                       	attgtttttc TTTGTTTGTTTGTTTG..... ctttgagacg
 
 CPEO_POLG
-STRchive                	chr15	87088411	87088452	CTG
-TRGT                    	chr15	87088402	87088452	GCT,GTT,CTG
-atarva (CPEO_POLG_flank)	chr15	87088402	87088408	GCT
-atarva (CPEO_POLG_flank)	chr15	87088408	87088411	GTT
-atarva                  	chr15	87088411	87088452	GCT
-expansionhunter         	chr15	87088402	87088408	GCT
-expansionhunter         	chr15	87088408	87088411	GTT
-expansionhunter         	chr15	87088411	87088452	GCT
-longTR                  	chr15	87088411	87088452	CTG
-straglr (CPEO_POLG_GCT) 	chr15	87088402	87088408	GCT
-straglr (CPEO_POLG_GTT) 	chr15	87088408	87088411	GTT
-straglr                 	chr15	87088411	87088452	GCT
-stranger (CPEO_POLG_GCT)	chr15	87088402	87088408	GCT
-stranger (CPEO_POLG_GTT)	chr15	87088408	87088411	GTT
-stranger                	chr15	87088411	87088452	GCT
-strkit                  	chr15	87088411	87088452	CTG
-ucsc                    	chr15	87088411	87088452	CTG
-STRchive                	agcacttgcg .........GCTGCTGTTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTGC cgccgccgct
-TRGT                    	agcacttgcg GCTGCTGAGGCTGCTGTTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTGC cgccgccgct
-atarva (CPEO_POLG_flank)	agcacttgcg GCTGCT............................................ cgccgccgct
-atarva (CPEO_POLG_flank)	agcacttgcg ......GAG......................................... cgccgccgct
-atarva                  	agcacttgcg .........GCTGCTGTTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTGC cgccgccgct
-expansionhunter         	agcacttgcg GCTGCT............................................ cgccgccgct
-expansionhunter         	agcacttgcg ......GAG......................................... cgccgccgct
-expansionhunter         	agcacttgcg .........GCTGCTGTTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTGC cgccgccgct
-longTR                  	agcacttgcg .........GCTGCTGTTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTGC cgccgccgct
-straglr (CPEO_POLG_GCT) 	agcacttgcg GCTGCT............................................ cgccgccgct
-straglr (CPEO_POLG_GTT) 	agcacttgcg ......GAG......................................... cgccgccgct
-straglr                 	agcacttgcg .........GCTGCTGTTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTGC cgccgccgct
-stranger (CPEO_POLG_GCT)	agcacttgcg GCTGCT............................................ cgccgccgct
-stranger (CPEO_POLG_GTT)	agcacttgcg ......GAG......................................... cgccgccgct
-stranger                	agcacttgcg .........GCTGCTGTTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTGC cgccgccgct
-strkit                  	agcacttgcg .........GCTGCTGTTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTGC cgccgccgct
-ucsc                    	agcacttgcg .........GCTGCTGTTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTGC cgccgccgct
+STRchive                	chr15	87088421	87088451	CTG
+TRGT                    	chr15	87088412	87088451	CTG
+atarva (CPEO_POLG_flank)	chr15	87088412	87088418	CTG
+atarva                  	chr15	87088421	87088451	CTG
+expansionhunter         	chr15	87088412	87088418	CTG
+expansionhunter         	chr15	87088421	87088451	CTG
+longTR                  	chr15	87088421	87088451	CTG
+straglr (CPEO_POLG_CTG) 	chr15	87088412	87088418	CTG
+straglr                 	chr15	87088421	87088451	CTG
+stranger (CPEO_POLG_CTG)	chr15	87088412	87088418	CTG
+stranger                	chr15	87088421	87088451	CTG
+strkit                  	chr15	87088421	87088451	CTG
+ucsc                    	chr15	87088421	87088451	CTG
+STRchive                	gctgctgagg .........CTGCTGCTGCTGCTGCTGCTGCTGCTGCTG ccgccgccgc
+TRGT                    	gctgctgagg CTGCTGTTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTG ccgccgccgc
+atarva (CPEO_POLG_flank)	gctgctgagg CTGCTG................................. ccgccgccgc
+atarva                  	gctgctgagg .........CTGCTGCTGCTGCTGCTGCTGCTGCTGCTG ccgccgccgc
+expansionhunter         	gctgctgagg CTGCTG................................. ccgccgccgc
+expansionhunter         	gctgctgagg .........CTGCTGCTGCTGCTGCTGCTGCTGCTGCTG ccgccgccgc
+longTR                  	gctgctgagg .........CTGCTGCTGCTGCTGCTGCTGCTGCTGCTG ccgccgccgc
+straglr (CPEO_POLG_CTG) 	gctgctgagg CTGCTG................................. ccgccgccgc
+straglr                 	gctgctgagg .........CTGCTGCTGCTGCTGCTGCTGCTGCTGCTG ccgccgccgc
+stranger (CPEO_POLG_CTG)	gctgctgagg CTGCTG................................. ccgccgccgc
+stranger                	gctgctgagg .........CTGCTGCTGCTGCTGCTGCTGCTGCTGCTG ccgccgccgc
+strkit                  	gctgctgagg .........CTGCTGCTGCTGCTGCTGCTGCTGCTGCTG ccgccgccgc
+ucsc                    	gctgctgagg .........CTGCTGCTGCTGCTGCTGCTGCTGCTGCTG ccgccgccgc
 
 DBQD2_XYLT1
 STRchive       	chr16	17477909	17478002	CCG
@@ -1609,24 +1617,32 @@ strkit                	aacgaactgt TTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCT
 ucsc                  	aacgaactgt TTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTCTTC........ ggcagaggtg
 
 SBMA_AR
-STRchive       	chrX	65975147	65975250	CAG
-TRGT           	chrX	65975147	65975250	CAG
-atarva         	chrX	65975147	65975250	CAG
-expansionhunter	chrX	65975147	65975250	CAG
-longTR         	chrX	65975147	65975250	CAG
-straglr        	chrX	65975147	65975250	CAG
-stranger       	chrX	65975147	65975250	CAG
-strkit         	chrX	65975147	65975250	CAG
-ucsc           	chrX	65975147	65975250	CAG
-STRchive       	tgctgctgct GCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAAGAGACTAGCCCCAGGCAGCAGCAGCAGCAGCAG ggtgaggatg
-TRGT           	tgctgctgct GCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAAGAGACTAGCCCCAGGCAGCAGCAGCAGCAGCAG ggtgaggatg
-atarva         	tgctgctgct GCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAAGAGACTAGCCCCAGGCAGCAGCAGCAGCAGCAG ggtgaggatg
-expansionhunter	tgctgctgct GCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAAGAGACTAGCCCCAGGCAGCAGCAGCAGCAGCAG ggtgaggatg
-longTR         	tgctgctgct GCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAAGAGACTAGCCCCAGGCAGCAGCAGCAGCAGCAG ggtgaggatg
-straglr        	tgctgctgct GCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAAGAGACTAGCCCCAGGCAGCAGCAGCAGCAGCAG ggtgaggatg
-stranger       	tgctgctgct GCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAAGAGACTAGCCCCAGGCAGCAGCAGCAGCAGCAG ggtgaggatg
-strkit         	tgctgctgct GCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAAGAGACTAGCCCCAGGCAGCAGCAGCAGCAGCAG ggtgaggatg
-ucsc           	tgctgctgct GCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAAGAGACTAGCCCCAGGCAGCAGCAGCAGCAGCAG ggtgaggatg
+STRchive              	chrX	65975148	65975214	CAG
+TRGT                  	chrX	65975148	65975250	CAG
+atarva                	chrX	65975148	65975214	CAG
+atarva (SBMA_AR_flank)	chrX	65975232	65975250	CAG
+expansionhunter       	chrX	65975148	65975214	CAG
+expansionhunter       	chrX	65975232	65975250	CAG
+longTR                	chrX	65975148	65975214	CAG
+straglr               	chrX	65975148	65975214	CAG
+straglr (SBMA_AR_CAG) 	chrX	65975232	65975250	CAG
+stranger              	chrX	65975148	65975214	CAG
+stranger (SBMA_AR_CAG)	chrX	65975232	65975250	CAG
+strkit                	chrX	65975148	65975214	CAG
+ucsc                  	chrX	65975148	65975214	CAG
+STRchive              	gctgctgctg CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG.................................... ggtgaggatg
+TRGT                  	gctgctgctg CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAAGAGACTAGCCCCAGGCAGCAGCAGCAGCAGCAG ggtgaggatg
+atarva                	gctgctgctg CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG.................................... ggtgaggatg
+atarva (SBMA_AR_flank)	gctgctgctg ....................................................................................CAGCAGCAGCAGCAGCAG ggtgaggatg
+expansionhunter       	gctgctgctg CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG.................................... ggtgaggatg
+expansionhunter       	gctgctgctg ....................................................................................CAGCAGCAGCAGCAGCAG ggtgaggatg
+longTR                	gctgctgctg CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG.................................... ggtgaggatg
+straglr               	gctgctgctg CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG.................................... ggtgaggatg
+straglr (SBMA_AR_CAG) 	gctgctgctg ....................................................................................CAGCAGCAGCAGCAGCAG ggtgaggatg
+stranger              	gctgctgctg CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG.................................... ggtgaggatg
+stranger (SBMA_AR_CAG)	gctgctgctg ....................................................................................CAGCAGCAGCAGCAGCAG ggtgaggatg
+strkit                	gctgctgctg CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG.................................... ggtgaggatg
+ucsc                  	gctgctgctg CAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAGCAG.................................... ggtgaggatg
 
 XDP_TAF1
 STRchive       	chrX	69887153	69887230	AGAGGG

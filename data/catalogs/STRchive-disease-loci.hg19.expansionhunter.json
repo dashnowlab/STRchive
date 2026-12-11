@@ -68,13 +68,13 @@
 {
   "LocusId": "DM2_CNBP",
   "LocusStructure": "(CAGG)*(CAGA)*(CA)*",
-  "ReferenceRegion": ["chr3:128891419-128891499", "chr3:128891499-128891539", "chr3:128891539-128891577"],
+  "ReferenceRegion": ["chr3:128891419-128891499", "chr3:128891499-128891539", "chr3:128891539-128891575"],
   "VariantType": ["Repeat", "Repeat", "Repeat"]
 },
 {
   "LocusId": "BPES_FOXL2",
   "LocusStructure": "(NGC)*",
-  "ReferenceRegion": "chr3:138664861-138664904",
+  "ReferenceRegion": "chr3:138664862-138664904",
   "VariantType": "Repeat"
 },
 {
@@ -98,7 +98,7 @@
 {
   "LocusId": "CCHS_PHOX2B",
   "LocusStructure": "(NGC)*",
-  "ReferenceRegion": "chr4:41747989-41748049",
+  "ReferenceRegion": "chr4:41747988-41748048",
   "VariantType": "Repeat"
 },
 {
@@ -146,7 +146,7 @@
 {
   "LocusId": "SCA17_TBP",
   "LocusStructure": "(CAG)*",
-  "ReferenceRegion": "chr6:170870994-170871105",
+  "ReferenceRegion": "chr6:170870995-170871109",
   "VariantType": "Repeat"
 },
 {
@@ -200,7 +200,7 @@
 {
   "LocusId": "HSAN-VIII_PRDM12",
   "LocusStructure": "(CCG)*",
-  "ReferenceRegion": "chr9:133556992-133557028",
+  "ReferenceRegion": "chr9:133556993-133557029",
   "VariantType": "Repeat"
 },
 {
@@ -224,7 +224,7 @@
 {
   "LocusId": "DRPLA_ATN1",
   "LocusStructure": "(CAG)*",
-  "ReferenceRegion": "chr12:7045879-7045938",
+  "ReferenceRegion": "chr12:7045879-7045936",
   "VariantType": "Repeat"
 },
 {
@@ -254,13 +254,13 @@
 {
   "LocusId": "SCA8_ATXN8OS",
   "LocusStructure": "(CTA)*(CTG)*",
-  "ReferenceRegion": ["chr13:70713485-70713515", "chr13:70713515-70713561"],
+  "ReferenceRegion": ["chr13:70713485-70713515", "chr13:70713515-70713560"],
   "VariantType": ["Repeat", "Repeat"]
 },
 {
   "LocusId": "HPE5_ZIC2",
   "LocusStructure": "(GCN)*",
-  "ReferenceRegion": "chr13:100637702-100637748",
+  "ReferenceRegion": "chr13:100637702-100637747",
   "VariantType": "Repeat"
 },
 {
@@ -272,7 +272,7 @@
 {
   "LocusId": "OPMD_PABPN1",
   "LocusStructure": "(GCN)*",
-  "ReferenceRegion": "chr14:23790681-23790712",
+  "ReferenceRegion": "chr14:23790681-23790711",
   "VariantType": "Repeat"
 },
 {
@@ -289,21 +289,21 @@
 },
 {
   "LocusId": "aFTLD-U_GOLGA8A",
-  "LocusStructure": "(CT)*",
-  "ReferenceRegion": "chr15:34711626-34711652",
-  "VariantType": "Repeat"
+  "LocusStructure": "(CT)*(T)*",
+  "ReferenceRegion": ["chr15:34711625-34711649", "chr15:34711649-34711657"],
+  "VariantType": ["Repeat", "Repeat"]
 },
 {
   "LocusId": "CHNG3_MIR7-2",
-  "LocusStructure": "(GTTT)*",
-  "ReferenceRegion": "chr15:89112664-89112683",
-  "VariantType": "Repeat"
+  "LocusStructure": "(GTTT)*(T)*",
+  "ReferenceRegion": ["chr15:89112664-89112680", "chr15:89112680-89112685"],
+  "VariantType": ["Repeat", "Repeat"]
 },
 {
   "LocusId": "CPEO_POLG",
-  "LocusStructure": "(GCT)*(GTT)*(GCT)*",
-  "ReferenceRegion": ["chr15:89876810-89876816", "chr15:89876816-89876819", "chr15:89876819-89876860"],
-  "VariantType": ["Repeat", "Repeat", "Repeat"]
+  "LocusStructure": "(CTG)*TTG(CTG)*",
+  "ReferenceRegion": ["chr15:89876820-89876826", "chr15:89876829-89876859"],
+  "VariantType": ["Repeat", "Repeat"]
 },
 {
   "LocusId": "DBQD2_XYLT1",
@@ -457,9 +457,9 @@
 },
 {
   "LocusId": "SBMA_AR",
-  "LocusStructure": "(CAG)*",
-  "ReferenceRegion": "chrX:66765158-66765261",
-  "VariantType": "Repeat"
+  "LocusStructure": "(CAG)*CAAGAGACTAGCCCCAGG(CAG)*",
+  "ReferenceRegion": ["chrX:66765159-66765225", "chrX:66765243-66765261"],
+  "VariantType": ["Repeat", "Repeat"]
 },
 {
   "LocusId": "XDP_TAF1",
