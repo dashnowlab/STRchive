@@ -3890,12 +3890,12 @@
   "gene": "POLG",
   "evidence": ["Disputed"],
   "chrom": "chr15",
-  "start_hg38": 89333588,
-  "stop_hg38": 89333629,
-  "start_hg19": 89876819,
-  "stop_hg19": 89876860,
-  "start_t2t": 87088411,
-  "stop_t2t": 87088452,
+  "start_hg38": 89333598,
+  "stop_hg38": 89333628,
+  "start_hg19": 89876829,
+  "stop_hg19": 89876859,
+  "start_t2t": 87088421,
+  "stop_t2t": 87088451,
   "disease": "Progressive external ophthalmoplegia, Parkinson's disease",
   "inheritance": [],
   "association_type": ["Mendelian", "Risk", "Modifier"],
@@ -3926,17 +3926,17 @@
   "interruption_gene_orientation": [],
   "locus_structure": [
   {
-    "motif": "GCT",
+    "motif": "CTG",
     "count": 2,
     "type": "flank_repeat"
   },
   {
-    "motif": "GTT",
+    "motif": "TTG",
     "count": 1,
-    "type": "flank_repeat"
+    "type": "flank_sequence"
   },
   {
-    "motif": "GCT",
+    "motif": "CTG",
     "count": null,
     "type": "pathogenic_repeat"
   }],
