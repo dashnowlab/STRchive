@@ -28,7 +28,7 @@
     "offset": -0.3,
     "orientation": "h",
     "width": 0.6,
-    "x": [0, 0, 4085, 3804, 0, 0, 246, 0, 945, 0, 0, 129, 0, 0, 417, 0, 201, 480, 465, 0, 0, 0, 0, 0, 0, 0, 0, 60, 188, 0, 0, 0, 0, 0, 60, 0, 0, 81, 36, 42, 0, 63, 0, 27, 30, 42, 0, 21, 33, 54, 0, 30, 0, 6, 3, 21, 24, 15, 12, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "x": [0, 0, 4085, 3804, 0, 0, 246, 0, 945, 0, 0, 129, 0, 0, 417, 0, 201, 480, 465, 0, 0, 0, 0, 0, 0, 0, 0, 60, 188, 0, 0, 0, 0, 0, 60, 0, 0, 81, 36, 42, 0, 63, 0, 27, 30, 42, 0, 21, 33, 54, 0, 30, 0, 6, 3, 24, 24, 15, 12, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
     "y": ["FAME6", "FAME4", "SCA10", "SCA36", "MRUPAV", "FAME3", "EPM, DEE", "GDPAG", "CANVAS", "FRAXG", "FAME2", "FRA7A", "CPUM", "NME", "SCA27B", "FRA2A", "FRA12A", "FRAXE", "FXS, FXTAS, POF1", "OPDM", "SCA31", "FAME1", "OPML1", "aFTLD-U", "EPM1", "OPDM4", "OPDM5", "JBS", "DM2", "FAME7", "RCPS", "OPDM", "OPDM2", "DBQD2, BSS", "SCA8", "SCA", "XDP", "NIID", "FTDALS1", "SCA3, MJD", "DMD", "FRDA", "SCA37", "SCA12", "FECD3", "DM1", "OPDM1", "SCA17", "DRPLA", "SCA4", "SCA51", "HDL2", "CJD", "SCA1", "SBMA", "SCA7", "HD", "SCA2", "CCHS", "TOF", "HPE5", "HFG-I", "HFG-III", "SPD1", "XLID, PHPX", "SCA6", "PRTS", "CCD", "HFG-II", "HSAN-VIII", "EIEE1", "BPES", "FAME8", "OPMD", "VACTERLX", "ALS", "EDM1, PSACH", "CHNG3", "CPEO", "HMNR7"],
     "type": "bar"
   },
@@ -980,7 +980,7 @@
     },
     "mode": "lines",
     "showlegend": false,
-    "x": [105, 111],
+    "x": [108, 111],
     "y": ["SCA7", "SCA7"],
     "type": "scatter"
   },
