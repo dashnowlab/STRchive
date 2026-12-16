@@ -4530,6 +4530,11 @@
     "type": "flank_repeat"
   },
   {
+    "motif": "GAG",
+    "count": 1,
+    "type": "flank_sequence"
+  },
+  {
     "motif": "GCN",
     "count": null,
     "type": "pathogenic_repeat"
