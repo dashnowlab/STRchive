@@ -470,7 +470,10 @@
     "benign_min": {
       "section": "Alleles",
       "title": "Benign Min",
-      "description": "Minimum number of repeats in the benign (normal) range",
+      "description": "Deprecated: use ranges. Generated from ranges by check-loci.py, so do not edit. Kept until all consumers read ranges. Minimum number of repeats in the benign (normal) range.",
+      "deprecated": true,
+      "auto_generated": true,
+      "hide": true,
       "type": ["integer", "null"],
       "minimum": 0,
       "less_than": "benign_max"
@@ -478,7 +481,10 @@
     "benign_max": {
       "section": "Alleles",
       "title": "Benign Max",
-      "description": "Maximum number of repeats in the benign (normal) range",
+      "description": "Deprecated: use ranges. Generated from ranges by check-loci.py, so do not edit. Kept until all consumers read ranges. Maximum number of repeats in the benign (normal) range.",
+      "deprecated": true,
+      "auto_generated": true,
+      "hide": true,
       "type": ["integer", "null"],
       "minimum": 0,
       "greater_than": "benign_min"
@@ -486,7 +492,10 @@
     "intermediate_min": {
       "section": "Alleles",
       "title": "Intermediate Min",
-      "description": "Minimum number of repeats in the intermediate range",
+      "description": "Deprecated: use ranges. Generated from ranges by check-loci.py, so do not edit. Kept until all consumers read ranges. Minimum number of repeats in the intermediate range.",
+      "deprecated": true,
+      "auto_generated": true,
+      "hide": true,
       "type": ["integer", "null"],
       "minimum": 0,
       "less_than": "intermediate_max"
@@ -494,7 +503,10 @@
     "intermediate_max": {
       "section": "Alleles",
       "title": "Intermediate Max",
-      "description": "Maximum number of repeats in the intermediate range",
+      "description": "Deprecated: use ranges. Generated from ranges by check-loci.py, so do not edit. Kept until all consumers read ranges. Maximum number of repeats in the intermediate range.",
+      "deprecated": true,
+      "auto_generated": true,
+      "hide": true,
       "type": ["integer", "null"],
       "minimum": 0,
       "greater_than": "intermediate_min"
@@ -502,7 +514,10 @@
     "pathogenic_min": {
       "section": "Alleles",
       "title": "Pathogenic Min",
-      "description": "Minimum number of repeats in the pathogenic range",
+      "description": "Deprecated: use ranges. Generated from ranges by check-loci.py, so do not edit. Kept until all consumers read ranges. Minimum number of repeats in the pathogenic range.",
+      "deprecated": true,
+      "auto_generated": true,
+      "hide": true,
       "type": ["integer", "null"],
       "minimum": 0,
       "less_than": "pathogenic_max"
@@ -510,10 +525,113 @@
     "pathogenic_max": {
       "section": "Alleles",
       "title": "Pathogenic Max",
-      "description": "Maximum number of repeats in the pathogenic range",
+      "description": "Deprecated: use ranges. Generated from ranges by check-loci.py, so do not edit. Kept until all consumers read ranges. Maximum number of repeats in the pathogenic range.",
+      "deprecated": true,
+      "auto_generated": true,
+      "hide": true,
       "type": ["integer", "null"],
       "minimum": 0,
       "greater_than": "pathogenic_min"
+    },
+    "ranges": {
+      "section": "Alleles",
+      "title": "Allele Ranges",
+      "description": "Allele length ranges (in whole motifs, inclusive) and how each is classified. Declare a range only where data supports it; gaps are allowed. Ranges for the same motif may overlap only across frameworks (e.g. Benign and Risk), between Pathogenic ranges for different phenotypes, or between Premutation and Pathogenic. Benign and Pathogenic with the same motif must not overlap.",
+      "type": "array",
+      "items": {
+        "title": "",
+        "type": "object",
+        "properties": {
+          "framework": {
+            "title": "Framework",
+            "description": "Classification scheme this range belongs to",
+            "type": "string",
+            "enum": ["Mendelian", "Risk", "Modifier"],
+            "enum_descriptions": {
+              "Mendelian": "Allele-size scale for a causal relationship, where the repeat variant is sufficient to cause disease",
+              "Risk": "The repeat variant is a risk factor for the disease but not sufficient to cause it on its own (ClinGen risk-allele framework)",
+              "Modifier": "The repeat variant modifies a disease caused by another variant, e.g. by affecting age at onset or severity"
+            }
+          },
+          "allele_class": {
+            "title": "Allele Class",
+            "description": "Classification of alleles whose length falls in this range, as reported in the literature. Mendelian ranges use Benign, Intermediate, Premutation or Pathogenic. Risk ranges use Risk and Modifier ranges use Modifier. Any framework may use Benign.",
+            "type": "string",
+            "enum": ["Benign", "Intermediate", "Premutation", "Pathogenic", "Risk", "Modifier"],
+            "enum_descriptions": {
+              "Benign": "Not associated with disease. Keep phenotype null and name the disease(s) in details.",
+              "Intermediate": "Typically between the benign and pathogenic ranges, with uncertain or variable significance. May include alleles that are unstable on transmission, have reduced penetrance, or have unclear classification. Also called gray zone.",
+              "Premutation": "Typically has no phenotype of its own, but may expand into the pathogenic range on transmission.",
+              "Pathogenic": "Causes the listed phenotype(s)",
+              "Risk": "Raises the risk of the listed phenotype(s), but is not sufficient to cause disease on its own",
+              "Modifier": "Modifies the listed phenotype(s) when caused by another variant, e.g. age at onset or severity"
+            }
+          },
+          "penetrance": {
+            "title": "Penetrance",
+            "description": "Penetrance of alleles in this range, for Pathogenic ranges. Null if not reported, and for other classes. If null, the range is assumed to be fully penetrant.",
+            "type": ["string", "null"],
+            "enum": ["Full", "Reduced", null],
+            "enum_descriptions": {
+              "Full": "Alleles in this range are expected to cause the phenotype",
+              "Reduced": "Alleles in this range cause the phenotype in some but not all carriers"
+            }
+          },
+          "inheritance": {
+            "title": "Inheritance",
+            "description": "Usually null, meaning the range follows the locus inheritance. Set it only when this range's inheritance differs from the locus. For example, ATXN2 is AD, but 31 repeats cause SCA2 only when homozygous, so that range is AR.",
+            "type": ["array", "null"],
+            "uniqueItems": true,
+            "minItems": 1,
+            "items": {
+              "title": "",
+              "type": "string",
+              "enum": ["AD", "AR", "XLR", "XLD", "XD", "XR", "MT"]
+            }
+          },
+          "motif": {
+            "title": "Motif",
+            "description": "Motif(s) counted by this range, in the + reference orientation",
+            "type": "array",
+            "uniqueItems": true,
+            "minItems": 1,
+            "items": {
+              "title": "",
+              "type": "string",
+              "pattern": "^[ACGTN]+$"
+            }
+          },
+          "phenotype": {
+            "title": "Phenotype",
+            "description": "Phenotype(s) this range causes, raises the risk of, or modifies. For a Modifier range, name the disease being modified. Null for Benign, Intermediate and Premutation ranges.",
+            "type": ["array", "null"],
+            "uniqueItems": true,
+            "items": {
+              "title": "",
+              "type": "string"
+            }
+          },
+          "range": {
+            "title": "Range",
+            "description": "[min, max] in whole motifs, inclusive. Use the smallest and largest observed sizes. A null value indicates the range is not bounded on that end.",
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "title": "",
+              "type": ["integer", "null"],
+              "minimum": 0
+            }
+          },
+          "details": {
+            "title": "Details",
+            "description": "Free text, with citations in the form [@pmid:12345].",
+            "type": "string"
+          }
+        },
+        "required": ["framework", "allele_class", "penetrance", "inheritance", "motif", "phenotype", "range", "details"],
+        "additionalProperties": false
+      }
     },
     "motif_len": {
       "section": "Alleles",
@@ -833,6 +951,7 @@
     "intermediate_max",
     "pathogenic_min",
     "pathogenic_max",
+    "ranges",
     "motif_len",
     "ref_copies",
     "novel",
