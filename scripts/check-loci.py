@@ -572,7 +572,7 @@ def main(json_fname, json_schema = None, curations_json = None, out_json = None,
         if range_errors:
             for error in range_errors:
                 sys.stderr.write(f"ERROR: {error}\n")
-             sys.exit(1)
+            sys.exit(1)
         
         # Write JSON file
         with open(out_json, 'w') as out_json_file:
