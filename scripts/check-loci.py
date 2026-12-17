@@ -478,7 +478,7 @@ def derive_flat_ranges(record):
     Records without `ranges` are left unchanged.
 
     Rules:
-    - Only rows that count the first pathogenic motif, and that follow the locus inheritance (inheritance null).
+    - Only rows that count the first pathogenic motif.
     - benign: span of Benign rows.
     - intermediate: span of Intermediate and Premutation rows.
     - pathogenic: span of Mendelian Pathogenic rows (any penetrance) for the main disease
@@ -490,7 +490,7 @@ def derive_flat_ranges(record):
     Returns:
         record (dict): the record with the six flat range fields set
 
-    >>> row = lambda cls, rng, motif=['CGG'], pheno=None, fw='Mendelian', inh=None: {'framework': fw, 'allele_class': cls, 'penetrance': None, 'inheritance': inh, 'motif': motif, 'phenotype': pheno, 'range': rng}
+    >>> row = lambda cls, rng, motif=['CGG'], pheno=None, fw='Mendelian': {'framework': fw, 'allele_class': cls, 'penetrance': None, 'motif': motif, 'phenotype': pheno, 'range': rng}
     >>> flat = lambda r: [r[k] for k in ('benign_min', 'benign_max', 'intermediate_min', 'intermediate_max', 'pathogenic_min', 'pathogenic_max')]
 
     FMR1: premutation phenotypes are left out; Intermediate and Premutation are combined.
@@ -501,10 +501,10 @@ def derive_flat_ranges(record):
     >>> flat(derive_flat_ranges(fmr1))
     [5, 44, 45, 200, 201, 2000]
 
-    ATXN2: the recessive-only row is left out; reduced penetrance is included.
+    ATXN2: reduced penetrance is included.
     >>> atxn2 = {'disease_id': 'SCA2', 'pathogenic_motif_reference_orientation': ['CTG'], 'ranges': [
-    ...     row('Benign', [14, 28], motif=['CTG']), row('Pathogenic', [31, 31], motif=['CTG'], pheno=['SCA2'], inh=['AR']),
-    ...     row('Pathogenic', [33, 34], motif=['CTG'], pheno=['SCA2']), row('Pathogenic', [35, 500], motif=['CTG'], pheno=['SCA2'])]}
+    ...     row('Benign', [14, 28], motif=['CTG']), row('Pathogenic', [33, 34], motif=['CTG'], pheno=['SCA2']),
+    ...     row('Pathogenic', [35, 500], motif=['CTG'], pheno=['SCA2'])]}
     >>> flat(derive_flat_ranges(atxn2))
     [14, 28, None, None, 33, 500]
 
@@ -529,8 +529,7 @@ def derive_flat_ranges(record):
         return record
     motifs = record.get('pathogenic_motif_reference_orientation') or []
     main_motif = motifs[0] if motifs else None
-    rows = [r for r in ranges
-            if (main_motif is None or main_motif in r['motif']) and r.get('inheritance') is None]
+    rows = [r for r in ranges if main_motif is None or main_motif in r['motif']]
 
     benign = range_span([r for r in rows if r['allele_class'] == 'Benign'])
     intermediate = range_span([r for r in rows if r['allele_class'] in ('Intermediate', 'Premutation')])

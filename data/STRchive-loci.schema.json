@@ -541,6 +541,7 @@
       "items": {
         "title": "",
         "type": "object",
+        "columns": 3,
         "properties": {
           "framework": {
             "title": "Framework",
@@ -577,18 +578,6 @@
               "Reduced": "Alleles in this range cause the phenotype in some but not all carriers"
             }
           },
-          "inheritance": {
-            "title": "Inheritance",
-            "description": "Usually null, meaning the range follows the locus inheritance. Set it only when this range's inheritance differs from the locus. For example, ATXN2 is AD, but 31 repeats cause SCA2 only when homozygous, so that range is AR.",
-            "type": ["array", "null"],
-            "uniqueItems": true,
-            "minItems": 1,
-            "items": {
-              "title": "",
-              "type": "string",
-              "enum": ["AD", "AR", "XLR", "XLD", "XD", "XR", "MT"]
-            }
-          },
           "motif": {
             "title": "Motif",
             "description": "Motif(s) counted by this range, in the + reference orientation",
@@ -617,6 +606,7 @@
             "type": "array",
             "minItems": 2,
             "maxItems": 2,
+            "item_titles": ["Min", "Max"],
             "items": {
               "title": "",
               "type": ["integer", "null"],
@@ -626,10 +616,11 @@
           "details": {
             "title": "Details",
             "description": "Free text, with citations in the form [@pmid:12345].",
-            "type": "string"
+            "type": "string",
+            "multiline": true
           }
         },
-        "required": ["framework", "allele_class", "penetrance", "inheritance", "motif", "phenotype", "range", "details"],
+        "required": ["framework", "allele_class", "penetrance", "motif", "phenotype", "range", "details"],
         "additionalProperties": false
       }
     },

@@ -443,11 +443,7 @@ const title = `Locus ${locus.id.replaceAll("_", " ")}`;
           <IconRulerMeasure />
           Ranges
         </strong>
-        <Ranges
-          client:load
-          ranges={locus.ranges}
-          inheritance={locus.inheritance}
-        />
+        <Ranges client:load ranges={locus.ranges} />
       </div>
 
       <!-- benign -->
