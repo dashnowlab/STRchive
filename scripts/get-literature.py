@@ -24,7 +24,7 @@ SYNONYM_MAX_AGE_DAYS = float(os.environ.get("STRCHIVE_SYNONYM_MAX_AGE_DAYS", 180
 
 # Locus fields that can have citation markers
 REF_FIELDS = ["age_onset", "mechanism_detail", "details", "prevalence_details",
-              "year", "disease_description", "detection"]
+              "year", "disease_description", "detection", "ranges"]
 
 # Synonyms to exclude
 EXCLUDED_SYNONYMS = ["B37", "MHP", "MED", "DM", "DM1", "FA", "GAC", "SPD",

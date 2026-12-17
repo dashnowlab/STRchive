@@ -12,14 +12,18 @@ def parse_args():
     return args
 
 def ranges_overlap(a, b):
-    """True if two [min, max] ranges share any repeat count. A null max is unbounded.
+    """True if two [min, max] ranges share any repeat count. A null min or max is unbounded.
 
     >>> ranges_overlap([5, 30], [31, 40]), ranges_overlap([5, 30], [30, 40]), ranges_overlap([5, 30], [10, None])
     (False, True, True)
+    >>> ranges_overlap([None, 32], [73, 164]), ranges_overlap([None, 32], [30, None])
+    (False, True)
     """
+    a_min = float("-inf") if a[0] is None else a[0]
+    b_min = float("-inf") if b[0] is None else b[0]
     a_max = float("inf") if a[1] is None else a[1]
     b_max = float("inf") if b[1] is None else b[1]
-    return max(a[0], b[0]) <= min(a_max, b_max)
+    return max(a_min, b_min) <= min(a_max, b_max)
 
 def check_range_overlaps(locus):
     """Check that Benign and Pathogenic rows counting the same motif don't overlap.

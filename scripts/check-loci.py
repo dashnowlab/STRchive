@@ -456,18 +456,21 @@ def range_span(rows):
     Args:
         rows (list): range rows from a locus's `ranges`
     Returns:
-        list: [smallest min, largest max] across the rows (max None if any is unbounded), or [None, None] if no rows
+        list: [smallest min, largest max] across the rows (None at either end if any row is unbounded there), or [None, None] if no rows
     >>> range_span([{'range': [5, 30]}, {'range': [31, 40]}])
     [5, 40]
     >>> range_span([{'range': [600, None]}, {'range': [400, 2750]}])
     [400, None]
+    >>> range_span([{'range': [None, 32]}, {'range': [12, 200]}])
+    [None, 200]
     >>> range_span([])
     [None, None]
     """
     if not rows:
         return [None, None]
+    mins = [r['range'][0] for r in rows]
     maxes = [r['range'][1] for r in rows]
-    return [min(r['range'][0] for r in rows), None if None in maxes else max(maxes)]
+    return [None if None in mins else min(mins), None if None in maxes else max(maxes)]
 
 def derive_flat_ranges(record):
     """
