@@ -1,4 +1,168 @@
 
+PMID- 42840349
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20261007
+LR  - 20261008
+IS  - 2631-9268 (Electronic)
+IS  - 2631-9268 (Linking)
+VI  - 8
+IP  - 4
+DP  - 2026 Dec
+TI  - Nanopore sequencing combined with adaptive sampling and NanoExpansion enables 
+      accurate characterization of repeat expansion disorders.
+PG  - lqag117
+LID - 10.1093/nargab/lqag117 [doi]
+LID - lqag117
+AB  - Expansion repeat disorders are caused by abnormal expansions of short tandem 
+      repeats (STRs). We evaluated targeted long-read nanopore sequencing for 
+      comprehensive characterization of STR expansions in 132 participants, including 
+      patients with myotonic dystrophy type 1 (DM1, n = 51) and DM2 (n = 3) already 
+      characterized by Southern blot, C9orf72-associated amyotrophic lateral sclerosis 
+      (ALS n = 11) evaluated by repeat primed polymerase chain reaction (RP-PCR; 
+      validation group), suspected spinocerebellar ataxia (SCA, n = 46), cerebellar 
+      ataxia with neuropathy and vestibular areflexia syndrome (CANVAS; n = 13), 
+      Huntington's disease (1), Kennedy disease (1), Friedreich ataxia (FRDA, 2), and 4 
+      healthy controls (test group). Native DNA was sequenced using adaptive sampling 
+      (AS) on Oxford Nanopore GridION or PromethION-2Solo platforms. Long-PCR 
+      sequencing was performed for comparison. We also developed NanoExpansion, a 
+      Python-based tool for sizing expanded alleles and detecting sequence 
+      interruptions. We correctly characterized all DM1, DM2, ALS, FRDA, Huntington's 
+      disease, and Kennedy disease cases, and identified eight SCA27B, two SCA37, three 
+      SCA31, one SCA3, and nine CANVAS cases. Compared with the AS approach, long-PCR 
+      underestimated alleles exceeding 800 repeats. Repeat interruptions were detected 
+      in 27/51 (52.9%) DM1 cases and 1/10 (10%) ALS, but not in CANVAS, FRDA, 
+      Huntington's disease, Kennedy disease, or SCA cases. This integrated sequencing 
+      analysis pipeline provides accurate, comprehensive characterization of repeat 
+      expansion disorders and has the potential to improve routine genetic diagnosis.
+CI  - (c) The Author(s) 2026. Published by Oxford University Press.
+FAU - Morandi, Luca
+AU  - Morandi L
+AUID- ORCID: 0000-0002-3810-9760
+AD  - IRCCS Istituto delle Scienze Neurologiche di Bologna, Bologna, 40139, Italy.
+AD  - Functional and Molecular Neuroimaging Unit, Bellaria Hospital, Department of 
+      Biomedical and Neuromotor Sciences, University of Bologna, Bologna, 40126, Italy.
+FAU - Casadei, Francesco
+AU  - Casadei F
+AUID- ORCID: 0009-0006-0789-546X
+AD  - IRCCS Istituto delle Scienze Neurologiche di Bologna, Bologna, 40139, Italy.
+FAU - De Fanti, Sara
+AU  - De Fanti S
+AD  - IRCCS Istituto delle Scienze Neurologiche di Bologna, Bologna, 40139, Italy.
+FAU - Bonan, Luigi
+AU  - Bonan L
+AD  - IRCCS Istituto delle Scienze Neurologiche di Bologna, Bologna, 40139, Italy.
+FAU - Ravaioli, Francesco
+AU  - Ravaioli F
+AUID- ORCID: 0000-0001-6976-8489
+AD  - IRCCS Istituto delle Scienze Neurologiche di Bologna, Bologna, 40139, Italy.
+FAU - Palombo, Flavia
+AU  - Palombo F
+AD  - IRCCS Istituto delle Scienze Neurologiche di Bologna, Programma di Neurogenetica, 
+      Bologna, 40139, Italy.
+FAU - Fiorentino, Alessia
+AU  - Fiorentino A
+AD  - IRCCS Istituto delle Scienze Neurologiche di Bologna, Programma di Neurogenetica, 
+      Bologna, 40139, Italy.
+FAU - de Pasqua, Silvia
+AU  - de Pasqua S
+AD  - IRCCS Istituto delle Scienze Neurologiche di Bologna, Bologna, 40139, Italy.
+FAU - Vacchiano, Veria
+AU  - Vacchiano V
+AD  - IRCCS Istituto delle Scienze Neurologiche di Bologna, Bologna, 40139, Italy.
+FAU - Avoni, Patrizia
+AU  - Avoni P
+AD  - IRCCS Istituto delle Scienze Neurologiche di Bologna, Bologna, 40139, Italy.
+AD  - Department of Biomedical and Neuromotor Sciences, University of Bologna, Bologna, 
+      40126, Italy.
+FAU - Rizzo, Giovanni
+AU  - Rizzo G
+AUID- ORCID: 0000-0002-9718-2044
+AD  - IRCCS Istituto delle Scienze Neurologiche di Bologna, Bologna, 40139, Italy.
+FAU - Capellari, Sabina
+AU  - Capellari S
+AUID- ORCID: 0000-0003-1631-1439
+AD  - IRCCS Istituto delle Scienze Neurologiche di Bologna, Bologna, 40139, Italy.
+AD  - Department of Biomedical and Neuromotor Sciences, University of Bologna, Bologna, 
+      40126, Italy.
+FAU - Ruggeri, Edoardo
+AU  - Ruggeri E
+AD  - IRCCS Istituto delle Scienze Neurologiche di Bologna, Bologna, 40139, Italy.
+FAU - Donadio, Vincenzo
+AU  - Donadio V
+AUID- ORCID: 0000-0001-9776-7715
+AD  - IRCCS Istituto delle Scienze Neurologiche di Bologna, Bologna, 40139, Italy.
+AD  - Department of Biomedical and Neuromotor Sciences, University of Bologna, Bologna, 
+      40126, Italy.
+FAU - Castellani, Gastone
+AU  - Castellani G
+AD  - Department of Medical and Surgical Sciences, University of Bologna, Bologna, 
+      40126, Italy.
+AD  - IRCCS Azienda Ospedaliero - Universitaria di Bologna, Bologna, 40138, Italy.
+FAU - Bacalini, Maria Giulia
+AU  - Bacalini MG
+AUID- ORCID: 0000-0003-1618-2673
+AD  - IRCCS Istituto delle Scienze Neurologiche di Bologna, Bologna, 40139, Italy.
+AD  - Department of Biomedical and Neuromotor Sciences, University of Bologna, Bologna, 
+      40126, Italy.
+FAU - Lodi, Raffaele
+AU  - Lodi R
+AD  - IRCCS Istituto delle Scienze Neurologiche di Bologna, Bologna, 40139, Italy.
+AD  - Department of Biomedical and Neuromotor Sciences, University of Bologna, Bologna, 
+      40126, Italy.
+FAU - Liguori, Rocco
+AU  - Liguori R
+AD  - IRCCS Istituto delle Scienze Neurologiche di Bologna, Bologna, 40139, Italy.
+AD  - Department of Biomedical and Neuromotor Sciences, University of Bologna, Bologna, 
+      40126, Italy.
+FAU - Carelli, Valerio
+AU  - Carelli V
+AUID- ORCID: 0000-0003-4923-6404
+AD  - IRCCS Istituto delle Scienze Neurologiche di Bologna, Programma di Neurogenetica, 
+      Bologna, 40139, Italy.
+AD  - Department of Biomedical and Neuromotor Sciences, University of Bologna, Bologna, 
+      40126, Italy.
+FAU - Tonon, Caterina
+AU  - Tonon C
+AD  - IRCCS Istituto delle Scienze Neurologiche di Bologna, Bologna, 40139, Italy.
+AD  - Functional and Molecular Neuroimaging Unit, Bellaria Hospital, Department of 
+      Biomedical and Neuromotor Sciences, University of Bologna, Bologna, 40126, Italy.
+LA  - eng
+PT  - Journal Article
+DEP - 20261006
+PL  - England
+TA  - NAR Genom Bioinform
+JT  - NAR genomics and bioinformatics
+JID - 101756213
+SB  - IM
+MH  - Humans
+MH  - *DNA Repeat Expansion
+MH  - *Nanopore Sequencing/methods
+MH  - Microsatellite Repeats
+MH  - Polymerase Chain Reaction
+MH  - Amyotrophic Lateral Sclerosis/genetics
+MH  - Sequence Analysis, DNA/methods
+MH  - Spinocerebellar Ataxias/genetics
+MH  - Myotonic Dystrophy/genetics
+PMC - PMC13639371
+COIS- None disclosed.
+EDAT- 2026/10/07 11:32
+MHDA- 2026/10/07 11:33
+PMCR- 2026/10/06
+CRDT- 2026/10/07 08:07
+PHST- 2026/03/26 00:00 [received]
+PHST- 2026/09/01 00:00 [revised]
+PHST- 2026/09/07 00:00 [accepted]
+PHST- 2026/10/07 11:33 [medline]
+PHST- 2026/10/07 11:32 [pubmed]
+PHST- 2026/10/07 08:07 [entrez]
+PHST- 2026/10/06 00:00 [pmc-release]
+AID - lqag117 [pii]
+AID - 10.1093/nargab/lqag117 [doi]
+PST - epublish
+SO  - NAR Genom Bioinform. 2026 Oct 6;8(4):lqag117. doi: 10.1093/nargab/lqag117. 
+      eCollection 2026 Dec.
+
 PMID- 42806408
 OWN - NLM
 STAT- MEDLINE
@@ -1022,7 +1186,7 @@ PMID- 37848721
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20240110
-LR  - 20240110
+LR  - 20261010
 IS  - 1435-232X (Electronic)
 IS  - 1434-5161 (Linking)
 VI  - 69
