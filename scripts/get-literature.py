@@ -18,7 +18,7 @@ import urllib.parse
 import urllib.request
 
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
-BIOMART_HOSTS = ["https://useast.ensembl.org", "https://asia.ensembl.org", "https://www.ensembl.org"]
+BIOMART_HOSTS = ["https://jun2026.archive.ensembl.org"]
 SYNONYM_FILE = "data/literature/gene_synonyms.tsv"  #Backup
 SYNONYM_MAX_AGE_DAYS = float(os.environ.get("STRCHIVE_SYNONYM_MAX_AGE_DAYS", 180))
 
@@ -168,7 +168,7 @@ def get_synonyms(genes):
     requested = set(genes)
     for host in BIOMART_HOSTS: #attempt to retrieve rows
         try: 
-            text = http_post(host + "/biomart/martservice", {"query": xml}, tries=1)
+            text = http_post(host + "/biomart/martservice", {"query": xml})
             if "Query ERROR" in text:
                 raise RuntimeError(text.strip().splitlines()[0])
             rows = [line.split("\t") for line in text.splitlines() if line.strip()]
