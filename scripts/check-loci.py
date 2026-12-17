@@ -451,6 +451,103 @@ def lift_over(loci_data, ref_dir):
 
     return loci_data
 
+def range_span(rows):
+    """
+    Args:
+        rows (list): range rows from a locus's `ranges`
+    Returns:
+        list: [smallest min, largest max] across the rows (None at either end if any row is unbounded there), or [None, None] if no rows
+    >>> range_span([{'range': [5, 30]}, {'range': [31, 40]}])
+    [5, 40]
+    >>> range_span([{'range': [600, None]}, {'range': [400, 2750]}])
+    [400, None]
+    >>> range_span([{'range': [None, 32]}, {'range': [12, 200]}])
+    [None, 200]
+    >>> range_span([])
+    [None, None]
+    """
+    if not rows:
+        return [None, None]
+    mins = [r['range'][0] for r in rows]
+    maxes = [r['range'][1] for r in rows]
+    return [None if None in mins else min(mins), None if None in maxes else max(maxes)]
+
+def derive_flat_ranges(record):
+    """
+    Fill the deprecated flat range fields (benign_*, intermediate_*, pathogenic_*) from `ranges`.
+    Records without `ranges` are left unchanged.
+
+    Rules:
+    - Only rows that count the first pathogenic motif.
+    - benign: span of Benign rows.
+    - intermediate: span of Intermediate and Premutation rows.
+    - pathogenic: span of Mendelian Pathogenic rows (any penetrance) for the main disease
+      (first in disease_id), or all Mendelian Pathogenic rows if none name it. A locus with no
+      Mendelian Pathogenic row uses its Risk or Modifier rows instead.
+
+    Args:
+        record (dict): a dictionary containing a single locus from the STRchive json
+    Returns:
+        record (dict): the record with the six flat range fields set
+
+    >>> row = lambda cls, rng, motif=['CGG'], pheno=None, fw='Mendelian': {'framework': fw, 'allele_class': cls, 'penetrance': None, 'motif': motif, 'phenotype': pheno, 'range': rng}
+    >>> flat = lambda r: [r[k] for k in ('benign_min', 'benign_max', 'intermediate_min', 'intermediate_max', 'pathogenic_min', 'pathogenic_max')]
+
+    FMR1: premutation phenotypes are left out; Intermediate and Premutation are combined.
+    >>> fmr1 = {'disease_id': 'FXS, FXTAS, POF1', 'pathogenic_motif_reference_orientation': ['CGG'], 'ranges': [
+    ...     row('Benign', [5, 44]), row('Risk', [36, 54], pheno=['FXPOI'], fw='Risk'), row('Intermediate', [45, 54]),
+    ...     row('Premutation', [55, 200]), row('Pathogenic', [55, 200], pheno=['FXPOI']),
+    ...     row('Pathogenic', [55, 200], pheno=['FXTAS']), row('Pathogenic', [201, 2000], pheno=['FXS'])]}
+    >>> flat(derive_flat_ranges(fmr1))
+    [5, 44, 45, 200, 201, 2000]
+
+    ATXN2: reduced penetrance is included.
+    >>> atxn2 = {'disease_id': 'SCA2', 'pathogenic_motif_reference_orientation': ['CTG'], 'ranges': [
+    ...     row('Benign', [14, 28], motif=['CTG']), row('Pathogenic', [33, 34], motif=['CTG'], pheno=['SCA2']),
+    ...     row('Pathogenic', [35, 500], motif=['CTG'], pheno=['SCA2'])]}
+    >>> flat(derive_flat_ranges(atxn2))
+    [14, 28, None, None, 33, 500]
+
+    RFC1: only rows counting the first pathogenic motif (AAGGG).
+    >>> rfc1 = {'disease_id': 'CANVAS', 'pathogenic_motif_reference_orientation': ['AAGGG', 'ACAGG', 'AAAGG', 'CAGGG'], 'ranges': [
+    ...     row('Benign', [11, 200], motif=['AAAAG']), row('Benign', [12, 200], motif=['AAGGG', 'ACAGG', 'CAGGG']),
+    ...     row('Benign', [40, 1000], motif=['AAAGG']), row('Pathogenic', [400, 2750], motif=['AAGGG', 'ACAGG', 'CAGGG'], pheno=['CANVAS']),
+    ...     row('Pathogenic', [600, None], motif=['AAAGG'], pheno=['CANVAS'])]}
+    >>> flat(derive_flat_ranges(rfc1))
+    [12, 200, None, None, 400, 2750]
+
+    Risk-only locus: the pathogenic fields come from the Risk row.
+    >>> flat(derive_flat_ranges({'disease_id': 'aFTLD-U', 'pathogenic_motif_reference_orientation': ['CAG'], 'ranges': [row('Risk', [190, 600], motif=['CAG'], pheno=['aFTLD-U'], fw='Risk')]}))
+    [None, None, None, None, 190, 600]
+
+    No ranges: unchanged.
+    >>> derive_flat_ranges({'ranges': None, 'pathogenic_min': 5})['pathogenic_min']
+    5
+    """
+    ranges = record.get('ranges')
+    if ranges is None:
+        return record
+    motifs = record.get('pathogenic_motif_reference_orientation') or []
+    main_motif = motifs[0] if motifs else None
+    rows = [r for r in ranges if main_motif is None or main_motif in r['motif']]
+
+    benign = range_span([r for r in rows if r['allele_class'] == 'Benign'])
+    intermediate = range_span([r for r in rows if r['allele_class'] in ('Intermediate', 'Premutation')])
+
+    pathogenic_rows = [r for r in rows if r['allele_class'] == 'Pathogenic' and r['framework'] == 'Mendelian']
+    if pathogenic_rows:
+        main_disease = (record.get('disease_id') or '').split(',')[0].strip()
+        named = [r for r in pathogenic_rows if main_disease in (r.get('phenotype') or [])]
+        pathogenic_rows = named or pathogenic_rows
+    else:
+        pathogenic_rows = [r for r in rows if r['allele_class'] in ('Risk', 'Modifier')]
+    pathogenic = range_span(pathogenic_rows)
+
+    record['benign_min'], record['benign_max'] = benign
+    record['intermediate_min'], record['intermediate_max'] = intermediate
+    record['pathogenic_min'], record['pathogenic_max'] = pathogenic
+    return record
+
 def parse_curations(curations_json):
     with open(curations_json, 'r') as curations_file:
         curations_data = json.load(curations_file)
@@ -513,6 +610,9 @@ def main(json_fname, json_schema = None, curations_json = None, out_json = None,
             # Check if the field contains a string that should be a list
             record = check_list_fields(record)
             record = check_motif_orientation(record, canonical_motifs)
+
+            # Fill the deprecated flat range fields from ranges
+            record = derive_flat_ranges(record)
 
             # Update disease association tags based on curations
             if curations_json:
