@@ -9,6 +9,7 @@ import time
 import json
 import jsbeautifier
 from Bio.Seq import Seq
+from itertools import combinations
 #import pandas as pd
 #import re
 from pyliftover import LiftOver
@@ -47,6 +48,32 @@ list_fields = [
 
 citation_fields = ["references", "additional_literature"]
 
+
+
+def check_allele_ranges(record):
+    errors, ranges = [], {}
+    for name in ("benign", "intermediate", "pathogenic"):
+        ALLOWED_RANGE_OVERLAPS = {"SCA10_ATXN10": "GeneReviews NBK1175 indicates boundary unresolved",
+}
+        lo, hi = record.get(f"{name}_min"), record.get(f"{name}_max")
+        if lo is None or hi is None:
+            continue
+        if lo > hi:
+            errors.append(f"{record['id']}: {name}_min {lo} > {name}_max {hi}")
+            continue
+        ranges[name] = (lo, hi)
+
+    if record["id"] in ALLOWED_RANGE_OVERLAPS:
+        return errors
+
+    for (a, (alo, ahi)), (b, (blo, bhi)) in combinations(ranges.items(), 2):
+        lo, hi = max(alo, blo), min(ahi, bhi)
+        if lo <= hi:
+            errors.append(f"{record['id']}: {a} and {b} overlap at {lo}-{hi}")
+    return errors
+
+
+
 def parse_args():
     parser = argparse.ArgumentParser(description='Validate the STRchive loci JSON file and overwrite it with changes if needed.')
     parser.add_argument('json', default='data/STRchive-loci.json', help='STRchive loci JSON input file path')
@@ -57,6 +84,8 @@ def parse_args():
     parser.add_argument('--lit', default=None, help='json file of literature with at least the fields "id", "additional_literature", "references". This will overwrite these literature fields in the STRchive loci json if they are present')
     parser.add_argument('--liftover', action='store_true', help='Lift over coordinates from hg38 to hg19 and T2T, overwriting the existing coordinates')
     return parser.parse_args()
+
+
 
 def unique_list(mylist):
     """
@@ -536,6 +565,14 @@ def main(json_fname, json_schema = None, curations_json = None, out_json = None,
             # Fix types based on schema
             for record in data:
                 record = fix_type(record, schema)
+
+        range_errors = []
+        for record in data:
+            range_errors.extend(check_allele_ranges(record))
+        if range_errors:
+            for error in range_errors:
+                sys.stderr.write(f"ERROR: {error}\n")
+             sys.exit(1)
         
         # Write JSON file
         with open(out_json, 'w') as out_json_file:
