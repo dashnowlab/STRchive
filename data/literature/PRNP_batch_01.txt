@@ -1,16 +1,18 @@
 
 PMID- 42667167
 OWN - NLM
-STAT- Publisher
-LR  - 20260831
+STAT- MEDLINE
+DCOM- 20261116
+LR  - 20261116
 IS  - 2198-3844 (Electronic)
 IS  - 2198-3844 (Linking)
-DP  - 2026 Aug 29
+VI  - 13
+IP  - 64
+DP  - 2026 Nov
 TI  - Optimized Cas9-Enriched Nanopore Sequencing and Analysis Workflow for Clinical 
       Diagnosis of Repeat Expansion Disorders.
-PG  - e77475
+LID - e77475 [pii]
 LID - 10.1002/advs.77475 [doi]
-LID - e77475
 AB  - Short tandem repeat (STR) expansion is a major genetic mechanism underlying 
       numerous neurogenetic disorders. However, traditional PCR amplification and 
       short-read next-generation sequencing-based methods often fail to detect 
@@ -110,6 +112,16 @@ TA  - Adv Sci (Weinh)
 JT  - Advanced science (Weinheim, Baden-Wurttemberg, Germany)
 JID - 101664569
 SB  - IM
+MH  - Humans
+MH  - *Nanopore Sequencing/methods
+MH  - *Microsatellite Repeats/genetics
+MH  - Workflow
+MH  - *Genetic Testing/methods
+MH  - *CRISPR-Cas Systems/genetics
+MH  - *Cerebellar Ataxia/genetics/diagnosis
+MH  - High-Throughput Nucleotide Sequencing/methods
+MH  - *DNA Repeat Expansion/genetics
+MH  - Female
 PMC - PMC13525614
 OTO - NOTNLM
 OT  - Cas9 enrichment
@@ -120,20 +132,22 @@ OT  - short tandem repeats
 OT  - spinocerebellar ataxia
 COIS- The authors declare that they have no competing interests.
 EDAT- 2026/08/29 12:02
-MHDA- 2026/08/29 12:02
+MHDA- 2026/11/16 18:33
 PMCR- 2026/08/29
 CRDT- 2026/08/29 07:13
 PHST- 2026/08/13 00:00 [revised]
 PHST- 2026/04/24 00:00 [received]
 PHST- 2026/08/20 00:00 [accepted]
-PHST- 2026/08/29 12:02 [medline]
+PHST- 2026/11/16 18:33 [medline]
 PHST- 2026/08/29 12:02 [pubmed]
 PHST- 2026/08/29 07:13 [entrez]
 PHST- 2026/08/29 00:00 [pmc-release]
+AID - e77475 [pii]
 AID - ADVS77475 [pii]
 AID - 10.1002/advs.77475 [doi]
-PST - aheadofprint
-SO  - Adv Sci (Weinh). 2026 Aug 29:e77475. doi: 10.1002/advs.77475.
+PST - ppublish
+SO  - Adv Sci (Weinh). 2026 Nov;13(64):e77475. doi: 10.1002/advs.77475. Epub 2026 Aug 
+      29.
 
 PMID- 42021413
 OWN - NLM
@@ -3317,7 +3331,7 @@ PMID- 16858508
 OWN - NLM
 STAT- MEDLINE
 DCOM- 20061006
-LR  - 20260128
+LR  - 20261022
 IS  - 1434-5161 (Print)
 IS  - 1435-232X (Electronic)
 IS  - 1434-5161 (Linking)
