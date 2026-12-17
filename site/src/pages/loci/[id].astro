@@ -427,6 +427,15 @@ const title = `Locus ${locus.id.replaceAll("_", " ")}`;
     <H2>Alleles</H2>
 
     <div class="boxes">
+      <!-- ranges -->
+      <div class="box box-full">
+        <strong>
+          <IconRulerMeasure />
+          Ranges
+        </strong>
+        <Ranges client:load ranges={locus.ranges} />
+      </div>
+
       <!-- ref -->
       <div class="box box-2">
         <strong>
@@ -435,15 +444,6 @@ const title = `Locus ${locus.id.replaceAll("_", " ")}`;
           <Help client:load>Reference motif, reference orientation</Help>
         </strong>
         <div>{locus.reference_motif_reference_orientation.join(", ")}</div>
-      </div>
-
-      <!-- ranges -->
-      <div class="box box-full">
-        <strong>
-          <IconRulerMeasure />
-          Ranges
-        </strong>
-        <Ranges client:load ranges={locus.ranges} />
       </div>
 
       <!-- benign -->
