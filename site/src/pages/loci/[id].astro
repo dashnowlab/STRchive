@@ -19,6 +19,8 @@ import AdditionalLiterature from "@/locus/AdditionalLiterature";
 import Citation from "@/locus/Citation";
 import Cited from "@/locus/Cited";
 import Gnomad from "@/locus/Gnomad";
+import HpoTerms from "@/locus/HpoTerms";
+import Ranges from "@/locus/Ranges";
 import { getJsonBlame } from "@/util/git";
 import {
   IconCalendar,
@@ -308,16 +310,7 @@ const title = `Locus ${locus.id.replaceAll("_", " ")}`;
           <IconId />
           HPO Terms
         </strong>
-        <div class="flex flex-wrap gap-2">
-          {locus.hpo_terms?.map((term) => (
-            <Link
-              to={`https://hpo.jax.org/app/browse/term/${term.split(" ")[0]}`}
-            >
-              {term}
-            </Link>
-          ))}
-          {!locus.hpo_terms?.length && "–"}
-        </div>
+        <HpoTerms client:load terms={locus.hpo_terms} />
       </div>
 
       <!-- association -->
@@ -434,6 +427,15 @@ const title = `Locus ${locus.id.replaceAll("_", " ")}`;
     <H2>Alleles</H2>
 
     <div class="boxes">
+      <!-- ranges -->
+      <div class="box box-full">
+        <strong>
+          <IconRulerMeasure />
+          Ranges
+        </strong>
+        <Ranges client:load ranges={locus.ranges} />
+      </div>
+
       <!-- ref -->
       <div class="box box-2">
         <strong>
@@ -442,35 +444,6 @@ const title = `Locus ${locus.id.replaceAll("_", " ")}`;
           <Help client:load>Reference motif, reference orientation</Help>
         </strong>
         <div>{locus.reference_motif_reference_orientation.join(", ")}</div>
-      </div>
-
-      <!-- ranges -->
-      <div class="box box-2">
-        <strong>
-          <IconRulerMeasure />
-          Ranges
-        </strong>
-        <LineChart
-          client:load
-          rows={[
-            {
-              name: "Benign",
-              className: "fill-primary",
-              values: [locus.benign_min, locus.benign_max],
-            },
-            {
-              name: "Intermediate",
-              className: "fill-tertiary",
-              values: [locus.intermediate_min, locus.intermediate_max],
-            },
-            {
-              name: "Pathogenic",
-              className: "fill-secondary",
-              values: [locus.pathogenic_min, locus.pathogenic_max],
-            },
-          ]}
-          xAxis="Units"
-        />
       </div>
 
       <!-- benign -->

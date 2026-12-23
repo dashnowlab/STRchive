@@ -132,6 +132,10 @@ export const loci = rawLoci.map((locus) => {
     mechanism_detail: extractCitations(locus.mechanism_detail, references),
     detection: extractCitations(locus.detection, references),
     year: extractCitations(locus.year, references),
+    ranges: locus.ranges.map((range) => ({
+      ...range,
+      details: extractCitations(range.details, references),
+    })),
 
     /** map references */
     references: mapReferences(references, true),
