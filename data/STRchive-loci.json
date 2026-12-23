@@ -4558,7 +4558,7 @@
   "details": "Novel, pathogenic alleles include expansions of TTTTAn + TTTCAn, but only the TTTCA insertion is specific to affected individuals and associated with symptom age of onset [@pmid:39569876]; pathogenic expansions range from 105 to 3860 repeats [@omim:601068; @pmid:29507423]. Length alone is not known to indicate pathogenicity, and reference motif (TAAAA) expansions of up to ~800 repeats were found in an unscreened population without the pathogenic motif [@pmid:42887504].",
   "detection": null,
   "mechanism": "GoF?",
-  "mechanism_detail": "RNA mediated gain of function proposed [@omim:601068; @pmid:38467784].",
+  "mechanism_detail": "RNA mediated gain of function proposed [@omim:601068; @pmid:38467784]. In patient derived neurons, SAMD12 mRNA was not consistently reduced. An antisense oligonucleotide targeting the UUUCA repeat lowered RNA foci without significantly changing SAMD12 mRNA. This supports RNA toxicity over loss of SAMD12 expression.",
   "year": "2018 [@pmid:29507423]",
   "location_in_gene": "Intron 4/4",
   "gene_strand": "-",
