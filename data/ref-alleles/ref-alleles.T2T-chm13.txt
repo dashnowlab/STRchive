@@ -509,31 +509,31 @@ ucsc           	cctgctgagg TGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTGCTGATGCTGATG
 
 CCD_RUNX2
 STRchive                	chr6	45257567	45257618	GCN
-TRGT                    	chr6	45257498	45257618	CAG,GCN
-atarva (CCD_RUNX2_flank)	chr6	45257498	45257567	CAG
+TRGT                    	chr6	45257495	45257618	CAG,GCN
+atarva (CCD_RUNX2_flank)	chr6	45257495	45257564	CAG
 atarva                  	chr6	45257567	45257618	GCN
-expansionhunter         	chr6	45257498	45257567	CAG
+expansionhunter         	chr6	45257495	45257564	CAG
 expansionhunter         	chr6	45257567	45257618	GCN
 longTR                  	chr6	45257567	45257618	GCN
-straglr (CCD_RUNX2_CAG) 	chr6	45257498	45257567	CAG
+straglr (CCD_RUNX2_CAG) 	chr6	45257495	45257564	CAG
 straglr                 	chr6	45257567	45257618	GCN
-stranger (CCD_RUNX2_CAG)	chr6	45257498	45257567	CAG
+stranger (CCD_RUNX2_CAG)	chr6	45257495	45257564	CAG
 stranger                	chr6	45257567	45257618	GCN
 strkit                  	chr6	45257567	45257618	GCN
 ucsc                    	chr6	45257567	45257618	GCN
-STRchive                	ggctgcgcaa .....................................................................GCGGCGGCGGCGGCTGCGGCGGCGGCGGCGGCTGCGGCGGCGGCAGCTGCA gtgccccggt
-TRGT                    	ggctgcgcaa CAGCAGCAGCAACAGCAGCAGCAGCAACAGCAGCAGCAGCAGCAGCAACAGCAGCAGCAGCAGCAGGAGGCGGCGGCGGCGGCTGCGGCGGCGGCGGCGGCTGCGGCGGCGGCAGCTGCA gtgccccggt
-atarva (CCD_RUNX2_flank)	ggctgcgcaa CAGCAGCAGCAACAGCAGCAGCAGCAACAGCAGCAGCAGCAGCAGCAACAGCAGCAGCAGCAGCAGGAG................................................... gtgccccggt
-atarva                  	ggctgcgcaa .....................................................................GCGGCGGCGGCGGCTGCGGCGGCGGCGGCGGCTGCGGCGGCGGCAGCTGCA gtgccccggt
-expansionhunter         	ggctgcgcaa CAGCAGCAGCAACAGCAGCAGCAGCAACAGCAGCAGCAGCAGCAGCAACAGCAGCAGCAGCAGCAGGAG................................................... gtgccccggt
-expansionhunter         	ggctgcgcaa .....................................................................GCGGCGGCGGCGGCTGCGGCGGCGGCGGCGGCTGCGGCGGCGGCAGCTGCA gtgccccggt
-longTR                  	ggctgcgcaa .....................................................................GCGGCGGCGGCGGCTGCGGCGGCGGCGGCGGCTGCGGCGGCGGCAGCTGCA gtgccccggt
-straglr (CCD_RUNX2_CAG) 	ggctgcgcaa CAGCAGCAGCAACAGCAGCAGCAGCAACAGCAGCAGCAGCAGCAGCAACAGCAGCAGCAGCAGCAGGAG................................................... gtgccccggt
-straglr                 	ggctgcgcaa .....................................................................GCGGCGGCGGCGGCTGCGGCGGCGGCGGCGGCTGCGGCGGCGGCAGCTGCA gtgccccggt
-stranger (CCD_RUNX2_CAG)	ggctgcgcaa CAGCAGCAGCAACAGCAGCAGCAGCAACAGCAGCAGCAGCAGCAGCAACAGCAGCAGCAGCAGCAGGAG................................................... gtgccccggt
-stranger                	ggctgcgcaa .....................................................................GCGGCGGCGGCGGCTGCGGCGGCGGCGGCGGCTGCGGCGGCGGCAGCTGCA gtgccccggt
-strkit                  	ggctgcgcaa .....................................................................GCGGCGGCGGCGGCTGCGGCGGCGGCGGCGGCTGCGGCGGCGGCAGCTGCA gtgccccggt
-ucsc                    	ggctgcgcaa .....................................................................GCGGCGGCGGCGGCTGCGGCGGCGGCGGCGGCTGCGGCGGCGGCAGCTGCA gtgccccggt
+STRchive                	ggtggctgcg ........................................................................GCGGCGGCGGCGGCTGCGGCGGCGGCGGCGGCTGCGGCGGCGGCAGCTGCA gtgccccggt
+TRGT                    	ggtggctgcg CAACAGCAGCAGCAACAGCAGCAGCAGCAACAGCAGCAGCAGCAGCAGCAACAGCAGCAGCAGCAGCAGGAGGCGGCGGCGGCGGCTGCGGCGGCGGCGGCGGCTGCGGCGGCGGCAGCTGCA gtgccccggt
+atarva (CCD_RUNX2_flank)	ggtggctgcg CAACAGCAGCAGCAACAGCAGCAGCAGCAACAGCAGCAGCAGCAGCAGCAACAGCAGCAGCAGCAGCAG...................................................... gtgccccggt
+atarva                  	ggtggctgcg ........................................................................GCGGCGGCGGCGGCTGCGGCGGCGGCGGCGGCTGCGGCGGCGGCAGCTGCA gtgccccggt
+expansionhunter         	ggtggctgcg CAACAGCAGCAGCAACAGCAGCAGCAGCAACAGCAGCAGCAGCAGCAGCAACAGCAGCAGCAGCAGCAG...................................................... gtgccccggt
+expansionhunter         	ggtggctgcg ........................................................................GCGGCGGCGGCGGCTGCGGCGGCGGCGGCGGCTGCGGCGGCGGCAGCTGCA gtgccccggt
+longTR                  	ggtggctgcg ........................................................................GCGGCGGCGGCGGCTGCGGCGGCGGCGGCGGCTGCGGCGGCGGCAGCTGCA gtgccccggt
+straglr (CCD_RUNX2_CAG) 	ggtggctgcg CAACAGCAGCAGCAACAGCAGCAGCAGCAACAGCAGCAGCAGCAGCAGCAACAGCAGCAGCAGCAGCAG...................................................... gtgccccggt
+straglr                 	ggtggctgcg ........................................................................GCGGCGGCGGCGGCTGCGGCGGCGGCGGCGGCTGCGGCGGCGGCAGCTGCA gtgccccggt
+stranger (CCD_RUNX2_CAG)	ggtggctgcg CAACAGCAGCAGCAACAGCAGCAGCAGCAACAGCAGCAGCAGCAGCAGCAACAGCAGCAGCAGCAGCAG...................................................... gtgccccggt
+stranger                	ggtggctgcg ........................................................................GCGGCGGCGGCGGCTGCGGCGGCGGCGGCGGCTGCGGCGGCGGCAGCTGCA gtgccccggt
+strkit                  	ggtggctgcg ........................................................................GCGGCGGCGGCGGCTGCGGCGGCGGCGGCGGCTGCGGCGGCGGCAGCTGCA gtgccccggt
+ucsc                    	ggtggctgcg ........................................................................GCGGCGGCGGCGGCTGCGGCGGCGGCGGCGGCTGCGGCGGCGGCAGCTGCA gtgccccggt
 
 SCA17_TBP
 STRchive       	chr6	171935459	171935573	CAG

@@ -145,8 +145,8 @@
 },
 {
   "LocusId": "CCD_RUNX2",
-  "LocusStructure": "(CAG)*(GCN)*",
-  "ReferenceRegion": ["chr6:45257498-45257567", "chr6:45257567-45257618"],
+  "LocusStructure": "(CAG)*GAG(GCN)*",
+  "ReferenceRegion": ["chr6:45257495-45257564", "chr6:45257567-45257618"],
   "VariantType": ["Repeat", "Repeat"]
 },
 {

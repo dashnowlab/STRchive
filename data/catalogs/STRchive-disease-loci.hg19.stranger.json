@@ -318,8 +318,8 @@
 },
 {
   "LocusId": "CCD_RUNX2",
-  "ReferenceRegion": ["chr6:45390418-45390487", "chr6:45390487-45390538"],
-  "LocusStructure": "(CAG)*(GCN)*",
+  "ReferenceRegion": ["chr6:45390415-45390484", "chr6:45390487-45390538"],
+  "LocusStructure": "(CAG)*GAG(GCN)*",
   "VariantType": ["Repeat", "Repeat"],
   "VariantId": ["CCD_RUNX2_CAG", "CCD_RUNX2"],
   "PathologicRegion": "chr6:45390487-45390538",
