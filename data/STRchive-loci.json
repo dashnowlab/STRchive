@@ -5565,7 +5565,7 @@
   "details": "Disease-causing expansions range from 46 repeats [@pmid:38973251] to 74 repeats [@pmid:38035881]. Possible anticipation in disease [@pmid:38197134; @pmid:38035881]; intermediate alleles may correspond to premutations [@pmid:38973251]. Most unaffected individuals had 21 motifs, but benign alleles range from 14-26 repeats [@pmid:38035881]. Normal alleles are interrupted. In ~3,200 European alleles, nearly all carried ≥1 synonymous GGT, and most also carried a missense interruption of AGT, AGC, GAC or AAT [@pmid:42736322]. Expanded alleles reported to date are are uninterrupted GGC [@pmid:38684900].",
   "detection": null,
   "mechanism": "GoF?",
-  "mechanism_detail": "Polyglycine protein gain of function mechanism theorized [@pmid:38684900].",
+  "mechanism_detail": "Patient derived cells have increased ZFHX3 protein and abnormal autophagy, both normalized by ZFHX3 knockdown, which indicates a toxic gain of function [@pmid:38684900]. In one patient, inclusions also sequestered tRNA-splicing ligase complex proteins, including FAM98B, which is a mechanism already proposed in other polyglycine diseases [@pmid:42990418]",
   "year": "2023 [@pmid:38035881]",
   "location_in_gene": "Coding, Last Exon (exon number is transcript dependent)",
   "gene_strand": "-",
