@@ -2826,7 +2826,7 @@
   "details": "Benign alleles are highly conserved to be 15 repeats, with disease observed in individuals with 22-23 repeats [@pmid:8614804; @pmid:22406499] as well as in individuals with 8-11 repeats [@genereviews:NBK535148].",
   "detection": "Targeted PCR across exon 1 has detected expansions, and subcloning with Sanger sequencing has characterized them [@pmid:9207113].",
   "mechanism": "GoF",
-  "mechanism_detail": "Polyalanine expansion leading to GoF [@pmid:38467784].",
+  "mechanism_detail": "Polyalanine expansion leading to GoF [@pmid:38467784]. Expansion increases HOXD13 self-association and reduces co-condensation with transcriptional co-activators. The 22-repeat allele behaves as a dominant negative [@pmid:32386547].",
   "year": "1996 [@pmid:8614804]",
   "location_in_gene": "Coding Exon 1",
   "gene_strand": "+",
