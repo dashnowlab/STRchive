@@ -4564,12 +4564,12 @@
   "gene_strand": "-",
   "reference_motif_reference_orientation": ["TAAAA"],
   "pathogenic_motif_reference_orientation": ["TGAAA"],
-  "benign_motif_reference_orientation": [],
-  "unknown_motif_reference_orientation": ["AAAAA", "AAACT", "AACAT", "ACAAT", "ACACT"],
+  "benign_motif_reference_orientation": ["AACAT"],
+  "unknown_motif_reference_orientation": ["AAAAA", "AAACT", "ACAAT", "ACACT"],
   "interruption_reference_orientation": [],
   "pathogenic_motif_gene_orientation": ["TTTCA"],
-  "benign_motif_gene_orientation": [],
-  "unknown_motif_gene_orientation": ["TTTTT", "AGTTT", "ATGTT", "ATTGT", "AGTGT"],
+  "benign_motif_gene_orientation": ["ATGTT"],
+  "unknown_motif_gene_orientation": ["TTTTT", "AGTTT", "ATTGT", "AGTGT"],
   "interruption_gene_orientation": [],
   "locus_structure": [
   {
