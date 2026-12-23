@@ -3208,7 +3208,7 @@
   "age_onset_max": 0.0,
   "typ_age_onset_min": null,
   "typ_age_onset_max": null,
-  "details": "Deletion of one repeat (4 to 3 repeats) found in 10 unrelated families with unsolved disease [@pmid:38714869]; a heterozygous T-to-G transversion in the third repeat can also lead to disease [@pmid:38714868]. The repeat lies in the degenerate poly(A) tail at the 3' end of an AluSx1 element (hg38 chr15:88569428-88569631, RepeatMasker). The rest of the Alu extending ~180 bp to the right of the locus, potentialy leading to low mappability.",
+  "details": "Deletion of one repeat (4 to 3 repeats) found in 10 unrelated families with unsolved disease [@pmid:38714869]; a heterozygous T-to-G transversion in the third repeat can also lead to disease [@pmid:38714868]. The repeat lies in the degenerate poly(A) tail at the 3' end of an AluSx1 element (hg38 chr15:88569428-88569631, RepeatMasker). The rest of the Alu extends ~180 bp to the right of the locus, potentially leading to low mappability.",
   "detection": null,
   "mechanism": "GoF",
   "mechanism_detail": "Activates a thyroid-specific enhancer [@pmid:38714868; @pmid:38714869].",
