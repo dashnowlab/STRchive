@@ -48,6 +48,12 @@
   "VariantType": "Repeat"
 },
 {
+  "LocusId": "MSA_BIN1",
+  "LocusStructure": "(CCT)*",
+  "ReferenceRegion": "chr2:127863043-127863079",
+  "VariantType": "Repeat"
+},
+{
   "LocusId": "SPD1_HOXD13",
   "LocusStructure": "(GCN)*",
   "ReferenceRegion": "chr2:176957786-176957831",
